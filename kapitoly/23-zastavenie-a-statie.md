@@ -67,6 +67,44 @@ Fotodokumentácia a prípadné meranie majú zachytiť najmä hranicu vozovky, p
 **Oficiálny zdroj znenia zákona:**  
 https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/8/
 
+## 3.2 Zastavenie, státie a zastavenie vozidla
+
+### Zastavenie
+
+> „Zastavením uvedenie vozidla do pokoja na čas nevyhnutne potrebný na urýchlené nastúpenie alebo na vystúpenie prepravovaných osôb alebo na urýchlené naloženie alebo na zloženie nákladu.“
+
+**Právny základ:** § 2 ods. 2 písm. z) zákona č. 8/2009 Z. z.
+
+Zastavenie nie je určené iba krátkym časovým trvaním. Musí byť splnený aj jeho účel: urýchlené nastúpenie alebo vystúpenie osôb, prípadne urýchlené naloženie alebo zloženie nákladu. Čas, počas ktorého vozidlo stojí, musí byť na tento účel nevyhnutný.
+
+### Státie
+
+> „Státím uvedenie vozidla do pokoja na dlhšie, ako je čas dovolený na zastavenie.“
+
+**Právny základ:** § 2 ods. 2 písm. u) zákona č. 8/2009 Z. z.
+
+Ak vodič uvedie vozidlo do pokoja z iného dôvodu než na zákonom definované zastavenie, alebo prekročí čas potrebný na urýchlené vykonanie takéhoto úkonu, ide o státie.
+
+### Zastavenie vozidla
+
+> „Zastavením vozidla prerušenie jazdy z dôvodu nezávislého od vôle vodiča.“
+
+**Právny základ:** § 2 ods. 2 písm. aa) zákona č. 8/2009 Z. z.
+
+Ide najmä o situáciu, keď vodič nemôže pokračovať v jazde z objektívneho dôvodu, napríklad pre poruchu vozidla, dopravnú nehodu alebo inú okolnosť nezávislú od jeho vôle. Takúto situáciu treba dôsledne odlíšiť od dobrovoľného zastavenia alebo státia.
+
+### Význam pre dokazovanie
+
+Ak vodič tvrdí, že „iba zastal“, je potrebné zistiť:
+
+- aký konkrétny účel mal pokoj vozidla,
+- či nastupovala alebo vystupovala osoba, prípadne sa nakladal alebo skladal náklad,
+- či bol úkon vykonaný urýchlene,
+- ako dlho vozidlo stálo,
+- či šlo o dôvod nezávislý od vôle vodiča.
+
+Samotné tvrdenie vodiča, že vozidlo stálo iba krátko, bez objasnenia jeho účelu, samo osebe nepreukazuje, že išlo o zastavenie v zákonnom zmysle.
+
 ## 4. Dokazovanie
 
 Rozhodné skutkové okolnosti môžu byť preukazované najmä:
