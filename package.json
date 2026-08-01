@@ -1,0 +1,14 @@
+{
+  "name": "dopravne-pravo-sr",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pracovný odborný komentár a register judikatúry k zákonu č. 8/2009 Z. z.",
+  "scripts": {
+    "test": "node --test",
+    "slovlex:sync": "node scripts/slovlex-sync.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.61.1"
+  }
+}
