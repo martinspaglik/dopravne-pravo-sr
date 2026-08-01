@@ -161,3 +161,14 @@ Bude priebežne dopĺňaná vo forme samostatných kariet s krátkym citátom, v
 - [ ] Je vykonané meranie, ak je pre posúdenie veci rozhodné?
 - [ ] Je právna kvalifikácia skutku jednoznačná?
 - [ ] Sú vysporiadané konkrétne námietky vodiča?
+
+
+## Súvisiaca judikatúra
+
+| Právna otázka | Rozhodnutie | Praktický význam |
+|---|---|---|
+| Voľný priestor pri státí; pravidlo 3 metre pre každý smer jazdy | [NS SR, 10Sžd/1/2014](../judikatura/ns-10szd-1-2014.md) · [úplné znenie](../judikatura/plne-znenie/ns-10szd-1-2014.md) | Výklad šírkových pomerov, charakter komunikácie a odstránenie prekážky. |
+| Dôkazná hodnota fotografií a oznámenia osoby | [NS SR, 3Asan/10/2017](../judikatura/ns-3asan-10-2017.md) | Správny orgán musí preveriť dátum, čas, pôvod fotografie a reálnu dopravnú situáciu. |
+| Státie na príjazdovej komunikácii; obmedzenie prejazdu | [NS SR, 4Sžo/55/2016](../judikatura/ns-4szo-55-2016.md) | Súbeh § 23 ods. 1 a § 25 ods. 1 písm. u); potreba preukázať konkrétne obmedzenie vjazdu alebo výjazdu. |
+
+Úplný register podľa všetkých ustanovení je v súbore [Register judikatúry](../judikatura/INDEX.md).
