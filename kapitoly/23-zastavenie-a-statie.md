@@ -105,6 +105,39 @@ Ak vodič tvrdí, že „iba zastal“, je potrebné zistiť:
 
 Samotné tvrdenie vodiča, že vozidlo stálo iba krátko, bez objasnenia jeho účelu, samo osebe nepreukazuje, že išlo o zastavenie v zákonnom zmysle.
 
+## 3.3 Základné pravidlo podľa § 23 ods. 1
+
+> „Vodič smie zastaviť a stáť len vpravo v smere jazdy v jednom rade a rovnobežne s okrajom cesty, čo najbližšie k okraju cesty a na jednosmernej ceste vpravo i vľavo. Ak nie je ohrozená bezpečnosť a plynulosť cestnej premávky, vodič smie v obci zastaviť a stáť kolmo, prípadne šikmo na okraj cesty alebo zastaviť v druhom rade. Pri státí musí zostať voľný aspoň jeden jazdný pruh široký najmenej 3 m pre každý smer jazdy. Pri zastavení musí zostať voľný aspoň jeden jazdný pruh široký najmenej 3 m pre oba smery jazdy.“
+
+**Právny základ:** § 23 ods. 1 zákona č. 8/2009 Z. z.
+
+## Výklad základného pravidla
+
+Základným pravidlom je zastavenie alebo státie vpravo v smere jazdy, v jednom rade, rovnobežne s okrajom cesty a čo najbližšie k tomuto okraju.
+
+Zákon ustanovuje tieto výnimky:
+
+1. **Jednosmerná cesta**  
+   Vodič smie zastaviť alebo stáť aj na ľavej strane cesty.
+
+2. **Kolmé alebo šikmé postavenie v obci**  
+   Je možné len vtedy, ak tým nie je ohrozená bezpečnosť a plynulosť cestnej premávky.
+
+3. **Zastavenie v druhom rade v obci**  
+   Zákon umožňuje iba zastavenie, nie státie v druhom rade. Aj pri tomto spôsobe musí byť zachovaná bezpečnosť a plynulosť cestnej premávky.
+
+## Voľná šírka jazdného pruhu
+
+Pri posúdení zákonnosti postavenia vozidla je potrebné rozlišovať:
+
+- pri **státí** musí zostať voľný aspoň jeden jazdný pruh široký najmenej 3 m **pre každý smer jazdy**;
+- pri **zastavení** musí zostať voľný aspoň jeden jazdný pruh široký najmenej 3 m **pre oba smery jazdy**.
+
+Meranie voľnej šírky musí vychádzať z reálneho postavenia vozidla a musí byť dostatočne zdokumentované tak, aby bolo preskúmateľné, odkiaľ a kam bola šírka meraná.
+
+**Oficiálny zdroj znenia zákona:**  
+https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/8/
+
 ## 4. Dokazovanie
 
 Rozhodné skutkové okolnosti môžu byť preukazované najmä:
