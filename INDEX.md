@@ -9,7 +9,9 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - [Úvod projektu](README.md)
 - [Metodika spracovania](METODIKA.md)
 - [Zdroje](ZDROJE.md)
-- [Register judikatúry](judikatura/INDEX.md)
+- [Odborne spracovaný register judikatúry](judikatura/INDEX.md)
+- [Automatický rešeršný register Slov-Lex](judikatura/SLOVLEX-REGISTER.md)
+- [Metodika automatizácie Slov-Lex](AUTOMATIZACIA-SLOVLEX.md)
 - [Aktuálne znenie zákona č. 8/2009 Z. z. – Slov-Lex](https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/8/)
 
 ## Obsah podľa ustanovení zákona
@@ -26,9 +28,6 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - [NS SR, 10Sžd/1/2014](judikatura/ns-10szd-1-2014.md)  
   Pravidlo 3 metre pre každý smer jazdy; charakter komunikácie.
 
-- [NS SR, 10Sžd/29/2014](judikatura/ns-10szd-29-2014.md)  
-  Státie v protismere; zákaz zhoršenia postavenia obvineného po podaní odporu.
-
 - [NS SR, 3Asan/10/2017](judikatura/ns-3asan-10-2017.md)  
   Dôkazná hodnota oznámenia a fotodokumentácie.
 
@@ -38,9 +37,10 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 ## Pravidlá navigácie
 
 - Každá kapitola obsahuje výklad, praktické otázky a odkazy na relevantnú judikatúru.
-- Každé rozhodnutie obsahuje spisovú značku, ECLI, všetky dotknuté ustanovenia a právny záver.
+- Každé odborne spracované rozhodnutie obsahuje spisovú značku, ECLI, dotknuté ustanovenia a právny záver.
 - Rozhodnutie patriace k viacerým paragrafom je uvedené pri každom z nich v [registri judikatúry](judikatura/INDEX.md).
 - Ak je k dispozícii, karta rozhodnutia obsahuje aj odkaz na úplné anonymizované znenie alebo na verejný zdroj.
+- Automatický register je rešeršným vstupom; zaradenie do odbornej časti vyžaduje samostatnú kontrolu.
 
 ## Plánované kapitoly
 

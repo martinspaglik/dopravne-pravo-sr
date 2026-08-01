@@ -16,7 +16,15 @@ Projekt slúži na systematické spracovanie vybraných ustanovení zákona o ce
 - `ZDROJE.md` – povolené a overiteľné zdroje,
 - `METODIKA.md` – pravidlá spracovania a citovania,
 - `kapitoly/` – odborný komentár k jednotlivým ustanoveniam,
-- `judikatura/` – karty súdnych rozhodnutí.
+- `judikatura/` – odborne spracované karty súdnych rozhodnutí,
+- `data/slovlex/` – automatický rešeršný register verejných metadát Slov-Lexu.
+
+## Automatická rešerš Slov-Lex
+
+Workflow raz týždenne skontroluje štruktúrovaný register Všeobecných súdov SR aj starší register Judikáty. Nové výsledky predkladá ako koncept pull requestu; nevkladá ich priamo do hlavnej vetvy a nepublikuje plné texty bez kontroly.
+
+- [Automatický register Slov-Lex](judikatura/SLOVLEX-REGISTER.md)
+- [Metodika a nastavenie automatizácie](AUTOMATIZACIA-SLOVLEX.md)
 
 ## Pravidlá používania
 
