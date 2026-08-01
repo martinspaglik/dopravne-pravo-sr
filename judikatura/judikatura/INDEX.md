@@ -1,53 +1,43 @@
 # Register judikatúry
 
-Register je usporiadaný podľa ustanovení zákona č. 8/2009 Z. z. Jedno rozhodnutie môže byť uvedené pri viacerých ustanoveniach, ak ich súd priamo použil alebo podstatne vyložil.
+Každé rozhodnutie je uvedené pri všetkých ustanoveniach zákona č. 8/2009 Z. z., ktoré priamo použilo alebo podstatne vyložilo.
 
-## § 3 ods. 2 písm. c)
+## Prehľad podľa ustanovení
 
-### Povinnosť uposlúchnuť výzvu alebo pokyn policajta
+| Ustanovenie zákona č. 8/2009 Z. z. | Rozhodnutie | Právna otázka | Hlavný záver |
+|---|---|---|---|
+| [§ 3 ods. 2 písm. c)] | [NS SR, 4Sžo/55/2016](ns-4szo-55-2016.md) | Výzva policajta na odstránenie vozidla | Nerešpektovanie výzvy môže byť samostatne právne významné. |
+| [§ 23 ods. 1](../kapitoly/23-zastavenie-a-statie.md) | [NS SR, 10Sžd/1/2014](ns-10szd-1-2014.md) · [úplné znenie](plne-znenie/ns-10szd-1-2014.md) | Voľný priestor pri státí | Výklad pravidla 3 metre pre každý smer jazdy; charakter komunikácie. |
+| [§ 23 ods. 1](../kapitoly/23-zastavenie-a-statie.md) | [NS SR, 3Asan/10/2017](ns-3asan-10-2017.md) | Dôkazy pri zastavení a státí | Nestačí neoverené oznámenie a fotodokumentácia bez spoľahlivého preverenia. |
+| [§ 23 ods. 1](../kapitoly/23-zastavenie-a-statie.md) | [NS SR, 4Sžo/55/2016](ns-4szo-55-2016.md) | Státie na príjazdovej komunikácii | Treba preukázať šírkové pomery a konkrétne obmedzenie jazdy. |
+| § 25 ods. 1 písm. u) | [NS SR, 3Asan/10/2017](ns-3asan-10-2017.md) | Obmedzenie vjazdu autobusov | Obmedzenie vjazdu musí byť spoľahlivo preukázané. |
+| § 25 ods. 1 písm. u) | [NS SR, 4Sžo/55/2016](ns-4szo-55-2016.md) | Vjazd a výjazd pri zásobovaní | Preukázané obmedzenie vjazdu a výjazdu pri zásobovaní. |
+| § 41 ods. 1 | [NS SR, 10Sžd/1/2014](ns-10szd-1-2014.md) | Právna kvalifikácia skutku | Ustanovenie použité v právnej kvalifikácii skutku. |
+| § 43 ods. 1 | [NS SR, 10Sžd/1/2014](ns-10szd-1-2014.md) | Odstránenie prekážky | Význam výzvy na odstránenie vozidla tvoriaceho prekážku. |
+| § 137 ods. 2 písm. j) | [NS SR, 4Sžo/55/2016](ns-4szo-55-2016.md) | Závažné porušenie pravidiel | Súvislosť s nerešpektovaním výzvy policajta. |
 
-- [NS SR, 4Sžo/55/2016](ns-4szo-55-2016.md)  
-  Vodič nerešpektoval výzvu na odstránenie vozidla, ktoré obmedzovalo vjazd a výjazd pri objekte určenom na zásobovanie.
+## Vyhľadávanie podľa témy
 
-## § 23 ods. 1 – Zastavenie a státie
+### Šírka prejazdu, 3 metre, státie
 
-- [NS SR, 10Sžd/1/2014](ns-10szd-1-2014.md) · [úplné znenie](plne-znenie/ns-10szd-1-2014.md)  
-  Šírkové pomery pri státí, charakter komunikácie, 3 metre pre každý smer jazdy a odstránenie prekážky.
+- [10Sžd/1/2014](ns-10szd-1-2014.md)
+- [4Sžo/55/2016](ns-4szo-55-2016.md)
 
-- [NS SR, 3Asan/10/2017](ns-3asan-10-2017.md)  
-  Dôkazná hodnota oznámenia a fotodokumentácie; povinnosť správneho orgánu spoľahlivo zistiť skutkový stav.
+### Fotodokumentácia, oznámenie osoby a dokazovanie
 
-- [NS SR, 4Sžo/55/2016](ns-4szo-55-2016.md)  
-  Státie pri prístupovej komunikácii a preukazovanie obmedzenia prejazdu.
+- [3Asan/10/2017](ns-3asan-10-2017.md)
 
-## § 25 ods. 1 písm. u)
+### Vjazd, výjazd a zásobovanie
 
-### Zastavenie alebo státie pri vjazde a výjazde
+- [4Sžo/55/2016](ns-4szo-55-2016.md)
+- [3Asan/10/2017](ns-3asan-10-2017.md)
 
-- [NS SR, 3Asan/10/2017](ns-3asan-10-2017.md)  
-  Možné obmedzenie vjazdu autobusov nebolo dostatočne preukázané.
+### Charakter komunikácie, kataster a pasport
 
-- [NS SR, 4Sžo/55/2016](ns-4szo-55-2016.md)  
-  Preukázané obmedzenie vjazdu a výjazdu k objektu určenému na zásobovanie.
-
-## § 41 ods. 1
-
-- [NS SR, 10Sžd/1/2014](ns-10szd-1-2014.md)  
-  Rozhodnutie rieši porušenie § 41 ods. 1 v súvislosti s vytvorením prekážky cestnej premávky.
-
-## § 43 ods. 1 – Odstránenie prekážky cestnej premávky
-
-- [NS SR, 10Sžd/1/2014](ns-10szd-1-2014.md)  
-  Význam výzvy na odstránenie vozidla, ktoré vytvorilo prekážku cestnej premávky.
-
-## § 137 ods. 2 písm. j)
-
-### Závažné porušenie pravidiel cestnej premávky
-
-- [NS SR, 4Sžo/55/2016](ns-4szo-55-2016.md)  
-  Nerešpektovanie výzvy policajta v súvislosti s výkonom dohľadu nad bezpečnosťou a plynulosťou cestnej premávky.
+- [10Sžd/1/2014](ns-10szd-1-2014.md)
+- [4Sžo/55/2016](ns-4szo-55-2016.md)
 
 ## Súvisiace procesné predpisy
 
-- **§ 32 ods. 1 Správneho poriadku:** [NS SR, 3Asan/10/2017](ns-3asan-10-2017.md) – povinnosť presne a úplne zistiť skutkový stav.
-- **§ 22 ods. 1 písm. k) zákona o priestupkoch:** [NS SR, 10Sžd/1/2014](ns-10szd-1-2014.md).
+- **§ 32 ods. 1 Správneho poriadku:** [3Asan/10/2017](ns-3asan-10-2017.md)
+- **§ 22 ods. 1 písm. k) zákona o priestupkoch:** [10Sžd/1/2014](ns-10szd-1-2014.md)
