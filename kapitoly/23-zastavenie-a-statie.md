@@ -36,6 +36,37 @@ Pri každom prípade je potrebné objasniť najmä:
 - § 23 zákona o cestnej premávke – zastavenie a státie,
 - príslušné dopravné značenie a všeobecne záväzné predpisy upravujúce jeho význam.
 
+  ## 3.1 Legálne vymedzenie rozhodných pojmov
+
+Pri posudzovaní, či vozidlo stálo na vozovke, krajnici alebo chodníku, je potrebné vychádzať z legálnych definícií podľa § 2 ods. 2 zákona č. 8/2009 Z. z.
+
+### Chodník
+
+> „Chodníkom komunikácia alebo časť cesty určená pre chodcov, ktorá je spravidla oddelená od vozovky výškovo alebo iným spôsobom.“
+
+**Právny základ:** § 2 ods. 2 písm. g) zákona č. 8/2009 Z. z.
+
+### Krajnica
+
+> „Krajnicou časť cesty od kraja vozovky po kraj cesty.“
+
+**Právny základ:** § 2 ods. 2 písm. i) zákona č. 8/2009 Z. z.
+
+### Vozovka
+
+> „Vozovkou spevnená časť cesty určená predovšetkým na premávku motorových vozidiel.“
+
+**Právny základ:** § 2 ods. 2 písm. y) zákona č. 8/2009 Z. z.
+
+### Význam pre aplikáciu § 23
+
+Pred právnym posúdením je potrebné spoľahlivo zistiť, na ktorej časti komunikácie bolo vozidlo umiestnené. Samotné všeobecné označenie miesta účastníkom konania alebo policajtom nie je náhradou za objektívne zistenie jeho stavebného a dopravného usporiadania.
+
+Fotodokumentácia a prípadné meranie majú zachytiť najmä hranicu vozovky, prípadný obrubník alebo iné oddelenie plôch, šírkové usporiadanie komunikácie, dopravné značenie a presnú polohu vozidla.
+
+**Oficiálny zdroj znenia zákona:**  
+https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/8/
+
 ## 4. Dokazovanie
 
 Rozhodné skutkové okolnosti môžu byť preukazované najmä:
