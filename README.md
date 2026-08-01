@@ -9,6 +9,7 @@ Projekt slúži na systematické spracovanie vybraných ustanovení zákona o ce
 ## Aktuálne spracovávaná kapitola
 
 - [§ 23 – Zastavenie a státie](kapitoly/23-zastavenie-a-statie.md)
+- - [§ 25 – Zákaz zastavenia a státia](kapitoly/25-zakaz-zastavenia-a-statia.md)
 
 ## Štruktúra projektu
 
