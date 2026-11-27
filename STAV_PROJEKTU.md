@@ -4,18 +4,18 @@ Tento záznam aktualizovať po každej dávke práce; skutočný strom repozitá
 ## Overený stav repozitára
 - Verejný repozitár martinspaglik/dopravne-pravo-sr, hlavná vetva main.
 - Existujú README.md, INDEX.md, SKILL.md, METODIKA.md, ZDROJE.md a šablóna komentára.
-- V kapitoly/ existuje päť pracovných textov: 23-zastavenie-a-statie.md, 25-zakaz-zastavenia-a-statia.md, 23-ods-2-vyznacene-parkovacie-miesta.md 24-bezpecnost-pri-zastaveni-a-stati.md a 27-29-zeleznicne-priecestie.md. Nejde o schválené úplné komentáre.
-- Znenie od 01.10.2026: v zakony/008-2009/2026-10-01/ existuje README.md, KONTROLA.md a desať paragrafov: § 3, § 16 a § 22 až § 29. Protokol uvádza zdrojové porovnanie všetkých desiatich; ďalšie odborné schválenie nebolo vykonané.
+- V kapitoly/ existuje šesť pracovných textov: 23-zastavenie-a-statie.md, 25-zakaz-zastavenia-a-statia.md, 23-ods-2-vyznacene-parkovacie-miesta.md, 24-bezpecnost-pri-zastaveni-a-stati.md, 27-29-zeleznicne-priecestie.md a 4a-prechod-pre-chodcov.md. Nejde o schválené úplné komentáre.
+- Znenie od 01.10.2026: v zakony/008-2009/2026-10-01/ existuje README.md, KONTROLA.md a štrnásť paragrafov: § 1, § 2, § 3, § 4, § 4a, § 16 a § 22 až § 29. Protokol uvádza rozsah zdrojového porovnania všetkých štrnástich; ďalšie odborné schválenie nebolo vykonané.
 - Starší technický export mimo GitHubu: 160-stranový PDF zdroj, 187 rozpoznaných paragrafových nadpisov čl. I; 195 právnych textových súborov podľa predchádzajúceho pracovného záznamu. Export a importér nie sú v repozitári. Ak archív nie je dostupný, získať oficiálny PDF a reprodukovať import. Neoznačovať celý zákon za overený.
 - Evidované rozdiely: Slov-Lex uvádzal koniec účinnosti 30.11.2026, kontrolný portál 31.12.2028; rozdiely aj pri § 22 a § 25; vysvetlené čl. I bodmi 36–40 zákona č. 131/2026 Z. z. účinnými od 01.09.2026. Pozri KONTROLA.md. README časovej verzie opravené.
 - Register judikatúry je skutočne v judikatura/judikatura/INDEX.md. Sú tam aj ns-10szd-1-2014.md, ns-3asan-10-2017.md, ns-4szo-55-2016.md. V judikatura/plne-znenie/ existuje ns-10szd-1-2014.md. Existenciu súborov sme overili, nie všetky ich právne závery a anonymizáciu. Odkazy v hlavnom indexe, vnorenom registri a kapitolách § 23 a § 25 boli opravené; rozhodnutie 10Sžd/29/2014 je evidované len ako kandidát bez overeného oficiálneho zdroja a karty. Ďalšie odkazy a všetky karty ešte skontrolovať.
 - RAG vyhľadávač, automatické aktualizácie a úplný index nie sú implementované.
 
 ## Poradie ďalších krokov
-1. Pokračovať kontrolou ďalších paragrafov, najmä § 2 (úplné znenie), § 4 a § 4a; overiť úplnosť a hranice exportu. Evidovať každý overený paragraf. Rozdiely § 3, § 22, § 25 a § 28 už vysvetlené.
+1. Pokračovať kontrolou ďalších paragrafov, najmä § 5 až § 9 a § 53; overiť úplnosť a hranice exportu. Evidovať každý overený paragraf. Rozdiely § 3, § 22, § 25 a § 28 už vysvetlené; § 2 a § 4 majú neukončený úplný diff kontrolného portálu. Pri § 23 opravená evidencia zhody.
 2. Overiť tri existujúce karty judikatúry a ich oficiálne zdroje, doplniť chýbajúcu kartu 10Sžd/29/2014 len po zdrojovej kontrole. Skontrolovať ostatné interné odkazy.
 3. Dopracovať § 23, § 24 a § 25 podľa jednotnej šablóny, vrátane sporných otázok, výnimiek, dôkazov a relevantnej judikatúry; prednosť má dokončenie použiteľnej kapitoly, nie počet súborov.
-4. Získať oficiálne znenia rozhodnutí 5Stk/2/2024 a TN-26Sa/6/2022, evidovaných v judikatura/KANDIDATI.md; rešerš judikatúry z verejných súdnych zdrojov a oprávnene prístupnej knižnice Google Disku; deduplikácia, kontrola ECLI, citácií, právnej relevancie a anonymizácie.
+4. Získať oficiálne znenia rozhodnutí 5Stk/2/2024, TN-26Sa/6/2022 a BA-7Sa/81/2022, evidovaných v judikatura/KANDIDATI.md; rešerš judikatúry z verejných súdnych zdrojov a oprávnene prístupnej knižnice Google Disku; deduplikácia, kontrola ECLI, citácií, právnej relevancie a anonymizácie.
 5. Spracovať nasledujúcu a relevantné historické časové verzie, dôvodové správy a ďalšie ustanovenia; potom prepojiť zákon o priestupkoch a správny poriadok.
 6. Vybudovať a otestovať hybridný RAG index s časovými filtrami a zdrojovými citáciami.
 
@@ -33,3 +33,9 @@ Po každej dávke zapísať dátum, zmenené súbory, vykonanú kontrolu, neover
 - Pridaný pracovný komentár § 27–29 s dokazovaním, časovým rozlíšením a hypotetickým príkladom. Priama judikatúra, dôvodové správy a sankčné prepojenia ešte neoverené.
 - Založený register neoverených kandidátov k meraniu rýchlosti; oficiálne znenia dvoch identifikovaných rozhodnutí nezískané. Nevkladať do overeného RAG korpusu.
 - Ďalší krok: § 2, § 4 a § 4a, kontrola existujúcich kariet judikatúry a vyhľadanie oficiálnych rozsudkov. Odborné schválenie a úplný RAG import otvorené.
+
+## Ďalšia dávka 27.11.2026 – základné ustanovenia a priechody
+- Pridané kontrolované pracovné prepisy § 1, § 2, § 4 a § 4a, spolu 14 z 187 paragrafových súborov. § 2 a § 4 zahŕňajú poznámky z PDF. Pri § 4a vizuálne overenie str. 7, čl. I bod 20 a čl. X novely 131/2026. Pri § 2 a § 4 úplný diff kontrolného portálu ešte neukončený.
+- Pridaný pracovný komentár k § 4a: legislatívny kontext, všetkých päť odsekov, príklad a dôkazné otázky. Priama judikatúra a sankčné prepojenia neoverené.
+- Opravená evidencia kontrolného portálu pri § 23 ods. 1; zákonný text nezmenený. Nové kandidáty na rešerš BA-7Sa/81/2022 a 10Sžd/29/2014 (rozporné dátumy sekundárnych zdrojov). Bez oficiálneho znenia nejde o overenú judikatúru.
+- Ďalší krok: § 5 až § 9, § 53, overenie judikatúry z oficiálnych zdrojov a knižnice vlastníka. RAG a odborné schválenie zostávajú otvorené. Žiadne neverejné dokumenty nezverejnené.
