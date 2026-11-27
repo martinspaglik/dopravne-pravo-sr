@@ -22,7 +22,13 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 
 - Ďalšia kontrolná dávka: [§ 5](zakony/008-2009/2026-10-01/paragrafy/par-5.md), [§ 6](zakony/008-2009/2026-10-01/paragrafy/par-6.md), [§ 6a](zakony/008-2009/2026-10-01/paragrafy/par-6a.md), [§ 7](zakony/008-2009/2026-10-01/paragrafy/par-7.md), [§ 8](zakony/008-2009/2026-10-01/paragrafy/par-8.md), [§ 9](zakony/008-2009/2026-10-01/paragrafy/par-9.md), [§ 53](zakony/008-2009/2026-10-01/paragrafy/par-53.md).
 
+- [§ 10 – kontrolovaný prepis](zakony/008-2009/2026-10-01/paragrafy/par-10.md).
+
 ## Obsah podľa ustanovení zákona
+
+### Jazda v jazdných pruhoch
+
+- [§ 10 – pracovný komentár](kapitoly/10-jazda-v-jazdnych-pruhoch.md), všetkých 12 odsekov, prednosť, súbežná jazda, zipsovanie, pripájací pruh a záchranárska ulička.
 
 ### Chodci a priechody
 
