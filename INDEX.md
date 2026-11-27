@@ -9,8 +9,13 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - [Úvod projektu](README.md)
 - [Metodika spracovania](METODIKA.md)
 - [Zdroje](ZDROJE.md)
-- [Register judikatúry](judikatura/INDEX.md)
+- [Register judikatúry](judikatura/judikatura/INDEX.md)
 - [Aktuálne znenie zákona č. 8/2009 Z. z. – Slov-Lex](https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/8/)
+
+## Časovo identifikované znenia
+
+- [Verzia 01.10.2026 – 30.11.2026](zakony/008-2009/2026-10-01/README.md) · [protokol kontroly](zakony/008-2009/2026-10-01/KONTROLA.md)
+- Kontrolované pracovné prepisy: [§ 16](zakony/008-2009/2026-10-01/paragrafy/par-16.md), [§ 22](zakony/008-2009/2026-10-01/paragrafy/par-22.md), [§ 23](zakony/008-2009/2026-10-01/paragrafy/par-23.md), [§ 24](zakony/008-2009/2026-10-01/paragrafy/par-24.md), [§ 25](zakony/008-2009/2026-10-01/paragrafy/par-25.md).
 
 ## Obsah podľa ustanovení zákona
 
@@ -21,25 +26,28 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 | [§ 23](kapitoly/23-zastavenie-a-statie.md) | Zastavenie a státie; spôsob státia, voľný priestor, druhý rad | Spracováva sa |
 | [§ 25](kapitoly/25-zakaz-zastavenia-a-statia.md) | Zákaz zastavenia a státia; vjazdy, výjazdy a zásobovanie | Spracováva sa |
 
+- [§ 23 ods. 2 – vyznačené parkovacie miesta](kapitoly/23-ods-2-vyznacene-parkovacie-miesta.md) (pracovný výklad).
+
 ### Súvisiaca judikatúra k zastaveniu a státiu
 
-- [NS SR, 10Sžd/1/2014](judikatura/ns-10szd-1-2014.md)  
+> Staršie karty vyžadujú zdrojovú a odbornú kontrolu; označenia historických ustanovení sa nesmú bez kontroly prenášať do súčasného znenia.
+
+- [NS SR, 10Sžd/1/2014](judikatura/judikatura/ns-10szd-1-2014.md)  
   Pravidlo 3 metre pre každý smer jazdy; charakter komunikácie.
 
-- [NS SR, 10Sžd/29/2014](judikatura/ns-10szd-29-2014.md)  
-  Státie v protismere; zákaz zhoršenia postavenia obvineného po podaní odporu.
+- NS SR, 10Sžd/29/2014 – kandidát na doplnenie (ECLI:SK:NSSR:2014:4014200069.1); karta a oficiálny zdroj zatiaľ neoverené.
 
-- [NS SR, 3Asan/10/2017](judikatura/ns-3asan-10-2017.md)  
+- [NS SR, 3Asan/10/2017](judikatura/judikatura/ns-3asan-10-2017.md)  
   Dôkazná hodnota oznámenia a fotodokumentácie.
 
-- [NS SR, 4Sžo/55/2016](judikatura/ns-4szo-55-2016.md)  
+- [NS SR, 4Sžo/55/2016](judikatura/judikatura/ns-4szo-55-2016.md)  
   Obmedzenie vjazdu a výjazdu pri objekte určenom na zásobovanie.
 
 ## Pravidlá navigácie
 
 - Každá kapitola obsahuje výklad, praktické otázky a odkazy na relevantnú judikatúru.
 - Každé rozhodnutie obsahuje spisovú značku, ECLI, všetky dotknuté ustanovenia a právny záver.
-- Rozhodnutie patriace k viacerým paragrafom je uvedené pri každom z nich v [registri judikatúry](judikatura/INDEX.md).
+- Rozhodnutie patriace k viacerým paragrafom je uvedené pri každom z nich v [registri judikatúry](judikatura/judikatura/INDEX.md).
 - Ak je k dispozícii, karta rozhodnutia obsahuje aj odkaz na úplné anonymizované znenie alebo na verejný zdroj.
 
 ## Plánované kapitoly
