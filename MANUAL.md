@@ -65,3 +65,7 @@ Pri spracovaní každého relevantného slovenského ustanovenia vyhľadať obsa
 ## 14. Rozšírený cieľ a publikačné využitie
 
 Vlastník potvrdil rozšírenie projektu na komplexnú odbornú znalostnú databázu. Technické úlohy (členenie zákonov, inventarizácia, deduplikácia, metadáta, registre, kontrola zmien) postupne automatizovať; odborné texty tvoriť vo väčších tematických dávkach a overovať samostatne. Verejný repozitár nesmie obsahovať neverejné zdrojové podklady. Databázu navrhovať ako jednotný zdroj pre AI vyhľadávanie, odborné publikácie a metodické pomôcky. [Koncepcia knihy](publikacia/KONCEPCIA_KNIHY.md) je pracovný návrh budúceho vydania, nie schválený rukopis.
+
+## 15. Technický import zákonného textu
+
+Použiť [testovaný importér](scripts/import_8_2009.py) podľa [návodu a protokolu](scripts/README.md). Výstup sa považuje za technicky neoverený, nie za právne záväzný prepis. Vždy samostatný výstupný priečinok, kontrola konkrétneho PDF a časovej účinnosti. Nikdy automaticky neprepisovať kontrolované ustanovenia. Až následná kontrola normatívneho znenia, poznámok a príloh umožní zmenu stavu.
