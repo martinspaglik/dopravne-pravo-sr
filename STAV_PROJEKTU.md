@@ -72,3 +72,8 @@ Po každej dávke zapísať dátum, zmenené súbory, vykonanú kontrolu, neover
 - Pridaná komparatívna karta NSS ČR 1 As 196/2016-24, 24.05.2017, č. 3578/2017 Sb. NSS, body 15–18, overené v oficiálnom HTML a PDF texte. Vizuálny náhľad českého PDF nedostupný; ECLI a ďalší prieskum neoverené. Celkovo päť kariet rôzneho stavu kontroly. Priamy slovenský judikát k § 13 a § 14 v dávke nezistený.
 - Nová zdrojová zbierka je prístupná; Markdown podpriečinok obsahoval 10 .md súborov a jeden systémový súbor. V dvoch tematických zbierkach vyhľadaný doslovný termín obchádzanie bez výsledku. Úplná obsahová rešerš a inventarizácia po dokončení nahrávania otvorené. Originály nezmenené.
 - Rozšírená šablóna a manuál. Ďalší krok: § 15 a judikatúra k predchádzaniu, potom revízia § 16 podľa rozšírenej šablóny.
+
+## Dávka 27.11.2026 – české komparatívne zdroje
+- Pridaný register komparacia/CZ-361-2000.md a čiastkové porovnanie slovenského § 15 s českým § 17. Rozdiely najmä pri bočnom odstupe, signalizácii, križovatke a železničnom priecestí.
+- Český kontrolný portál poskytol znenie od 01.01.2026, oficiálna e-Sbírka neposkytla čitateľný text v dostupnom rozhraní. Právne záväzná česká verzia ešte neporovnaná. Slovenský zdroj: HTML Slov-Lex 01.10.2026–30.11.2026. Úplný komentár § 15 zostáva nasledujúcou úlohou.
+- Systematická komparácia doplnená do manuálu, šablóny a obnovovacieho promptu.
