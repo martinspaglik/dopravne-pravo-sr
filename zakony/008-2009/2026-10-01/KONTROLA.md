@@ -45,4 +45,6 @@ Pri ďalšej kontrole sú rozdiely aj v § 5, § 6, § 6a, § 8, § 9 a § 53. K
 | [§ 9](paragrafy/par-9.md) | 11 | PDF extrakcia a Slov-Lex; rozdiel ods. 1 a 3 |
 | [§ 53](paragrafy/par-53.md) | 36 | PDF vizuálne a Slov-Lex; kontrolný portál odlišný ods. 2 |
 
+| [§ 10](paragrafy/par-10.md) | 11–12 | PDF extrakcia, vizuálna kontrola a oba HTML zdroje: obsahová zhoda; rozdiel typografie jednotky rýchlosti; zachovaná pôvodná formulácia ods. 4 |
+
 Overenie sa vzťahuje výlučne na uvedené ustanovenia. Úplná kontrola 187 paragrafových súborov, príloh, poznámok, právnych prepojení, odborné schválenie a funkčný RAG index zostávajú otvorené. Zatiaľ sa nezverejňujú neverejné súdne rozhodnutia ani interné dokumenty.
