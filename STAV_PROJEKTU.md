@@ -87,3 +87,8 @@ Po každej dávke zapísať dátum, zmenené súbory, vykonanú kontrolu, neover
 - Vlastník potvrdil cieľ komplexnej odbornej znalostnej databázy slovenského dopravného, priestupkového a správneho práva pre AI. Pracovný plán počíta s automatizáciou technického importu a spracovaním väčších tematických celkov pri zachovaní odbornej kontroly.
 - Pridaná koncepcia budúcej knihy publikacia/KONCEPCIA_KNIHY.md a pravidlá využiteľnosti zdrojov na publikáciu; aktualizovaný manuál a obnovovací prompt. Názov a osnova sú návrhom, licenčná a vydavateľská politika ešte nerozhodnutá.
 - Stav obsahu sa touto dávkou nemení. Nasleduje návrh a implementácia technického importu, inventarizácia zdrojov a komentár § 15 až § 21. RAG, publikačný export a hotová kniha zatiaľ neexistujú.
+
+## Dávka 27.11.2026 – reprodukovateľný technický import v2
+- Implementovaný scripts/import_8_2009.py a dokumentácia scripts/README.md. Testovaný na pôvodnom 160-stranovom PDF s overeným SHA-256; 187 jedinečných paragrafových nadpisov, 195 úsekov, bezstratové opätovné spojenie textovej extrakcie. Ochrana pred nesprávnym vstupom a prepísaním výstupu otestovaná. Git blob zhodný s testovaným súborom.
+- Vytvorený samostatný lokálny ZIP technického exportu v2, vrátane manifestu, úplnej extrakcie a skriptu. Samotných 195 úsekov zatiaľ nezverejnených na GitHube; možno ich reprodukovať skriptom. Obsah 26 kontrolovaných paragrafových súborov nezmenený. Úseky ešte nie sú čisté právne jednotky; poznámky, hlavičky, medzititulky a grafické časti vyžadujú kontrolu.
+- Ďalší krok: automatizovaná inventarizácia a deduplikácia judikatúry; kontrola čistých normatívnych jednotiek a tematický komentár § 15 až § 21. Automatické plánované spúšťanie, RAG a publikačný export otvorené.
