@@ -16,3 +16,16 @@ Tento register nie je register overenej judikatúry. Kandidáti sa nesmú použ�
 - Správny súd v Bratislave, BA-7Sa/81/2022, podľa sekundárneho registra 03.06.2026, ECLI:SK:SpSBA:2026:1022201302.1. Potenciálne súvisí s aplikáciou rozhodnutia 5Stk/2/2024 pri meraní rýchlosti. [Sekundárny záznam](https://www.kauzis.sk/judikatura/r/ECLI%3ASK%3ASpSBA%3A2026%3A1022201302.1). Priamy oficiálny text nezískaný; záver, právoplatnosť a prieskum neoverené. Neindexovať ako overenú judikatúru.
 - NS SR, 10Sžd/29/2014, ECLI:SK:NSSR:2014:4014200069.1. Sekundárne registre uvádzajú odlišný dátum (11.11. a 12.11.2014). [Identifikačný záznam Merit](https://merit.slv.cz/ECLI%3ASK%3ANSSR%3A2014%3A4014200069.1), [identifikačný záznam Kauzis](https://www.kauzis.sk/judikatura/r/ECLI%3ASK%3ANSSR%3A2014%3A4014200069.1). Dátum a právny záver overiť z oficiálneho rozhodnutia pred vytvorením karty.
 - K 5Stk/2/2024: odborný článok Právne listy z 31.05.2026 obsahuje reprodukciu odôvodnenia a autorskú poznámku k rozsahu použiteľnosti. Ani autorstvo článku nenahrádza overenie originálu rozsudku. Priamy oficiálny zdroj zatiaľ nezískaný.
+
+## § 10 – jazda v jazdných pruhoch (rešerš 27.11.2026)
+
+Nasledujúce identifikátory pochádzajú zo sekundárnych výsledkov vyhľadávania. Úplné oficiálne znenia zatiaľ nezískané; overiť aj dátumy, výsledok konania a rozhodné historické znenie. Nejde o overené súdne závery.
+
+| Súd a spisová značka | ECLI podľa sekundárneho zdroja | Téma na preverenie |
+|---|---|---|
+| NS SR 10Sžd/34/2012 | ECLI:SK:NSSR:2013:1010201125.1 | Pripájací pruh, § 10 ods. 8 |
+| KS Banská Bystrica 16Co/197/2019 | ECLI:SK:KSBB:2020:6918202023.1 | Zmena jazdného pruhu, civilný spor; prenositeľnosť do správneho trestania |
+| MS Bratislava IV 52C/3/2023 | ECLI:SK:MSBA4:2024:1423202251.7 | Zmena pruhu a dokazovanie príčiny nehody; civilný spor |
+| KS Bratislava 15Co/38/2025 | ECLI:SK:KSBA:2025:1423202251.1 | Možný odvolací prieskum predchádzajúcej veci; overiť spojitosť a výsledok |
+
+Sekundárny identifikačný zdroj: https://www.kauzis.sk/judikatura/r/ECLI%3ASK%3ANSSR%3A2013%3A1010201125.1. Vyhľadávanie podľa spisovej značky a čísla konania na oficiálnych doménach NS SR a MS SR neposkytlo relevantný výsledok; pokračovať vo verejných registroch a v oprávnene prístupnej knižnici vlastníka. Neindexovať ako overené.
