@@ -18,7 +18,13 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - Ďalšie kontrolované prepisy: [§ 3](zakony/008-2009/2026-10-01/paragrafy/par-3.md), [§ 26](zakony/008-2009/2026-10-01/paragrafy/par-26.md), [§ 27](zakony/008-2009/2026-10-01/paragrafy/par-27.md), [§ 28](zakony/008-2009/2026-10-01/paragrafy/par-28.md), [§ 29](zakony/008-2009/2026-10-01/paragrafy/par-29.md).
 - Kontrolované pracovné prepisy: [§ 16](zakony/008-2009/2026-10-01/paragrafy/par-16.md), [§ 22](zakony/008-2009/2026-10-01/paragrafy/par-22.md), [§ 23](zakony/008-2009/2026-10-01/paragrafy/par-23.md), [§ 24](zakony/008-2009/2026-10-01/paragrafy/par-24.md), [§ 25](zakony/008-2009/2026-10-01/paragrafy/par-25.md).
 
+- Nové kontrolované prepisy: [§ 1](zakony/008-2009/2026-10-01/paragrafy/par-1.md), [§ 2](zakony/008-2009/2026-10-01/paragrafy/par-2.md), [§ 4](zakony/008-2009/2026-10-01/paragrafy/par-4.md), [§ 4a](zakony/008-2009/2026-10-01/paragrafy/par-4a.md).
+
 ## Obsah podľa ustanovení zákona
+
+### Chodci a priechody
+
+- [§ 4a – pracovný komentár](kapitoly/4a-prechod-pre-chodcov.md), účinnosť ustanovenia od 01.09.2026, dokazovanie a výnimka pre električku.
 
 ### Zastavenie a státie
 
