@@ -44,3 +44,7 @@ Každý samostatný problém má stabilný identifikátor, označenie paragrafu 
 ## Požadovaná hĺbka výkladu (rozšírenie 27.11.2026)
 
 Pri každom odseku a podľa významu aj každej samostatnej vete rozobrať jazykový, systematický a účelový výklad, adresáta, právne znaky, podmienky, výnimky a dôsledky. Rozlíšiť podobné právne pojmy a skutkové situácie; uviesť argumenty alternatívnych výkladov a vlastný odôvodnený záver s hranicami použiteľnosti. Ak je relevantné, samostatne preveriť § 137, § 22 zákona o priestupkoch, zavinenie, následok, príčinnú súvislosť, objektívnu zodpovednosť a konkrétne dôkazné požiadavky. Pridať hypotetické príklady odlišného výsledku a typické chyby pri právnej kvalifikácii. Dôvodové správy a judikatúru získavať z overiteľných zdrojov; žiadne umelé predlžovanie textu ani kopírovanie komerčných komentárov. Chýbajúci podklad označiť ako otvorenú úlohu. Odborná hĺbka má prednosť pred počtom spracovaných paragrafov. Pracovné príklady štruktúry: [§ 13](../kapitoly/13-jazda-pri-zastavkach.md), [§ 14](../kapitoly/14-obchadzanie.md).
+
+## Komparatívny výklad českého práva
+
+Ak existuje obsahový ekvivalent, uviesť konkrétne české ustanovenie zákona č. 361/2000 Sb., rozhodné časové znenie, zdroje, zhodné a odlišné právne znaky, relevantnú českú judikatúru a odôvodnenie prenositeľnosti do slovenského práva. Právne rozdiely nezamlčať, nevytvárať povinnosti ani sankcie analógiou na ujmu obvineného. Ak oficiálny český zdroj nie je dostupný, rozsah kontroly presne označiť. Pozri [metodiku komparácie](../komparacia/CZ-361-2000.md).
