@@ -44,3 +44,9 @@
 
 - Pridaný úplný kontrolovaný prepis všetkých 12 odsekov § 10 a vlastný pracovný komentár s dôkaznými otázkami a príkladmi. Celkovo 22 paragrafových súborov.
 - Evidované štyri neoverené kandidátske identifikátory judikatúry; bez oficiálnych znení. Aktualizované indexy, protokol a stav. Odborné schválenie otvorené.
+
+## 2026-11-27 – Integrácia existujúcej judikatúry
+
+- Inventarizovaných 137 Markdown súborov v zdrojovej knižnici; tri pravdepodobné duplicity s existujúcimi kartami. Pridaný tematický register a postup importu.
+- Pridaná zdrojovo kontrolovaná, minimalizovaná karta NSS SR 3Stk/14/2022 s oficiálnym zdrojom; bez kopírovania úplného súboru. Odborné schválenie a úplná deduplikácia otvorené.
+- Aktualizovaný manuál, indexy a stav projektu. Originály nezmenené.
