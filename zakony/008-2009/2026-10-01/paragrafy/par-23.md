@@ -24,4 +24,4 @@ kontrolny_zdroj: https://www.zakonypreludi.sk/zz/2009-8/znenie-20261001
 
 ---
 
-Kontrolná poznámka (nie je súčasťou zákona): všetkých päť odsekov porovnaných s PDF a oboma webovými zdrojmi. Súvisiaci odkaz: § 44 ods. 4. Odborné schválenie nebolo vykonané.
+Kontrolná poznámka (nie je súčasťou zákona): PDF a Slov-Lex: zhodné znenie. Pri opakovanej kontrole 27.11.2026 sa zistilo, že dostupné zobrazenie kontrolného portálu neobsahuje poslednú vetu ods. 1 o voľnom jazdnom pruhu pri zastavení. Pôvodný údaj o úplnej zhode zdrojov sa opravuje; normatívny text zostáva nezmenený. Súvisiaci odkaz: § 44 ods. 4. Odborné schválenie nebolo vykonané.
