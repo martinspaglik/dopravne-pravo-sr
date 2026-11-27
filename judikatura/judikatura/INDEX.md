@@ -43,3 +43,8 @@ Každé rozhodnutie je uvedené pri všetkých ustanoveniach zákona č. 8/2009 
 
 - **§ 32 ods. 1 Správneho poriadku:** [3Asan/10/2017](ns-3asan-10-2017.md)
 - **§ 22 ods. 1 písm. k) zákona o priestupkoch:** [10Sžd/1/2014](ns-10szd-1-2014.md)
+
+## Náhrada škody a znalecké dokazovanie – zdrojovo kontrolovaná karta
+
+- [NSS SR, 3Stk/14/2022](nsssr-3stk-14-2022.md), 25.04.2024, ECLI:SK:NSSSR:2024:8020200145.1; § 70 ods. 2 zákona o priestupkoch, § 77, dokazovanie. § 3, § 4 a § 20 zákona o cestnej premávke sú historický skutkový kontext, nie nosný právny výklad. Odborné schválenie a rozhodné historické znenia otvorené.
+- [Tematický register](../TEMATICKY_REGISTER.md) a [metodika importu](../IMPORT_Z_KNIZNICE.md).
