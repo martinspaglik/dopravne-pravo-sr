@@ -2,14 +2,16 @@
 
 Každé rozhodnutie je uvedené pri všetkých ustanoveniach zákona č. 8/2009 Z. z., ktoré priamo použilo alebo podstatne vyložilo.
 
+**Stav: pracovný register; právne závery kariet a anonymizácia vyžadujú samostatnú kontrolu.** Ustanovenia v tabuľke označujú historické znenie uvádzané v existujúcich kartách. Pri § 25 ods. 1 písm. u) je po novele č. 131/2026 Z. z. od 01.09.2026 zodpovedajúce ustanovenie označené písm. t); [časové znenie od 01.10.2026](../../zakony/008-2009/2026-10-01/paragrafy/par-25.md). Ďalšie historické citácie treba overiť podľa dátumu skutku.
+
 ## Prehľad podľa ustanovení
 
 | Ustanovenie zákona č. 8/2009 Z. z. | Rozhodnutie | Právna otázka | Hlavný záver |
 |---|---|---|---|
-| [§ 3 ods. 2 písm. c)] | [NS SR, 4Sžo/55/2016](ns-4szo-55-2016.md) | Výzva policajta na odstránenie vozidla | Nerešpektovanie výzvy môže byť samostatne právne významné. |
-| [§ 23 ods. 1](../kapitoly/23-zastavenie-a-statie.md) | [NS SR, 10Sžd/1/2014](ns-10szd-1-2014.md) · [úplné znenie](plne-znenie/ns-10szd-1-2014.md) | Voľný priestor pri státí | Výklad pravidla 3 metre pre každý smer jazdy; charakter komunikácie. |
-| [§ 23 ods. 1](../kapitoly/23-zastavenie-a-statie.md) | [NS SR, 3Asan/10/2017](ns-3asan-10-2017.md) | Dôkazy pri zastavení a státí | Nestačí neoverené oznámenie a fotodokumentácia bez spoľahlivého preverenia. |
-| [§ 23 ods. 1](../kapitoly/23-zastavenie-a-statie.md) | [NS SR, 4Sžo/55/2016](ns-4szo-55-2016.md) | Státie na príjazdovej komunikácii | Treba preukázať šírkové pomery a konkrétne obmedzenie jazdy. |
+| § 3 ods. 2 písm. c) | [NS SR, 4Sžo/55/2016](ns-4szo-55-2016.md) | Výzva policajta na odstránenie vozidla | Nerešpektovanie výzvy môže byť samostatne právne významné. |
+| [§ 23 ods. 1](../../kapitoly/23-zastavenie-a-statie.md) | [NS SR, 10Sžd/1/2014](ns-10szd-1-2014.md) · [úplné znenie](../plne-znenie/ns-10szd-1-2014.md) | Voľný priestor pri státí | Výklad pravidla 3 metre pre každý smer jazdy; charakter komunikácie. |
+| [§ 23 ods. 1](../../kapitoly/23-zastavenie-a-statie.md) | [NS SR, 3Asan/10/2017](ns-3asan-10-2017.md) | Dôkazy pri zastavení a státí | Nestačí neoverené oznámenie a fotodokumentácia bez spoľahlivého preverenia. |
+| [§ 23 ods. 1](../../kapitoly/23-zastavenie-a-statie.md) | [NS SR, 4Sžo/55/2016](ns-4szo-55-2016.md) | Státie na príjazdovej komunikácii | Treba preukázať šírkové pomery a konkrétne obmedzenie jazdy. |
 | § 25 ods. 1 písm. u) | [NS SR, 3Asan/10/2017](ns-3asan-10-2017.md) | Obmedzenie vjazdu autobusov | Obmedzenie vjazdu musí byť spoľahlivo preukázané. |
 | § 25 ods. 1 písm. u) | [NS SR, 4Sžo/55/2016](ns-4szo-55-2016.md) | Vjazd a výjazd pri zásobovaní | Preukázané obmedzenie vjazdu a výjazdu pri zásobovaní. |
 | § 41 ods. 1 | [NS SR, 10Sžd/1/2014](ns-10szd-1-2014.md) | Právna kvalifikácia skutku | Ustanovenie použité v právnej kvalifikácii skutku. |
