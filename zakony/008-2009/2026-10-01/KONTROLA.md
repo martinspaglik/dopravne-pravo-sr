@@ -16,6 +16,8 @@ Pri § 3 ods. 2 písm. c) kontrolný portál neuvádza vojenského policajta; pr
 
 Pri opakovanej kontrole § 23 ods. 1 sa na kontrolnom portáli nezobrazila posledná veta o voľnom jazdnom pruhu pri zastavení. PDF a Slov-Lex ju obsahujú. Predchádzajúci údaj o úplnej zhode sa opravuje; príčina rozdielu nebola zistená. V § 2 sú odlišné definície a ich označenia; v § 4 napr. ods. 2 písm. h), i), m), o), q) a ods. 4. Kontrolný portál neobsahuje § 4a vložený čl. I bodom 20 zákona č. 131/2026 Z. z. s účinnosťou 01.09.2026. Úplný diff § 2 a § 4 zostáva otvorený.
 
+Pri ďalšej kontrole sú rozdiely aj v § 5, § 6, § 6a, § 8, § 9 a § 53. Konkrétne rozdiely uvedené v jednotlivých súboroch a v tabuľke. Pri § 6a bola z technickej extrakcie odstránená poznámka 17a) patriaca k § 6 ods. 7. Úplný diff a priradenie všetkých zmien k novelizačným bodom ešte nie sú dokončené.
+
 ## Overené pracovné prepisy
 
 | Ustanovenie | Strana PDF | Výsledok |
@@ -34,5 +36,13 @@ Pri opakovanej kontrole § 23 ods. 1 sa na kontrolnom portáli nezobrazila posle
 | [§ 27](paragrafy/par-27.md) | 20 | PDF vizuálna kontrola a oba portály: obsahová zhoda |
 | [§ 28](paragrafy/par-28.md) | 20–21 | PDF vizuálna kontrola a Slov-Lex: zhoda; rozdiel kontrolného portálu vysvetlený novelou |
 | [§ 29](paragrafy/par-29.md) | 21 | PDF vizuálna kontrola a oba portály: zhoda |
+
+| [§ 5](paragrafy/par-5.md) | 7–8 | PDF extrakcia a Slov-Lex; poznámky z PDF; rozdiel ods. 1, 2 a chýbajúce ods. 7, 8 na kontrolnom portáli |
+| [§ 6](paragrafy/par-6.md) | 8–9 | PDF extrakcia a Slov-Lex; poznámka 17a) vizuálne; rozdiel ods. 4 |
+| [§ 6a](paragrafy/par-6a.md) | 9–10 | PDF extrakcia a Slov-Lex; kontrolný portál odlišný, končí písm. k); odstránená nesprávne vložená poznámka 17a) |
+| [§ 7](paragrafy/par-7.md) | 10 | PDF extrakcia a oba HTML zdroje: normatívna zhoda; poznámka z PDF |
+| [§ 8](paragrafy/par-8.md) | 10–11 | PDF extrakcia a Slov-Lex; poznámky z PDF; rozdiel ods. 1 písm. a) |
+| [§ 9](paragrafy/par-9.md) | 11 | PDF extrakcia a Slov-Lex; rozdiel ods. 1 a 3 |
+| [§ 53](paragrafy/par-53.md) | 36 | PDF vizuálne a Slov-Lex; kontrolný portál odlišný ods. 2 |
 
 Overenie sa vzťahuje výlučne na uvedené ustanovenia. Úplná kontrola 187 paragrafových súborov, príloh, poznámok, právnych prepojení, odborné schválenie a funkčný RAG index zostávajú otvorené. Zatiaľ sa nezverejňujú neverejné súdne rozhodnutia ani interné dokumenty.
