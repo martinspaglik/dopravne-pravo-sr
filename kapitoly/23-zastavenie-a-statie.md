@@ -10,7 +10,7 @@ Pracovný návrh. Pred publikovaním každej vecnej zmeny sa overí aktuálny pr
 - **Ustanovenie:** § 23 – Zastavenie a státie.
 - **Oficiálny zdroj:**  
   https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/8/
-- **Právny stav overený ku dňu:** bude doplnené po kontrole znenia ustanovenia.
+- **Právny stav:** znenie od 01.10.2026 do 30.11.2026; čiastková kontrola § 23 a citovaných definícií § 2 vykonaná 27.11.2026. [Kontrolované znenie § 23](../zakony/008-2009/2026-10-01/paragrafy/par-23.md). Judikatúra a úplný komentár zatiaľ nie sú odborne schválené.
 
 ## 1. Účel ustanovenia
 
@@ -44,19 +44,19 @@ Pri posudzovaní, či vozidlo stálo na vozovke, krajnici alebo chodníku, je po
 
 > „Chodníkom komunikácia alebo časť cesty určená pre chodcov, ktorá je spravidla oddelená od vozovky výškovo alebo iným spôsobom.“
 
-**Právny základ:** § 2 ods. 2 písm. g) zákona č. 8/2009 Z. z.
+**Právny základ:** § 2 ods. 2 písm. h) zákona č. 8/2009 Z. z.
 
 ### Krajnica
 
 > „Krajnicou časť cesty od kraja vozovky po kraj cesty.“
 
-**Právny základ:** § 2 ods. 2 písm. i) zákona č. 8/2009 Z. z.
+**Právny základ:** § 2 ods. 2 písm. j) zákona č. 8/2009 Z. z.
 
 ### Vozovka
 
 > „Vozovkou spevnená časť cesty určená predovšetkým na premávku motorových vozidiel.“
 
-**Právny základ:** § 2 ods. 2 písm. y) zákona č. 8/2009 Z. z.
+**Právny základ:** § 2 ods. 2 písm. aa) zákona č. 8/2009 Z. z.
 
 ### Význam pre aplikáciu § 23
 
@@ -73,7 +73,7 @@ https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/8/
 
 > „Zastavením uvedenie vozidla do pokoja na čas nevyhnutne potrebný na urýchlené nastúpenie alebo na vystúpenie prepravovaných osôb alebo na urýchlené naloženie alebo na zloženie nákladu.“
 
-**Právny základ:** § 2 ods. 2 písm. z) zákona č. 8/2009 Z. z.
+**Právny základ:** § 2 ods. 2 písm. ab) zákona č. 8/2009 Z. z.
 
 Zastavenie nie je určené iba krátkym časovým trvaním. Musí byť splnený aj jeho účel: urýchlené nastúpenie alebo vystúpenie osôb, prípadne urýchlené naloženie alebo zloženie nákladu. Čas, počas ktorého vozidlo stojí, musí byť na tento účel nevyhnutný.
 
@@ -81,7 +81,7 @@ Zastavenie nie je určené iba krátkym časovým trvaním. Musí byť splnený 
 
 > „Státím uvedenie vozidla do pokoja na dlhšie, ako je čas dovolený na zastavenie.“
 
-**Právny základ:** § 2 ods. 2 písm. u) zákona č. 8/2009 Z. z.
+**Právny základ:** § 2 ods. 2 písm. v) zákona č. 8/2009 Z. z.
 
 Ak vodič uvedie vozidlo do pokoja z iného dôvodu než na zákonom definované zastavenie, alebo prekročí čas potrebný na urýchlené vykonanie takéhoto úkonu, ide o státie.
 
@@ -89,7 +89,7 @@ Ak vodič uvedie vozidlo do pokoja z iného dôvodu než na zákonom definované
 
 > „Zastavením vozidla prerušenie jazdy z dôvodu nezávislého od vôle vodiča.“
 
-**Právny základ:** § 2 ods. 2 písm. aa) zákona č. 8/2009 Z. z.
+**Právny základ:** § 2 ods. 2 písm. ac) zákona č. 8/2009 Z. z.
 
 Ide najmä o situáciu, keď vodič nemôže pokračovať v jazde z objektívneho dôvodu, napríklad pre poruchu vozidla, dopravnú nehodu alebo inú okolnosť nezávislú od jeho vôle. Takúto situáciu treba dôsledne odlíšiť od dobrovoľného zastavenia alebo státia.
 
@@ -138,6 +138,10 @@ Meranie voľnej šírky musí vychádzať z reálneho postavenia vozidla a musí
 **Oficiálny zdroj znenia zákona:**  
 https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/8/
 
+## 3.4 Vzťah k ďalším odsekom
+
+K poslednej vete ods. 2 pozri [samostatný rozbor vyznačených parkovacích miest](23-ods-2-vyznacene-parkovacie-miesta.md). Ods. 3 až 5 a ďalšie vety ods. 2 vyžadujú samostatný podrobný komentár. Nové označenia definícií vyplývajú z čl. I bodov 1, 4, 7 a 9 [zákona č. 131/2026 Z. z.](https://static.slov-lex.sk/static/SK/ZZ/2026/131/vyhlasene_znenie.print.html). Citácie § 2 boli porovnané s [časovou verziou na Slov-Lexe](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html).
+
 ## 4. Dokazovanie
 
 Rozhodné skutkové okolnosti môžu byť preukazované najmä:
@@ -167,8 +171,8 @@ Bude priebežne dopĺňaná vo forme samostatných kariet s krátkym citátom, v
 
 | Právna otázka | Rozhodnutie | Praktický význam |
 |---|---|---|
-| Voľný priestor pri státí; pravidlo 3 metre pre každý smer jazdy | [NS SR, 10Sžd/1/2014](../judikatura/ns-10szd-1-2014.md) · [úplné znenie](../judikatura/plne-znenie/ns-10szd-1-2014.md) | Výklad šírkových pomerov, charakter komunikácie a odstránenie prekážky. |
-| Dôkazná hodnota fotografií a oznámenia osoby | [NS SR, 3Asan/10/2017](../judikatura/ns-3asan-10-2017.md) | Správny orgán musí preveriť dátum, čas, pôvod fotografie a reálnu dopravnú situáciu. |
-| Státie na príjazdovej komunikácii; obmedzenie prejazdu | [NS SR, 4Sžo/55/2016](../judikatura/ns-4szo-55-2016.md) | Súbeh § 23 ods. 1 a § 25 ods. 1 písm. u); potreba preukázať konkrétne obmedzenie vjazdu alebo výjazdu. |
+| Voľný priestor pri státí; pravidlo 3 metre pre každý smer jazdy | [NS SR, 10Sžd/1/2014](../judikatura/judikatura/ns-10szd-1-2014.md) · [úplné znenie](../judikatura/plne-znenie/ns-10szd-1-2014.md) | Výklad šírkových pomerov, charakter komunikácie a odstránenie prekážky. |
+| Dôkazná hodnota fotografií a oznámenia osoby | [NS SR, 3Asan/10/2017](../judikatura/judikatura/ns-3asan-10-2017.md) | Správny orgán musí preveriť dátum, čas, pôvod fotografie a reálnu dopravnú situáciu. |
+| Státie na príjazdovej komunikácii; obmedzenie prejazdu | [NS SR, 4Sžo/55/2016](../judikatura/judikatura/ns-4szo-55-2016.md) | Historické označenie § 25 ods. 1 písm. u) (od 01.09.2026 písm. t)); potreba preukázať konkrétne obmedzenie vjazdu alebo výjazdu. |
 
-Úplný register podľa všetkých ustanovení je v súbore [Register judikatúry](../judikatura/INDEX.md).
+Úplný register podľa všetkých ustanovení je v súbore [Register judikatúry](../judikatura/judikatura/INDEX.md).
