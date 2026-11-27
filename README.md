@@ -25,3 +25,14 @@ Obsah má pracovný a vzdelávací charakter. Pred použitím v konkrétnej veci
 ## Stav projektu
 
 Projekt je v počiatočnej fáze. Prvou spracovávanou témou je § 23 zákona o cestnej premávke – zastavenie a státie.
+
+## Obnova a pokračovanie projektu
+
+- [Manuál tvorby a obnovy](MANUAL.md)
+- [Hlavný prompt na pokračovanie](PROMPT_OBNOVENIE.md)
+- [Aktuálny stav a ďalšie úlohy](STAV_PROJEKTU.md)
+- [Pravidlá pre AI](SKILL.md)
+- [Šablóna komentára](sablony/komentar-paragraf.md)
+- [Šablóna karty judikatúry](sablony/karta-judikatury.md)
+
+Pri obnove projektu si najprv prečítajte manuál a stav projektu. Pracovné súbory mimo GitHubu a originálne podklady vyžadujú samostatnú zálohu.
