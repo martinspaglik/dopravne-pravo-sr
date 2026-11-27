@@ -49,3 +49,7 @@ Stavy: kandidat (identifikovaný, neoverený), technicky_spracovany (extrakcia b
 ## 10. Obnova po strate konverzácie alebo súborov
 Na GitHube zvoliť Code → Download ZIP pre aktuálnu snímku hlavnej vetvy; pre zálohu histórie použiť git clone (alebo git clone --mirror pre všetky referencie). Snímku uložiť na vlastný disk a oddelene na súkromné úložisko. Originály na Google Disku a pracovné exporty, ktoré ešte nie sú na GitHube, zálohovať samostatne. Nikdy neukladať prihlasovacie údaje ani tokeny do archívu.
 V novom chate priložiť ZIP a PROMPT_OBNOVENIE.md alebo poskytnúť prístup k repozitáru. AI musí načítať riadiace dokumenty, skutočný strom a stav; overiť, čo reálne existuje, nepredpokladať dostupnosť starých príloh alebo nástrojov. Pokračovať od prvej nedokončenej úlohy, nepísať duplicitné kapitoly. Pri chýbajúcom prístupe vytvoriť návrhy mimo repozitára a jasne označiť, čo nebolo uložené. Bez overenia neoznamovať úspešný zápis.
+
+## 11. Integrácia existujúcej judikatúry
+
+Pri ďalšej práci používať [postup importu](judikatura/IMPORT_Z_KNIZNICE.md) a [tematický register](judikatura/TEMATICKY_REGISTER.md). Zdrojové dokumenty ponechať na pôvodnom úložisku; do verejného repozitára prenášať len vhodné, overené a anonymizované podklady. Jeden judikát má jednu kartu, na ktorú môžu odkazovať viaceré tematické kategórie a ustanovenia. Ak úplný text nie je bezpečné zverejniť, vytvoriť minimalizovanú kartu s oficiálnym verejným odkazom. Evidovať zdrojové overenie oddelene od odborného schválenia.
