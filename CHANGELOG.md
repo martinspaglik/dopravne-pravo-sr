@@ -6,3 +6,11 @@
 - Overené uloženie nových súborov; doplnená navigácia v README.md.
 - Evidované otvorené právne kontroly, chybné odkazy v starších indexoch, rozdiel časových údajov medzi právnymi portálmi a chýbajúca implementácia RAG.
 - Obsah zákona ani existujúce odborné kapitoly sa touto zmenou nemenia.
+
+## 2026-11-27 – Kontrola § 22 až § 25 a časových odkazov
+
+- Pridané pracovné prepisy § 22, § 24 a § 25; celkovo päť kontrolovaných ustanovení v časovej verzii od 01.10.2026.
+- Na základe zákona č. 131/2026 Z. z. vysvetlené rozdiely so Zákonmi pre ľudí, opravené odkazy na § 2 a § 25 v pracovných komentároch. Historické citácie judikatúry zachované.
+- Pridaný vlastný pracovný komentár § 24; bez zatiaľ overenej priamej judikatúry.
+- Opravené konkrétne odkazy v indexoch a kapitolách, aktualizované README časovej verzie, KONTROLA.md a stavový záznam. Rozhodnutie 10Sžd/29/2014 označené za kandidáta na overenie.
+- Odborné schválenie, širšia kontrola judikatúry, úplný import a RAG zostávajú otvorené.
