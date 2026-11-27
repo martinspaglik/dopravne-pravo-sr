@@ -65,3 +65,7 @@
 ## 2026-11-27 – Systematická komparácia českého práva
 
 - Pridaný register komparatívnych zdrojov a čiastkové porovnanie predchádzania. Doplnené pravidlá v manuáli, šablóne a obnovovacom prompte. Oficiálne české časové znenie a úplný komentár § 15 otvorené.
+
+## 2026-11-27 – Sprístupnená ďalšia zbierka judikatúry
+
+- Potvrdený prístup k tematickej zbierke, čiastková inventarizácia a identifikácia kandidátov k § 15 a § 16. Pracovná rešerš rozhodnutí 5Stk/2/2024 a TN-26Sa/6/2022; oficiálna zdrojová kontrola otvorená. Aktualizovaný register kandidátov a stav. Originály nezmenené.
