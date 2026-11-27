@@ -27,3 +27,9 @@
 - Pridané § 1, § 2, § 4 a § 4a; celkom 14 kontrolovaných pracovných prepisov. § 2 a § 4 vrátane poznámok pod čiarou; úplný diff kontrolného portálu zostáva otvorený.
 - Pridaný vlastný pracovný komentár § 4a; opravený údaj o zhode § 23 ods. 1 s kontrolným portálom.
 - Doplnení kandidáti BA-7Sa/81/2022 a 10Sžd/29/2014; oficiálne rozhodnutia nezískané. Aktualizované indexy, kontrolný protokol a stav projektu. Odborné schválenie a RAG zatiaľ nie sú dokončené.
+
+## 2026-11-27 – Základné pojmy, povinnosti vodiča a ochrana chodcov
+
+- Pridané § 1, § 2, § 4 a § 4a; celkom 14 kontrolovaných pracovných prepisov. § 2 a § 4 vrátane poznámok pod čiarou; úplný diff kontrolného portálu zostáva otvorený.
+- Pridaný vlastný pracovný komentár § 4a; opravený údaj o zhode § 23 ods. 1 s kontrolným portálom.
+- Doplnení kandidáti BA-7Sa/81/2022 a 10Sžd/29/2014; oficiálne rozhodnutia nezískané. Aktualizované indexy, kontrolný protokol a stav projektu. Odborné schválenie a RAG zatiaľ nie sú dokončené.
