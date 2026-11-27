@@ -6,6 +6,9 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 
 ## Základné dokumenty
 
+- [Tematický register judikatúry](judikatura/TEMATICKY_REGISTER.md)
+- [Postup importu zo zdrojovej knižnice](judikatura/IMPORT_Z_KNIZNICE.md)
+
 - [Úvod projektu](README.md)
 - [Metodika spracovania](METODIKA.md)
 - [Zdroje](ZDROJE.md)
