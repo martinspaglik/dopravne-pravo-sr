@@ -25,3 +25,7 @@ Jedno rozhodnutie, jedna karta; viacero tematických a paragrafových odkazov. K
 | Cyklisti, chodci a malé elektrické vozidlá | § 2, § 4a, § 52–55b | rešerš |
 
 Kategórie nezakladajú právnu kvalifikáciu. Ustanovenia a ich časovú účinnosť treba vždy overiť. Zoznam je navigačná vrstva, nie hotový RAG index.
+
+## Obchádzanie a predchádzanie
+
+[Český NSS 1 As 196/2016-24](judikatura/cz-nss-1as-196-2016-24.md) – komparatívna judikatúra; [komentár § 14](../kapitoly/14-obchadzanie.md), § 15 ods. 5 písm. j), § 4a ods. 4. Nejde o záväzný slovenský precedens.
