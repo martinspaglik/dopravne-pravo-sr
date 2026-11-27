@@ -16,3 +16,7 @@ Stav k 27.11.2026. Tento dokument stanovuje pracovný postup pre zaradenie exist
 - Nezamieňať počet súborov s počtom unikátnych judikátov.
 - Odborné schválenie vlastníkom je samostatný stav; kontrola zdroja ho nenahrádza.
 - Tematická kategorizácia je viacnásobná, bez kopírovania toho istého rozsudku do každej kategórie.
+
+## Ďalšia zdrojová zbierka
+
+Vlastník nahráva ďalšiu tematicky usporiadanú zbierku súdnych rozhodnutí. Po potvrdení dokončenia nahrávania overiť prístup, inventarizovať súbory a podpriečinky, porovnať ich s existujúcim Markdown a PDF korpusom a registrom ECLI. Zachovať originály a kopírovať iba vhodné overené anonymizované materiály; súkromné cesty a identifikátory nezverejňovať.
