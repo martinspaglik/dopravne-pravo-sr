@@ -2,7 +2,7 @@
 Verzia 1.0 | 27.11.2026
 
 ## 1. Cieľ projektu
-Vybudovať vlastný slovenský odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke s judikatúrou, metodikou dokazovania a praktickými príkladmi. Cieľovou skupinou sú najmä policajti a správne orgány rozhodujúce v dopravných a priestupkových veciach. Nad databázou má neskôr fungovať hybridné vyhľadávanie (presná zhoda, fulltext a významové RAG vyhľadávanie). Vzorom je odborná úroveň komentárovej literatúry, nie kopírovanie jej textu.
+Vybudovať komplexnú odbornú znalostnú databázu slovenského dopravného, priestupkového a správneho práva, pripravenú na využívanie umelou inteligenciou. Prvou obsahovou oblasťou je vlastný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke s judikatúrou, metodikou dokazovania a praktickými príkladmi. Cieľovou skupinou sú najmä policajti a správne orgány rozhodujúce v dopravných a priestupkových veciach. Nad databázou má neskôr fungovať hybridné vyhľadávanie (presná zhoda, fulltext a významové RAG vyhľadávanie). Vzorom je odborná úroveň komentárovej literatúry, nie kopírovanie jej textu.
 
 ## 2. Dokumenty riadiace projekt
 - [SKILL.md](SKILL.md): právne a zdrojové pravidlá pre AI.
@@ -61,3 +61,7 @@ Od dávky § 13 a § 14 používať rozšírenú šablónu: výklad po odsekoch 
 ## 13. Systematická komparácia českého práva
 
 Pri spracovaní každého relevantného slovenského ustanovenia vyhľadať obsahovo zodpovedajúce ustanovenie zákona č. 361/2000 Sb., jeho časové znenie, dôvodové správy a relevantnú českú judikatúru. Český odborný komentár použiť ako podnet na vlastnú analýzu a dohľadanie pôvodných zdrojov; chránený text nezverejňovať. Samostatne porovnať podmienky, adresátov, výnimky a právne následky a odôvodniť prenositeľnosť. Výsledok označiť ako komparáciu, nie záväzné slovenské právo. Zdrojový register a metodika: [CZ-361-2000](komparacia/CZ-361-2000.md).
+
+## 14. Rozšírený cieľ a publikačné využitie
+
+Vlastník potvrdil rozšírenie projektu na komplexnú odbornú znalostnú databázu. Technické úlohy (členenie zákonov, inventarizácia, deduplikácia, metadáta, registre, kontrola zmien) postupne automatizovať; odborné texty tvoriť vo väčších tematických dávkach a overovať samostatne. Verejný repozitár nesmie obsahovať neverejné zdrojové podklady. Databázu navrhovať ako jednotný zdroj pre AI vyhľadávanie, odborné publikácie a metodické pomôcky. [Koncepcia knihy](publikacia/KONCEPCIA_KNIHY.md) je pracovný návrh budúceho vydania, nie schválený rukopis.
