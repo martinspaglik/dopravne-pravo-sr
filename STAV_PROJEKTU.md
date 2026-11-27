@@ -52,3 +52,9 @@ Po každej dávke zapísať dátum, zmenené súbory, vykonanú kontrolu, neover
 - Pridaný pracovný komentár všetkých odsekov § 10, s rozlíšením ods. 6 až 8 a 10, dôkaznými otázkami a príkladmi. Dôvodové správy, sankčné väzby, podrobná história a odborné schválenie otvorené.
 - Štyri kandidátske identifikátory judikatúry v KANDIDATI.md; oficiálne znenia neoverené. Rešerš v knižnici vlastníka k § 10 v tejto dávke nevykonaná.
 - Ďalší krok: § 11 a § 12; overiť kandidátov judikatúry. Žiadne neverejné materiály zverejnené.
+
+## Dávka 27.11.2026 – integrácia existujúcej knižnice
+- Inventarizovaných 137 Markdown súborov v oprávnene prístupnej zdrojovej knižnici; nejde o potvrdený počet jedinečných rozhodnutí. Tri názvy zodpovedajú existujúcim kartám (10Sžd/1/2014, 3Asan/10/2017, 4Sžo/55/2016); úplná deduplikácia nevykonaná.
+- Pridaná karta NSS SR 3Stk/14/2022 (ECLI:SK:NSSSR:2024:8020200145.1), identifikácia, výrok a nosné body porovnané s oficiálnym PDF. Úplný zdrojový súbor nebol kopírovaný do verejného repozitára; zverejnená iba minimalizovaná karta. Celkovo štyri existujúce karty rôzneho stavu kontroly; historické znenia a odborné schválenie otvorené.
+- Pridaný tematický register a metodika importu, prepojené s manuálom a indexom. Tematické členenie vychádza z agendy vlastníka; presná staršia adresárová štruktúra zo snímky sa v tejto dávke nepodarila lokalizovať. Pôvodné dokumenty nezmenené.
+- Nasledujúca dávka: systematická deduplikácia 137 súborov, overovanie verejných zdrojov a anonymizácie, import vhodných kariet po témach súbežne so spracovaním § 11 a ďalších ustanovení. Automatický RAG index ešte nie je implementovaný.
