@@ -16,3 +16,7 @@ Pri každej kapitole sa drž šablóny. Vysvetli normu po odsekoch, jej účel, 
 Pokračuj od prvej nedokončenej úlohy v STAV_PROJEKTU.md, ak neurčím inú prioritu. Pracuj po kontrolovateľných dávkach. Zachovaj existujúce súbory a históriu; aktualizuj ich iba v potrebnom rozsahu. Pred zápisom skontroluj verejnosť a bezpečnosť obsahu. Zmeny ulož do repozitára, ak máš oprávnenie, a over readback. Po každej dávke aktualizuj STAV_PROJEKTU.md a CHANGELOG.md, prípadne indexy. Uveď konkrétne výsledky, odkazy, rozsah overenia a otvorené úlohy. Ak zápis alebo zdroj nie je dostupný, priprav súbory mimo repozitára a oznám obmedzenie. Nevykazuj neuskutočnenú prácu ako hotovú.
 
 Začni kontrolou aktuálneho stavu a pokračuj najbližšou nedokončenou úlohou.
+
+## Doplňujúci pokyn – české právo
+
+Pri každom relevantnom paragrafe systematicky využívaj český zákon č. 361/2000 Sb., jeho historické znenia, české oficiálne súdne rozhodnutia a odbornú literatúru ako komparatívne zdroje. Najprv načítaj komparacia/CZ-361-2000.md. Porovnaj presné právne znaky a vysvetli, čo je a čo nie je prenositeľné. Nevydávaj české pravidlá za slovenské a nekopíruj chránené komentáre. Ak nie sú zdroje dostupné, označ medzeru.
