@@ -40,3 +40,7 @@ Oficiálne URL, dátum kontroly, rozsah overenia, nevyriešené otázky, odborn�
 
 ## Indexovanie pre RAG
 Každý samostatný problém má stabilný identifikátor, označenie paragrafu a odseku, časové znenie, typ obsahu (norma, výklad, judikatúra, príklad), zdroj a stav overenia. Výklad nesmie pri vyhľadávaní nahradiť text normy.
+
+## Požadovaná hĺbka výkladu (rozšírenie 27.11.2026)
+
+Pri každom odseku a podľa významu aj každej samostatnej vete rozobrať jazykový, systematický a účelový výklad, adresáta, právne znaky, podmienky, výnimky a dôsledky. Rozlíšiť podobné právne pojmy a skutkové situácie; uviesť argumenty alternatívnych výkladov a vlastný odôvodnený záver s hranicami použiteľnosti. Ak je relevantné, samostatne preveriť § 137, § 22 zákona o priestupkoch, zavinenie, následok, príčinnú súvislosť, objektívnu zodpovednosť a konkrétne dôkazné požiadavky. Pridať hypotetické príklady odlišného výsledku a typické chyby pri právnej kvalifikácii. Dôvodové správy a judikatúru získavať z overiteľných zdrojov; žiadne umelé predlžovanie textu ani kopírovanie komerčných komentárov. Chýbajúci podklad označiť ako otvorenú úlohu. Odborná hĺbka má prednosť pred počtom spracovaných paragrafov. Pracovné príklady štruktúry: [§ 13](../kapitoly/13-jazda-pri-zastavkach.md), [§ 14](../kapitoly/14-obchadzanie.md).
