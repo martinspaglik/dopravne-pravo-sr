@@ -57,3 +57,7 @@ Pri ďalšej práci používať [postup importu](judikatura/IMPORT_Z_KNIZNICE.md
 ## 12. Rozšírená odborná hĺbka komentára
 
 Od dávky § 13 a § 14 používať rozšírenú šablónu: výklad po odsekoch a významovo samostatných vetách; definície, jazykové, systematické a účelové argumenty; sporné situácie a alternatívne výklady; konkrétne dôkazné a sankčné otázky, príklady s odlišnými skutkovými predpokladmi. Pri judikatúre rozlíšiť slovenské rozhodnutia a zahraničné komparatívne zdroje. Odborná hĺbka má prednosť pred rýchlosťou a počtom kapitol; nevyplňovať chýbajúcu rešerš domnienkami. Pracovné vzory: [§ 13](kapitoly/13-jazda-pri-zastavkach.md) a [§ 14](kapitoly/14-obchadzanie.md).
+
+## 13. Systematická komparácia českého práva
+
+Pri spracovaní každého relevantného slovenského ustanovenia vyhľadať obsahovo zodpovedajúce ustanovenie zákona č. 361/2000 Sb., jeho časové znenie, dôvodové správy a relevantnú českú judikatúru. Český odborný komentár použiť ako podnet na vlastnú analýzu a dohľadanie pôvodných zdrojov; chránený text nezverejňovať. Samostatne porovnať podmienky, adresátov, výnimky a právne následky a odôvodniť prenositeľnosť. Výsledok označiť ako komparáciu, nie záväzné slovenské právo. Zdrojový register a metodika: [CZ-361-2000](komparacia/CZ-361-2000.md).
