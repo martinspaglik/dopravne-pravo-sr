@@ -39,3 +39,8 @@
 - Pridané prepisy § 5, § 6, § 6a, § 7, § 8, § 9 a § 53; celkovo 21 zdrojovo kontrolovaných pracovných prepisov.
 - Pridaný pracovný komentár § 53 a vzťahu k § 4a.
 - Aktualizované protokol kontroly, index a stav projektu; rozdiely kontrolného portálu evidované. Odborné schválenie a overenie judikatúry otvorené.
+
+## 2026-11-27 – Jazda v jazdných pruhoch (§ 10)
+
+- Pridaný úplný kontrolovaný prepis všetkých 12 odsekov § 10 a vlastný pracovný komentár s dôkaznými otázkami a príkladmi. Celkovo 22 paragrafových súborov.
+- Evidované štyri neoverené kandidátske identifikátory judikatúry; bez oficiálnych znení. Aktualizované indexy, protokol a stav. Odborné schválenie otvorené.
