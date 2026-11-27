@@ -11,3 +11,8 @@ Tento register nie je register overenej judikatúry. Kandidáti sa nesmú použ�
 - [Sekundárny identifikačný záznam](https://www.kauzis.sk/judikatura/r/ECLI%3ASK%3ANSSSR%3A2025%3A3022200235.1)
 - [Sekundárny odborný článok](https://www.pravnelisty.sk/rozhodnutia/a1724-zohladnenie-odchylky-merania-cestnej-rychlosti-laserovym-meracom-rychlosti)
 - Ďalší krok: vyhľadať v oficiálnom registri NSS SR a MS SR podľa spisovej značky a identifikátora súdneho spisu 3022200235; porovnať s oprávnene dostupnou knižnicou vlastníka. Overiť rozsah záveru, prípadný ďalší prieskum a odlišné rozhodnutia. Nepreberať automaticky závery o laserových rýchlomeroch na analyzátory alkoholu.
+
+## Doplnenie rešerše 27.11.2026
+- Správny súd v Bratislave, BA-7Sa/81/2022, podľa sekundárneho registra 03.06.2026, ECLI:SK:SpSBA:2026:1022201302.1. Potenciálne súvisí s aplikáciou rozhodnutia 5Stk/2/2024 pri meraní rýchlosti. [Sekundárny záznam](https://www.kauzis.sk/judikatura/r/ECLI%3ASK%3ASpSBA%3A2026%3A1022201302.1). Priamy oficiálny text nezískaný; záver, právoplatnosť a prieskum neoverené. Neindexovať ako overenú judikatúru.
+- NS SR, 10Sžd/29/2014, ECLI:SK:NSSR:2014:4014200069.1. Sekundárne registre uvádzajú odlišný dátum (11.11. a 12.11.2014). [Identifikačný záznam Merit](https://merit.slv.cz/ECLI%3ASK%3ANSSR%3A2014%3A4014200069.1), [identifikačný záznam Kauzis](https://www.kauzis.sk/judikatura/r/ECLI%3ASK%3ANSSR%3A2014%3A4014200069.1). Dátum a právny záver overiť z oficiálneho rozhodnutia pred vytvorením karty.
+- K 5Stk/2/2024: odborný článok Právne listy z 31.05.2026 obsahuje reprodukciu odôvodnenia a autorskú poznámku k rozsahu použiteľnosti. Ani autorstvo článku nenahrádza overenie originálu rozsudku. Priamy oficiálny zdroj zatiaľ nezískaný.
