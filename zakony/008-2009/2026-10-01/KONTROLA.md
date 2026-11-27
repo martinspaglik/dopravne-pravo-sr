@@ -14,14 +14,20 @@ Pri § 25 ods. 1 kontrolný portál nezohľadňuje vypustenie pôvodného písm.
 
 Pri § 3 ods. 2 písm. c) kontrolný portál neuvádza vojenského policajta; pri § 28 písm. a) neuvádza signál červenej farby „Stoj!“. Zmeny vyplývajú z čl. I bodov 11 a 41 zákona č. 131/2026 Z. z. a čl. X (účinnosť 01.09.2026). Pri § 27 ods. 3 kontrolný portál používa odlišný typografický zápis jednotky rýchlosti; vecná zhoda.
 
+Pri opakovanej kontrole § 23 ods. 1 sa na kontrolnom portáli nezobrazila posledná veta o voľnom jazdnom pruhu pri zastavení. PDF a Slov-Lex ju obsahujú. Predchádzajúci údaj o úplnej zhode sa opravuje; príčina rozdielu nebola zistená. V § 2 sú odlišné definície a ich označenia; v § 4 napr. ods. 2 písm. h), i), m), o), q) a ods. 4. Kontrolný portál neobsahuje § 4a vložený čl. I bodom 20 zákona č. 131/2026 Z. z. s účinnosťou 01.09.2026. Úplný diff § 2 a § 4 zostáva otvorený.
+
 ## Overené pracovné prepisy
 
 | Ustanovenie | Strana PDF | Výsledok |
 |---|---|---|
+| [§ 1](paragrafy/par-1.md) | 1 | PDF extrakcia a oba portály: zhoda |
+| [§ 2](paragrafy/par-2.md) | 1–3 | PDF extrakcia a Slov-Lex: normatívny text; poznámky z PDF; kontrolný portál odlišný |
 | [§ 3](paragrafy/par-3.md) | 4 | PDF vizuálna kontrola a Slov-Lex: zhoda; rozdiel kontrolného portálu vysvetlený novelou; poznámka 5 zachovaná |
+| [§ 4](paragrafy/par-4.md) | 4–7 | PDF extrakcia a Slov-Lex: normatívny text; poznámky z PDF; kontrolný portál odlišný |
+| [§ 4a](paragrafy/par-4a.md) | 7 | PDF vizuálne a Slov-Lex: zhoda; kontrolný portál ustanovenie neobsahuje |
 | [§ 16](paragrafy/par-16.md) | 15 | PDF, Slov-Lex a kontrolný portál: obsahová zhoda; typografický rozdiel jednotky rýchlosti |
 | [§ 22](paragrafy/par-22.md) | 17 | PDF extrakcia a Slov-Lex: zhoda; kontrolný portál rozdiel vysvetlený novelou |
-| [§ 23](paragrafy/par-23.md) | 18 | PDF, Slov-Lex a kontrolný portál: zhoda |
+| [§ 23](paragrafy/par-23.md) | 18 | PDF a Slov-Lex: zhoda; kontrolný portál v dostupnom zobrazení vynecháva poslednú vetu ods. 1 |
 | [§ 24](paragrafy/par-24.md) | 18 | PDF extrakcia, Slov-Lex, kontrolný portál: zhoda |
 | [§ 25](paragrafy/par-25.md) | 19 | PDF extrakcia, vizuálna kontrola a Slov-Lex: zhoda; kontrolný portál rozdiel vysvetlený novelou |
 | [§ 26](paragrafy/par-26.md) | 20 | PDF vizuálna kontrola a oba portály: zhoda |
