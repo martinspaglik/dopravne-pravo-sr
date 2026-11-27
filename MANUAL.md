@@ -53,3 +53,7 @@ V novom chate priložiť ZIP a PROMPT_OBNOVENIE.md alebo poskytnúť prístup k 
 ## 11. Integrácia existujúcej judikatúry
 
 Pri ďalšej práci používať [postup importu](judikatura/IMPORT_Z_KNIZNICE.md) a [tematický register](judikatura/TEMATICKY_REGISTER.md). Zdrojové dokumenty ponechať na pôvodnom úložisku; do verejného repozitára prenášať len vhodné, overené a anonymizované podklady. Jeden judikát má jednu kartu, na ktorú môžu odkazovať viaceré tematické kategórie a ustanovenia. Ak úplný text nie je bezpečné zverejniť, vytvoriť minimalizovanú kartu s oficiálnym verejným odkazom. Evidovať zdrojové overenie oddelene od odborného schválenia.
+
+## 12. Rozšírená odborná hĺbka komentára
+
+Od dávky § 13 a § 14 používať rozšírenú šablónu: výklad po odsekoch a významovo samostatných vetách; definície, jazykové, systematické a účelové argumenty; sporné situácie a alternatívne výklady; konkrétne dôkazné a sankčné otázky, príklady s odlišnými skutkovými predpokladmi. Pri judikatúre rozlíšiť slovenské rozhodnutia a zahraničné komparatívne zdroje. Odborná hĺbka má prednosť pred rýchlosťou a počtom kapitol; nevyplňovať chýbajúcu rešerš domnienkami. Pracovné vzory: [§ 13](kapitoly/13-jazda-pri-zastavkach.md) a [§ 14](kapitoly/14-obchadzanie.md).
