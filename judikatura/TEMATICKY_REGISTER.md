@@ -1,0 +1,27 @@
+# Tematický register judikatúry
+
+Jedno rozhodnutie, jedna karta; viacero tematických a paragrafových odkazov. Kategórie vychádzajú z praktických potrieb dopravnej a priestupkovej agendy. Prázdna kategória je plán rešerše, nie dôkaz, že judikatúra neexistuje.
+
+| Téma | Východiskové ustanovenia / oblasti | Karty |
+|---|---|---|
+| Alkohol | § 4 zákona č. 8/2009, zákon č. 219/1996 | rešerš |
+| Návykové látky a odmietnutie vyšetrenia | § 4, zákon č. 219/1996 | rešerš |
+| Dopravné nehody a príčinná súvislosť | § 64–66, pravidlá jazdy | [3Stk/14/2022](judikatura/nsssr-3stk-14-2022.md) – tematická súvislosť, náhrada škody |
+| Náhrada škody | § 70 zákona č. 372/1990 | [3Stk/14/2022](judikatura/nsssr-3stk-14-2022.md) – body 23–28 |
+| Zastavenie, státie, parkovanie a dopravné značenie | § 23–25 | [starší pracovný register](judikatura/INDEX.md) |
+| Držiteľ a prevádzkovateľ vozidla | § 6, § 6a, objektívna zodpovednosť | rešerš |
+| Rýchlosť jazdy a metrológia | § 16, zákon č. 157/2018 | [kandidáti](KANDIDATI.md) |
+| Jazda v pruhoch a prednosť | § 10, § 20 | [kandidáti § 10](KANDIDATI.md); [3Stk/14/2022](judikatura/nsssr-3stk-14-2022.md) – § 20 len historický skutkový kontext |
+| Telefonovanie | § 4, § 6a | rešerš |
+| Kamerové záznamy a fotodokumentácia | dokazovanie, ochrana údajov | rešerš |
+| Výpovede policajtov, svedkov a hodnotenie dôkazov | správny poriadok | rešerš |
+| Znalecké dokazovanie | § 32 správneho poriadku | [3Stk/14/2022](judikatura/nsssr-3stk-14-2022.md) – body 23–24, 27–28 |
+| Doručovanie, fikcia doručenia | procesné predpisy | rešerš |
+| Nazeranie do spisu | procesné predpisy | rešerš |
+| Sankcie a ukladanie pokút | zákon č. 372/1990 | rešerš |
+| Zadržanie vodičského preukazu, odobratie oprávnenia | § 70, § 91–93 | rešerš |
+| Zdravotná a psychická spôsobilosť | príslušné ustanovenia zákona | rešerš |
+| Blokové konanie | zákon č. 372/1990 | rešerš |
+| Cyklisti, chodci a malé elektrické vozidlá | § 2, § 4a, § 52–55b | rešerš |
+
+Kategórie nezakladajú právnu kvalifikáciu. Ustanovenia a ich časovú účinnosť treba vždy overiť. Zoznam je navigačná vrstva, nie hotový RAG index.
