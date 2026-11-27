@@ -29,3 +29,12 @@ Nasledujúce identifikátory pochádzajú zo sekundárnych výsledkov vyhľadáv
 | KS Bratislava 15Co/38/2025 | ECLI:SK:KSBA:2025:1423202251.1 | Možný odvolací prieskum predchádzajúcej veci; overiť spojitosť a výsledok |
 
 Sekundárny identifikačný zdroj: https://www.kauzis.sk/judikatura/r/ECLI%3ASK%3ANSSR%3A2013%3A1010201125.1. Vyhľadávanie podľa spisovej značky a čísla konania na oficiálnych doménach NS SR a MS SR neposkytlo relevantný výsledok; pokračovať vo verejných registroch a v oprávnene prístupnej knižnici vlastníka. Neindexovať ako overené.
+
+## 27.11.2026 – ďalšia tematická zbierka sprístupnená
+
+- NS SR 1Sžd/46/2011 – predchádzanie cez dvojitú súvislú čiaru; identifikované PDF v zdrojovej knižnici, čitateľný text z konektora nezískaný. Sekundárny výsledok Judikaty.info potvrdzuje identifikátor; úplný oficiálny text zatiaľ neoverený. Priorita § 15.
+- NSS SR 5Stk/2/2024, 31.03.2025, ECLI:SK:NSSSR:2025:3022200235.1 – dostupná čitateľná kópia zo zdrojovej knižnice; identifikácia a podstatné časti odôvodnenia (najmä body 27–36) sa zhodujú s dostupnou sekundárnou publikáciou https://www.kauzis.sk/judikatura/r/ECLI%3ASK%3ANSSSR%3A2025%3A3022200235.1 . Oficiálny text ešte nezískaný. Nosná otázka: pri jedinom priamom dôkaze z rýchlomera a objektívne podloženej pochybnosti o prekročení kvalifikačnej hranice je potrebné doplniť dokazovanie alebo uplatniť in dubio pro reo. Súd nespochybňuje indikovanú hodnotu podľa § 11 ods. 4 zákona o metrológii; odlišuje ju od dôkazného záveru o naplnení kvalifikačného znaku. Nejde o všeobecný príkaz mechanicky odpočítavať chybu pri každom meraní. Body 37–38: interné pokyny a stanovisko metrologického ústavu nezaväzujú súdy; odlíšenie 3Asan/30/2019. Pracovná rešerš, oficiálne overenie otvorené.
+- Správny súd Banská Bystrica TN-26Sa/6/2022, 08.08.2023 – dostupná čitateľná kópia, rozhodnutie zrušené správnym súdom a kasačná sťažnosť následne zamietnutá podľa vyššie uvedeného rozsudku. Body 18–25; kópia obsahuje rozporné číselné údaje v bode 20, ktoré treba preveriť podľa originálu. Nezamieňať nesprávne právne posúdenie s nepreskúmateľnosťou (bod 18). Oficiálny text a historické právne znenia otvorené.
+- ÚS SR IV. ÚS 106/2019, III. ÚS 39/2026 a ÚS ČR IV. ÚS 3159/15 – identifikátory z názvov podkladov k predchádzaniu a odbočovaniu. Úplné texty a relevanciu zatiaľ neoverené. Kandidáti na § 15 a § 19, nie overené právne závery.
+
+Nezverejňujú sa originálne súbory ani súkromné cesty; rozhodnutia zostávajú v kandidátskej vrstve, kým sa nezíska oficiálny zdroj a nevykoná kontrola.
