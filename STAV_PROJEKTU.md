@@ -77,3 +77,8 @@ Po každej dávke zapísať dátum, zmenené súbory, vykonanú kontrolu, neover
 - Pridaný register komparacia/CZ-361-2000.md a čiastkové porovnanie slovenského § 15 s českým § 17. Rozdiely najmä pri bočnom odstupe, signalizácii, križovatke a železničnom priecestí.
 - Český kontrolný portál poskytol znenie od 01.01.2026, oficiálna e-Sbírka neposkytla čitateľný text v dostupnom rozhraní. Právne záväzná česká verzia ešte neporovnaná. Slovenský zdroj: HTML Slov-Lex 01.10.2026–30.11.2026. Úplný komentár § 15 zostáva nasledujúcou úlohou.
 - Systematická komparácia doplnená do manuálu, šablóny a obnovovacieho promptu.
+
+## Dávka 27.11.2026 – dostupnosť novej tematickej zbierky
+- Potvrdená dostupnosť ďalšej knižnice: 21 tematických podpriečinkov a 114 súborov priamo v hlavnom priečinku. Čiastková inventarizácia prvej úrovne šiestich podpriečinkov: Markdown 11 súborov (10 .md a systémový súbor), alkohol 31, dopravné nehody 66 a 3 podpriečinky, značenie/parkovanie 30 a 1 podpriečinok, rýchlosť 9 a 1 podpriečinok, telefonovanie 5. Nejde o počet unikátnych rozhodnutí; celková rekurzívna inventarizácia a deduplikácia otvorené.
+- Našli sa čitateľné kópie rozhodnutí 5Stk/2/2024 a TN-26Sa/6/2022; preskúmané identifikačné údaje, výroky a vybrané nosné body. NSS rozsudok porovnaný v podstatných častiach so sekundárnym zverejnením; oficiálny text sa nepodarilo získať. V prvostupňovej kópii rozporné číselné údaje vyžadujú kontrolu originálu. Aktualizovaný KANDIDATI.md. Pridané identifikátory kandidátov k predchádzaniu. Žiadny originál nekopírovaný na verejný GitHub.
+- Ďalší krok: § 15 s judikatúrou k predchádzaniu a odbočovaniu; potom podrobný § 16 a overenie oboch rozsudkov na oficiálnych portáloch. Pôvodné dokumenty zostali nezmenené.
