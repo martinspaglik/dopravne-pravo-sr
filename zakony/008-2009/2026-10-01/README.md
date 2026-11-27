@@ -23,4 +23,6 @@ V pracovnom exporte mimo repozitára je 187 jedinečných paragrafových nadpiso
 
 V repozitári sú kontrolované pracovné prepisy [§ 16](paragrafy/par-16.md), [§ 22](paragrafy/par-22.md), [§ 23](paragrafy/par-23.md), [§ 24](paragrafy/par-24.md) a [§ 25](paragrafy/par-25.md). Ďalšie kontrolované pracovné prepisy: [§ 3](paragrafy/par-3.md), [§ 26](paragrafy/par-26.md), [§ 27](paragrafy/par-27.md), [§ 28](paragrafy/par-28.md), [§ 29](paragrafy/par-29.md). Nové kontrolované prepisy: [§ 1](paragrafy/par-1.md), [§ 2](paragrafy/par-2.md), [§ 4](paragrafy/par-4.md), [§ 4a](paragrafy/par-4a.md). Celkovo 14 ustanovení. Ostatné ustanovenia a odborné schválenie zostávajú otvorené.
 
-Ďalšia kontrolná dávka: [§ 5](paragrafy/par-5.md), [§ 6](paragrafy/par-6.md), [§ 6a](paragrafy/par-6a.md), [§ 7](paragrafy/par-7.md), [§ 8](paragrafy/par-8.md), [§ 9](paragrafy/par-9.md), [§ 53](paragrafy/par-53.md). Celkovo 21 paragrafových súborov; rozsah kontroly v KONTROLA.md. Odborné schválenie a úplný diff niektorých kontrolných znení otvorené.
+Ďalšia kontrolná dávka: [§ 5](paragrafy/par-5.md), [§ 6](paragrafy/par-6.md), [§ 6a](paragrafy/par-6a.md), [§ 7](paragrafy/par-7.md), [§ 8](paragrafy/par-8.md), [§ 9](paragrafy/par-9.md), [§ 53](paragrafy/par-53.md). Celkovo 22 paragrafových súborov; rozsah kontroly v KONTROLA.md. Odborné schválenie a úplný diff niektorých kontrolných znení otvorené.
+
+- [§ 10 – jazda v jazdných pruhoch](paragrafy/par-10.md): všetkých 12 odsekov, kontrola PDF str. 11–12 a oboch HTML zdrojov.
