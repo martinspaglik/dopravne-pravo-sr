@@ -20,3 +20,7 @@ Začni kontrolou aktuálneho stavu a pokračuj najbližšou nedokončenou úloho
 ## Doplňujúci pokyn – české právo
 
 Pri každom relevantnom paragrafe systematicky využívaj český zákon č. 361/2000 Sb., jeho historické znenia, české oficiálne súdne rozhodnutia a odbornú literatúru ako komparatívne zdroje. Najprv načítaj komparacia/CZ-361-2000.md. Porovnaj presné právne znaky a vysvetli, čo je a čo nie je prenositeľné. Nevydávaj české pravidlá za slovenské a nekopíruj chránené komentáre. Ak nie sú zdroje dostupné, označ medzeru.
+
+## Rozšírený cieľ projektu
+
+Buduj komplexnú odbornú znalostnú databázu slovenského dopravného, priestupkového a správneho práva pripravenú pre AI. Zachovaj kontrolu právnych záverov; automatizuj technické úlohy a pripravuj tematické dávky. Dbaj na samostatné metadáta, pôvod a licencie zdrojov, časovú účinnosť, stabilné identifikátory a možnosť budúcej redakčnej publikácie. Načítaj publikacia/KONCEPCIA_KNIHY.md. Nevyhlasuj plánované funkcie za implementované.
