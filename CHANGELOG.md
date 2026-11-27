@@ -21,3 +21,9 @@
 - Zaznamenané rozdiely v § 3 a § 28 a ich legislatívne vysvetlenie podľa novely č. 131/2026 Z. z.
 - Pridaný pracovný komentár k § 27–29 a oddelený register kandidátov judikatúry k meraniu rýchlosti; bez oficiálne overených plných textov.
 - Aktualizované index, protokol kontroly, README časovej verzie a stav projektu. Odborné schválenie a RAG otvorené.
+
+## 2026-11-27 – Základné pojmy, povinnosti vodiča a ochrana chodcov
+
+- Pridané § 1, § 2, § 4 a § 4a; celkom 14 kontrolovaných pracovných prepisov. § 2 a § 4 vrátane poznámok pod čiarou; úplný diff kontrolného portálu zostáva otvorený.
+- Pridaný vlastný pracovný komentár § 4a; opravený údaj o zhode § 23 ods. 1 s kontrolným portálom.
+- Doplnení kandidáti BA-7Sa/81/2022 a 10Sžd/29/2014; oficiálne rozhodnutia nezískané. Aktualizované indexy, kontrolný protokol a stav projektu. Odborné schválenie a RAG zatiaľ nie sú dokončené.
