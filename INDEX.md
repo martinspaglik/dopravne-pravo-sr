@@ -15,6 +15,7 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 ## Časovo identifikované znenia
 
 - [Verzia 01.10.2026 – 30.11.2026](zakony/008-2009/2026-10-01/README.md) · [protokol kontroly](zakony/008-2009/2026-10-01/KONTROLA.md)
+- Ďalšie kontrolované prepisy: [§ 3](zakony/008-2009/2026-10-01/paragrafy/par-3.md), [§ 26](zakony/008-2009/2026-10-01/paragrafy/par-26.md), [§ 27](zakony/008-2009/2026-10-01/paragrafy/par-27.md), [§ 28](zakony/008-2009/2026-10-01/paragrafy/par-28.md), [§ 29](zakony/008-2009/2026-10-01/paragrafy/par-29.md).
 - Kontrolované pracovné prepisy: [§ 16](zakony/008-2009/2026-10-01/paragrafy/par-16.md), [§ 22](zakony/008-2009/2026-10-01/paragrafy/par-22.md), [§ 23](zakony/008-2009/2026-10-01/paragrafy/par-23.md), [§ 24](zakony/008-2009/2026-10-01/paragrafy/par-24.md), [§ 25](zakony/008-2009/2026-10-01/paragrafy/par-25.md).
 
 ## Obsah podľa ustanovení zákona
@@ -43,6 +44,14 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 
 - [NS SR, 4Sžo/55/2016](judikatura/judikatura/ns-4szo-55-2016.md)  
   Obmedzenie vjazdu a výjazdu pri objekte určenom na zásobovanie.
+
+### Železničné priecestie
+
+- [Pracovný komentár § 27 až § 29](kapitoly/27-29-zeleznicne-priecestie.md) – podmienky vjazdu, osobitný pokyn, dokazovanie.
+
+### Kandidáti na overenie judikatúry
+
+- [Meranie rýchlosti – kandidáti](judikatura/KANDIDATI.md), oddelení od overených zdrojov.
 
 ## Pravidlá navigácie
 
