@@ -27,11 +27,17 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 
 - [§ 10 – kontrolovaný prepis](zakony/008-2009/2026-10-01/paragrafy/par-10.md).
 
+- [§ 11](zakony/008-2009/2026-10-01/paragrafy/par-11.md) a [§ 12](zakony/008-2009/2026-10-01/paragrafy/par-12.md) – kontrolované prepisy.
+
 ## Obsah podľa ustanovení zákona
 
 ### Jazda v jazdných pruhoch
 
 - [§ 10 – pracovný komentár](kapitoly/10-jazda-v-jazdnych-pruhoch.md), všetkých 12 odsekov, prednosť, súbežná jazda, zipsovanie, pripájací pruh a záchranárska ulička.
+
+### Jazda v mimoriadnych prípadoch
+
+- [§ 11 a § 12 – pracovný komentár](kapitoly/11-12-jazda-v-mimoriadnych-pripadoch.md): ostrovčeky, električkový koľajový pás, vyhradené jazdné pruhy, prednosť a výnimky.
 
 ### Chodci a priechody
 
