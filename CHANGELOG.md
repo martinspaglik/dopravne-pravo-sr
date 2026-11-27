@@ -14,3 +14,10 @@
 - Pridaný vlastný pracovný komentár § 24; bez zatiaľ overenej priamej judikatúry.
 - Opravené konkrétne odkazy v indexoch a kapitolách, aktualizované README časovej verzie, KONTROLA.md a stavový záznam. Rozhodnutie 10Sžd/29/2014 označené za kandidáta na overenie.
 - Odborné schválenie, širšia kontrola judikatúry, úplný import a RAG zostávajú otvorené.
+
+## 2026-11-27 – Kontrola § 3 a § 26 až § 29
+
+- Pridaných päť zdrojovo kontrolovaných prepisov (spolu desať).
+- Zaznamenané rozdiely v § 3 a § 28 a ich legislatívne vysvetlenie podľa novely č. 131/2026 Z. z.
+- Pridaný pracovný komentár k § 27–29 a oddelený register kandidátov judikatúry k meraniu rýchlosti; bez oficiálne overených plných textov.
+- Aktualizované index, protokol kontroly, README časovej verzie a stav projektu. Odborné schválenie a RAG otvorené.
