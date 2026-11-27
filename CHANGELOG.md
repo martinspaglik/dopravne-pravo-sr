@@ -69,3 +69,7 @@
 ## 2026-11-27 – Sprístupnená ďalšia zbierka judikatúry
 
 - Potvrdený prístup k tematickej zbierke, čiastková inventarizácia a identifikácia kandidátov k § 15 a § 16. Pracovná rešerš rozhodnutí 5Stk/2/2024 a TN-26Sa/6/2022; oficiálna zdrojová kontrola otvorená. Aktualizovaný register kandidátov a stav. Originály nezmenené.
+
+## 2026-11-27 – Technický import v2
+
+- Pridaný reprodukovateľný importér konkrétnej časovej verzie zákona č. 8/2009 Z. z. a výsledky testov. 187 rozpoznaných paragrafov, 195 technických úsekov, opätovné spojenie extrakcie bez straty. Pracovný export zostáva oddelený od zdrojovo kontrolovaných prepisov. Bez zmeny právnych záverov.
