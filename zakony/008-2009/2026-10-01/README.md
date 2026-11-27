@@ -2,7 +2,7 @@
 
 **Stav: technický import pripravený mimo repozitára; právne overenie neukončené.**
 
-Účinnosť od 01.10.2026 do 30.11.2026, potvrdená 27.11.2026 na oboch portáloch:
+Účinnosť od 01.10.2026 do 30.11.2026 podľa Slov-Lexu. Kontrolný portál uvádza odlišný koniec 31.12.2028; zistené aj rozdiely v texte, vysvetlené novelou č. 131/2026 Z. z. (pozri [protokol kontroly](KONTROLA.md)). Kontrola 27.11.2026:
 
 - [Slov-Lex – tlač predpisu](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html)
 - [Zákony pre ľudí – kontrolný zdroj](https://www.zakonypreludi.sk/zz/2009-8/znenie-20261001)
@@ -21,4 +21,4 @@ V pracovnom exporte mimo repozitára je 187 jedinečných paragrafových nadpiso
 - Prepojiť iba overenú verejnú judikatúru; neprenášať interné dokumenty ani osobné údaje.
 - Odborné schválenie výslovne evidovať; neoverené záznamy neoznačovať za schválené.
 
-Existujúce kapitoly a judikatúra sa nemenia.
+V repozitári sú kontrolované pracovné prepisy [§ 16](paragrafy/par-16.md), [§ 22](paragrafy/par-22.md), [§ 23](paragrafy/par-23.md), [§ 24](paragrafy/par-24.md) a [§ 25](paragrafy/par-25.md). Ostatné ustanovenia a odborné schválenie zostávajú otvorené.
