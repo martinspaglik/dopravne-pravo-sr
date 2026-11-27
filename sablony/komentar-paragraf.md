@@ -1,0 +1,42 @@
+---
+typ: odborny_komentar
+predpis: 8/2009 Z. z.
+ustanovenie: null
+ucinnost_od: null
+ucinnost_do: null
+kontrola_zdroja: null
+stav: navrh
+---
+
+# § [číslo] – [názov]
+
+## Orientácia v ustanovení
+Vymedziť účel, rozsah a štruktúru. Uviesť odkaz na úplné, časovo identifikované znenie v adresári zakony/. Vysvetlenie nikdy nezamieňať za normatívny text.
+
+## Legislatívny kontext
+História relevantných zmien, dôvodové správy (iba ak sú dostupné a overené, označiť konkrétnu novelu a zdroj), prechodné ustanovenia. Dôvodová správa nie je právne záväzné znenie.
+
+## Výklad jednotlivých častí
+### K odseku [n], písmenu [x]
+Účel a podmienky aplikácie, definície, adresát normy, výnimky, vzťah k iným normám. Rozlíšiť povinnosť, zákaz, oprávnenie a právny následok. Uviesť konkrétne právne odkazy.
+
+## Sporné otázky a alternatívne výklady
+Uvedenie otázky, argumentov pre jednotlivé výklady a vlastného odôvodneného záveru. Výslovne označiť, či ide o ustálený súdny záver alebo neoverený výklad.
+
+## Judikatúra
+Pre každé rozhodnutie uviesť súd, dátum, spisovú značku, ECLI, bod alebo stranu, oficiálny zdroj, aplikované znenie normy, rozhodujúce skutkové okolnosti a právny záver. Oddeliť ratio decidendi od ostatných úvah. Uviesť výsledok ďalšieho prieskumu, ak je dostupný. Neoverené kandidáty neprezentovať ako autoritatívne závery. Českú judikatúru označiť ako komparatívnu, nie záväznú pre SR.
+
+## Aplikačná prax
+Hypotetické príklady, právna kvalifikácia podľa rozhodného znenia, otázky príslušnosti, zavinenia, dôkazov a sankcie podľa povahy veci. Pri neúplných skutkových zisteniach uviesť alternatívy a potrebné doplnenie dokazovania.
+
+## Kontrolné otázky pre správny orgán
+Čo musí byť preukázané? Akým dôkazom? Aké námietky sú právne významné? Kedy nemožno vysloviť vinu? Odlišovať nedostatok dôkazov od preukázaného nesplnenia znakov skutkovej podstaty.
+
+## Súvisiace ustanovenia a predpisy
+Odkazy na konkrétne ustanovenia s časovou účinnosťou; právne väzby rozdeliť podľa ich povahy.
+
+## Zdroje a stav overenia
+Oficiálne URL, dátum kontroly, rozsah overenia, nevyriešené otázky, odborné schválenie. Nezverejňovať neverejné podklady ani autorsky chránené komentáre. Šablóna je vlastný návrh projektu.
+
+## Indexovanie pre RAG
+Každý samostatný problém má stabilný identifikátor, označenie paragrafu a odseku, časové znenie, typ obsahu (norma, výklad, judikatúra, príklad), zdroj a stav overenia. Výklad nesmie pri vyhľadávaní nahradiť text normy.
