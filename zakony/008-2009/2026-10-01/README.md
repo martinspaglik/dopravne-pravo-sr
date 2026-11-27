@@ -1,0 +1,24 @@
+# Zákon č. 8/2009 Z. z. – časová verzia 2026-10-01
+
+**Stav: technický import pripravený mimo repozitára; právne overenie neukončené.**
+
+Účinnosť od 01.10.2026 do 30.11.2026, potvrdená 27.11.2026 na oboch portáloch:
+
+- [Slov-Lex – tlač predpisu](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html)
+- [Zákony pre ľudí – kontrolný zdroj](https://www.zakonypreludi.sk/zz/2009-8/znenie-20261001)
+
+## Technický import
+
+Zdroj: PDF Zbierky zákonov, 160 strán. SHA-256: `0f4a28b91186af78331d27dbf578897b0ec2e5e8b85bda0019cb4b24984beb2e`.
+
+V pracovnom exporte mimo repozitára je 187 jedinečných paragrafových nadpisov čl. I, 7 článkov (vrátane samostatného úvodu čl. I), príloha a poznámky pod čiarou. Súčasťou exportu je úplná layout extrakcia, manifest s číslami strán a reprodukovateľný importér. Úplná zhoda s právne záväzným zdrojom a právne členenie ešte neboli overené. V tejto fáze nejde o funkčný RAG index.
+
+## Kontrolné podmienky pred publikáciou celého exportu
+
+- Porovnať úplnosť a presnosť textu s originálom a kontrolným portálom.
+- Overiť hranice ustanovení, medzititulky, poznámky pod čiarou, prílohu a vnútorné odkazy.
+- Zachovať samostatné časové verzie a zdrojové identifikátory.
+- Prepojiť iba overenú verejnú judikatúru; neprenášať interné dokumenty ani osobné údaje.
+- Odborné schválenie výslovne evidovať; neoverené záznamy neoznačovať za schválené.
+
+Existujúce kapitoly a judikatúra sa nemenia.
