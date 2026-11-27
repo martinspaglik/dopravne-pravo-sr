@@ -47,4 +47,7 @@ Pri ďalšej kontrole sú rozdiely aj v § 5, § 6, § 6a, § 8, § 9 a § 53. K
 
 | [§ 10](paragrafy/par-10.md) | 11–12 | PDF extrakcia, vizuálna kontrola a oba HTML zdroje: obsahová zhoda; rozdiel typografie jednotky rýchlosti; zachovaná pôvodná formulácia ods. 4 |
 
+| [§ 11](paragrafy/par-11.md) | 13 | PDF vizuálne a oba HTML zdroje: obsahová zhoda |
+| [§ 12](paragrafy/par-12.md) | 13 | PDF vizuálne a Slov-Lex: zhoda; kontrolný portál odlišný ods. 6, vysvetlené čl. I bodom 29 zákona č. 131/2026 Z. z.; poznámka 8a) overená v HTML |
+
 Overenie sa vzťahuje výlučne na uvedené ustanovenia. Úplná kontrola 187 paragrafových súborov, príloh, poznámok, právnych prepojení, odborné schválenie a funkčný RAG index zostávajú otvorené. Zatiaľ sa nezverejňujú neverejné súdne rozhodnutia ani interné dokumenty.
