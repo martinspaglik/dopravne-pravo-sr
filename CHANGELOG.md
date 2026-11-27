@@ -56,3 +56,8 @@
 - Pridané kontrolované prepisy § 11 a § 12 a spoločný pracovný komentár. Celkovo 24 kontrolovaných paragrafových súborov.
 - Zaznamenaný rozdiel § 12 ods. 6 a jeho novelizačný základ. Aktualizované indexy, protokol a stav.
 - Priama judikatúra a odborné schválenie otvorené. Zohľadnený plán začlenenia novej zbierky vlastníka po jej sprístupnení.
+
+## 2026-11-27 – Rozšírený odborný komentár § 13 a § 14
+
+- Pridané dva kontrolované prepisy a dva podrobné pracovné komentáre; spolu 26 paragrafových súborov a 11 pracovných kapitol.
+- Pridaná komparatívna karta českého NSS 1 As 196/2016-24, spolu päť kariet rôzneho stavu overenia. Aktualizované registre, šablóna, manuál a stav. Nová zbierka dostupná čiastočne; úplná rešerš otvorená.
