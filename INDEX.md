@@ -24,6 +24,7 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 | Ustanovenie | Téma | Spracovanie |
 |---|---|---|
 | [§ 23](kapitoly/23-zastavenie-a-statie.md) | Zastavenie a státie; spôsob státia, voľný priestor, druhý rad | Spracováva sa |
+| [§ 24](kapitoly/24-bezpecnost-pri-zastaveni-a-stati.md) | Bezpečnosť pri otváraní dverí, zabezpečenie vozidla, núdzové státie | Pracovný výklad všetkých troch odsekov |
 | [§ 25](kapitoly/25-zakaz-zastavenia-a-statia.md) | Zákaz zastavenia a státia; vjazdy, výjazdy a zásobovanie | Spracováva sa |
 
 - [§ 23 ods. 2 – vyznačené parkovacie miesta](kapitoly/23-ods-2-vyznacene-parkovacie-miesta.md) (pracovný výklad).
