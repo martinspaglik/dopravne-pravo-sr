@@ -48,3 +48,7 @@ Každé rozhodnutie je uvedené pri všetkých ustanoveniach zákona č. 8/2009 
 
 - [NSS SR, 3Stk/14/2022](nsssr-3stk-14-2022.md), 25.04.2024, ECLI:SK:NSSSR:2024:8020200145.1; § 70 ods. 2 zákona o priestupkoch, § 77, dokazovanie. § 3, § 4 a § 20 zákona o cestnej premávke sú historický skutkový kontext, nie nosný právny výklad. Odborné schválenie a rozhodné historické znenia otvorené.
 - [Tematický register](../TEMATICKY_REGISTER.md) a [metodika importu](../IMPORT_Z_KNIZNICE.md).
+
+## Komparatívna judikatúra – Česká republika
+
+- [NSS ČR, 1 As 196/2016-24](cz-nss-1as-196-2016-24.md), 24.05.2017, publikované č. 3578/2017 Sb. NSS, body 15–18: rozlíšenie predchádzania od obchádzania pri vozidle zastavenom pred priechodom. Nezáväzný komparatívny zdroj pre § 14 a § 15, súvislosť s § 4a a § 2. ECLI a odborné schválenie otvorené.
