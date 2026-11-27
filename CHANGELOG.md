@@ -33,3 +33,9 @@
 - Pridané § 1, § 2, § 4 a § 4a; celkom 14 kontrolovaných pracovných prepisov. § 2 a § 4 vrátane poznámok pod čiarou; úplný diff kontrolného portálu zostáva otvorený.
 - Pridaný vlastný pracovný komentár § 4a; opravený údaj o zhode § 23 ods. 1 s kontrolným portálom.
 - Doplnení kandidáti BA-7Sa/81/2022 a 10Sžd/29/2014; oficiálne rozhodnutia nezískané. Aktualizované indexy, kontrolný protokol a stav projektu. Odborné schválenie a RAG zatiaľ nie sú dokončené.
+
+## 2026-11-27 – Povinnosti vodičov, držiteľov a chodcov
+
+- Pridané prepisy § 5, § 6, § 6a, § 7, § 8, § 9 a § 53; celkovo 21 zdrojovo kontrolovaných pracovných prepisov.
+- Pridaný pracovný komentár § 53 a vzťahu k § 4a.
+- Aktualizované protokol kontroly, index a stav projektu; rozdiely kontrolného portálu evidované. Odborné schválenie a overenie judikatúry otvorené.
