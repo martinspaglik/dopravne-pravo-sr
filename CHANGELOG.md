@@ -50,3 +50,9 @@
 - Inventarizovaných 137 Markdown súborov v zdrojovej knižnici; tri pravdepodobné duplicity s existujúcimi kartami. Pridaný tematický register a postup importu.
 - Pridaná zdrojovo kontrolovaná, minimalizovaná karta NSS SR 3Stk/14/2022 s oficiálnym zdrojom; bez kopírovania úplného súboru. Odborné schválenie a úplná deduplikácia otvorené.
 - Aktualizovaný manuál, indexy a stav projektu. Originály nezmenené.
+
+## 2026-11-27 – Jazda v mimoriadnych prípadoch
+
+- Pridané kontrolované prepisy § 11 a § 12 a spoločný pracovný komentár. Celkovo 24 kontrolovaných paragrafových súborov.
+- Zaznamenaný rozdiel § 12 ods. 6 a jeho novelizačný základ. Aktualizované indexy, protokol a stav.
+- Priama judikatúra a odborné schválenie otvorené. Zohľadnený plán začlenenia novej zbierky vlastníka po jej sprístupnení.
