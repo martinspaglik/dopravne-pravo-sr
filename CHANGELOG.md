@@ -61,3 +61,7 @@
 
 - Pridané dva kontrolované prepisy a dva podrobné pracovné komentáre; spolu 26 paragrafových súborov a 11 pracovných kapitol.
 - Pridaná komparatívna karta českého NSS 1 As 196/2016-24, spolu päť kariet rôzneho stavu overenia. Aktualizované registre, šablóna, manuál a stav. Nová zbierka dostupná čiastočne; úplná rešerš otvorená.
+
+## 2026-11-27 – Systematická komparácia českého práva
+
+- Pridaný register komparatívnych zdrojov a čiastkové porovnanie predchádzania. Doplnené pravidlá v manuáli, šablóne a obnovovacom prompte. Oficiálne české časové znenie a úplný komentár § 15 otvorené.
