@@ -115,3 +115,5 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 
 - [III. ÚS 264/08-15](judikatura/judikatura/us-iii-us-264-08.md): historický režim cestného rýchlomera a ITP.
 - [10Sžd/3/2013](judikatura/judikatura/ns-10szd-3-2013.md): fotodokumentácia, identifikácia a zavinenie.
+- [Hraničné meranie laserovým rýchlomerom](kapitoly/16-rychlost-metrologia-a-dokazovanie.md) – skutky z roku 2021, metrologické požiadavky, dôkazy a právna kvalifikácia.
+- [NSS SR, 5Stk/2/2024](judikatura/judikatura/nsssr-5stk-2-2024.md) a [Správny súd v Banskej Bystrici, TN-26Sa/6/2022](judikatura/judikatura/spsbb-tn-26sa-6-2022.md).

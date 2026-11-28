@@ -82,3 +82,7 @@
 ## 2026-11-28 – Judikatúra k rýchlosti
 
 - Pridané dve zdrojovo kontrolované minimalizované karty III. ÚS 264/08-15 a 10Sžd/3/2013 s výslovnými hranicami historickej použiteľnosti. Odborné schválenie otvorené.
+
+## 2026-11-28 – Hraničná rýchlosť, metrológia a správne trestanie
+
+Doplnený [tematický komentár k § 16](kapitoly/16-rychlost-metrologia-a-dokazovanie.md) a [porovnanie prílohy č. 34](zakony/161-2019/KONTROLA-priloha-34.md) v zneniach rozhodných v roku 2021 a od apríla 2023. Na základe úplných PDF z MS SR boli doplnené a navzájom prepojené [kasačný rozsudok](judikatura/judikatura/nsssr-5stk-2-2024.md) a [rozsudok správneho súdu](judikatura/judikatura/spsbb-tn-26sa-6-2022.md). Aktualizované registre, hlavný index, evidencia kandidátov a stav projektu.
