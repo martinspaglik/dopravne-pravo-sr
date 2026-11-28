@@ -73,3 +73,22 @@ Záznam zachytí vozidlo na priecestí a následne červenú výstrahu. Neobsahu
 - [Protokol kontroly](../zakony/008-2009/2026-10-01/KONTROLA.md).
 
 Priama judikatúra, dôvodová správa, úplné prepojenie sankčných ustanovení a odborné schválenie zatiaľ nie sú vykonané.
+
+## Praktický význam pre adresáta – rozšírenie 28.11.2026
+
+### § 27 ods. 1–3 – príprava na prejazd
+Vodič sa približuje mimoriadne opatrne, sleduje trať, signalizáciu a priestor za priecestím. Rýchlosť upraví už pred začiatkom zákonného 50-metrového úseku: najviac 30 km/h, pri prerušovanom bielom svetle najviac 50 km/h. Ide o hornú hranicu, nie o záruku bezpečnej jazdy. Vozidlá sa radia podľa poradia príchodu; mimo súbežnej jazdy prechádzajú v jednom prúde. Priecestie prejde bez zbytočného zdržiavania.
+
+### § 27 ods. 4 a 5 – zastavenie na trati a značka Stoj
+Pri zastavení na priecestí musí odstrániť vozidlo z trate, ak je to možné; inak bezodkladne zabezpečiť včasné varovanie vodiča koľajového vozidla. Pri bezprostrednom nebezpečenstve uprednostniť bezpečnosť osôb a privolať tiesňovú pomoc. Pri značke Stoj, daj prednosť v jazde zastaví na mieste s náležitým rozhľadom na trať. Nestačí iba spomaliť.
+
+### § 28 – zákazy vjazdu
+Vodič nevchádza pri ktoromkoľvek zo samostatných dôvodov zákazu: svetelnej či zvukovej výstrahe, spúšťaní, spustených alebo zdvíhajúcich sa závorách, viditeľnom či počuteľnom príchode vlaku, pokyne na zastavenie alebo nedostatku priestoru na bezpečný prejazd a pokračovanie. Zdvihnutie závor sa musí dokončiť a nesmie pretrvávať iný dôvod zákazu. Pri kolóne za priecestím vyčká pred ním, kým má bezpečný priestor. Prerušované biele svetlo nenahrádza posúdenie ostatných podmienok.
+
+### § 29 – osobitný pokyn a chodec
+Ak zákonom určená osoba dá ustanovený pokyn na jazdu, vodič ju poslúchne; výnimka sa týka iba § 28 písm. a) až d). Podmienku bezpečného prejazdu podľa písm. f) to neodstraňuje. Pravidlá sa primerane vzťahujú aj na chodca; primeranosť neznamená prenos vozidlového rýchlostného limitu na chôdzu.
+
+### Praktické situácie a dôkazy
+Pri červenom svetle a závorách zistiť stav v okamihu vjazdu, nie iba následnú snímku. Pri kolóne zistiť priestor za priecestím, jeho vývoj a predvídateľnosť. Pri pokyne preveriť oprávnenie osoby, konkrétny signál a jeho čas. Pri rýchlosti zdokumentovať polohu merania vzhľadom na priecestie a stav bieleho svetla.
+
+Zdroj: [Slov-Lex, § 27 až 29, znenie 01.10.2026–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html) a kontrolované paragrafové súbory repozitára. Odborná inšpirácia: Novopacký, Vetešník, Bezděkovský, Zákon o silničním provozu. Komentář, Wolters Kluwer ČR, 2022, súvisiaca časť k § 28 až 30; samostatný slovenský pracovný výklad. Bez nových neoverených českých súdnych záverov. Odborné schválenie otvorené.
