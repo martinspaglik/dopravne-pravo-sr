@@ -99,3 +99,16 @@ V rozhodnutí treba odlíšiť zistený skutok od právneho hodnotenia. Veta, ž
 Priamy slovenský judikát k § 13 nebol v tejto dávke identifikovaný a overený. Rozhodnutia k § 14 a § 4a môžu poskytovať len súvisiaci kontext, nie náhradu judikatúry k podmienkam § 13. Obsahová rešerš celej zdrojovej knižnice, dôvodová správa, osobitné dopravné predpisy a odborné schválenie zostávajú otvorené.
 
 Zdroje: [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html), [Zákony pre ľudí](https://www.zakonypreludi.sk/zz/2009-8/znenie-20261001), PDF str. 13–14; zákon o priestupkoch – uvedená časová verzia. Celý výklad je pôvodný pracovný komentár, nie prepis českého komentára.
+
+## Praktický význam pre vodiča – rozšírenie 28.11.2026
+
+### Odsek 1: povinné zastavenie a ďalšia jazda
+Pri približovaní sa k zastávke vodič včas rozpozná druh zastávky a či vozidlo pravidelnej verejnej dopravy zastavilo. Pri zákonných podmienkach v obci zastaví za vozidlom, pri viacerých za posledným; nestačí pomaly prejsť vedľa neho. Po zastavení sleduje nástup a výstup osôb a pokračuje len bez ich ohrozenia. Samotné zatvorenie dverí je indícia, nie jediná zákonná podmienka. Slovenské ustanovenie neustanovuje všeobecné čakanie na odchod vozidla zo zastávky. Českú osobitnú úpravu autobusu prepravujúceho deti nemožno mechanicky prenášať.
+
+### Odsek 2: zvýšená opatrnosť
+Vodič upravuje rýchlosť už pri približovaní sa k zastávke. Ak vozidlo zakrýva cestujúcich, volí rýchlosť a odstup umožňujúce reagovať na predvídateľný vstup do vozovky; ak bezpečný prejazd nevie zabezpečiť, vyčká. Existencia ostrovčeka sama nevylučuje povinnosť podľa ods. 2. Pri označenom autobuse prepravujúcom deti preveriť aj § 14 ods. 2.
+
+### Dôkazné situácie
+Pri prejazde bez zastavenia zistiť vybavenie zastávky, polohu a stav vozidla a skutočný priebeh jazdy. Pri ohrození cestujúcich zistiť ich pohyb, rozhľad, rýchlosť a možnosti reakcie. Nezamieňať nesplnenie povinného zastavenia s nepreukázaným ohrozením.
+
+Zdroj: [Slov-Lex, § 13, znenie 01.10.2026–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html), kontrolované paragrafové súbory repozitára. Odborná inšpirácia: Novopacký, Vetešník, Bezděkovský, Zákon o silničním provozu. Komentář, Wolters Kluwer ČR, 2022, výklad k § 15; samostatný slovenský pracovný výklad, hypotetické situácie. Bez nových českých judikatúrnych záverov; odborné schválenie otvorené.
