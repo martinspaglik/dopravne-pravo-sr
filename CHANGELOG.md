@@ -94,3 +94,7 @@ Doplnený [tematický komentár k § 16](kapitoly/16-rychlost-metrologia-a-dokaz
 ## 2026-11-28 – Hlavný komentár § 16
 
 - Pridaný výklad všetkých ôsmich odsekov, overená novela 455/2021 Z. z., sankčné pásma § 22, príklady a dôkazná matica. Prepojené existujúce metrologické kapitoly a zdrojovo overené karty oboch rozsudkov k hraničnému meraniu. Opravená neaktuálna evidencia; odborné schválenie a ďalšia rešerš otvorené.
+
+## 2026-11-28 – Praktický výklad § 16 ods. 1
+
+- Rozšírený existujúci komentár o spôsob jazdy v konkrétnych podmienkach, povinnosť zastaviť na vzdialenosť rozhľadu, hranice predvídateľnosti a dôkaznú metodiku. Pridaných šesť hypotetických situácií; samostatný výklad slovenského práva s bibliografickým odkazom na českú odbornú literatúru.
