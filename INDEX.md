@@ -110,3 +110,8 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - Dopravné nehody
 - Priestupky a sankcie
 - Vodičské oprávnenie
+
+## Rýchlosť jazdy – judikatúra (28.11.2026)
+
+- [III. ÚS 264/08-15](judikatura/judikatura/us-iii-us-264-08.md): historický režim cestného rýchlomera a ITP.
+- [10Sžd/3/2013](judikatura/judikatura/ns-10szd-3-2013.md): fotodokumentácia, identifikácia a zavinenie.
