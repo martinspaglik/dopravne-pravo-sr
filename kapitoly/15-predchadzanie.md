@@ -155,3 +155,24 @@ Najčastejšie chyby, ktorým má metodika predchádzať: automatická vina pod�
 - [NS SR 4 Tdo 38/2016](../judikatura/judikatura/ns-4tdo-38-2016.md), [NSS ČR 1 As 196/2016-24](../judikatura/judikatura/cz-nss-1as-196-2016-24.md).
 
 Stav 28.11.2026: normatívny text § 15 zdrojovo overený; vlastný výklad všetkých odsekov je pracovný, odborne neschválený. Sankčné odkazy kontrolované v dostupnom HTML. Úplná dôvodová správa, ďalšie slovenské a české rozhodnutia, úplný komparatívny rozbor, vyhláška o značení a osobitné režimy cyklistov a držiteľa zostávajú otvorené. Rešerš knižnice vlastníka vyhľadávaním poskytla ďalšie podklady, ktoré bez overenia originálu nie sú zaradené ako judikatúra. Obsah súkromných dokumentov sa nepublikuje. RAG identifikátor kapitoly je uvedený v metadátach; samostatné indexovanie odsekov zatiaľ neimplementované.
+
+## Praktický význam pre vodiča – rozšírenie 28.11.2026
+
+### Odseky 1–4: bezpečné vykonanie manévru
+Pred začatím vodič rozlíši predchádzanie od prípadov rozdielnej rýchlosti pruhov, ktoré zákon nepovažuje za predchádzanie. Použije ľavú stranu, vpravo iba pri zákonnej výnimke. Pri vozidle meniacom smer vľavo posúdi jednoznačnosť jeho ďalšej jazdy a bezpečnosť prejazdu vpravo. Pred vybočením preverí vozidlá vzadu, rozhľad a priestor návratu, signalizuje a nesmie ohroziť vodičov vzadu. Počas manévru rešpektuje rýchlostné limity. Pri zaradení signalizuje a ponechá predídenému vozidlu priestor bez ohrozenia či obmedzenia. Odstup prispôsobí konkrétnym podmienkam; pri malom motocykli, cyklistovi či chodcovi vychádza zo štandardu spravidla 1 m pri limite do 50 km/h, inak 1,5 m. Ak bezpečný odstup nie je možný, vyčká. Predchádzaný vodič nezvyšuje rýchlosť ani inak nebráni úkonu.
+
+### Odsek 5: kedy nezačať manéver
+| Písmeno | Praktický postup |
+|---|---|
+| a), b) | Preveriť rozhľad na celý úkon a bezpečný návrat; nespoliehať sa na vynútenú medzeru. |
+| c) | Vyčkať, ak by manéver ohrozil alebo obmedzil protismer alebo ohrozil iného účastníka. |
+| d) | Pri signalizovanom odbočení vľavo preveriť zákonné alternatívy; inak nepredchádzať. |
+| e), f) | Nepoužiť pripájací či odbočovací pruh alebo krajnicu mimo výnimiek; neohroziť ani neobmedziť zákonom chránených účastníkov na krajnici. |
+| g) | Včas dokončiť pred križovatkou; výnimky podľa písm. g) neodstraňujú ostatné zákazy. |
+| h) | Nepredchádzať pri jazde cez železničné priecestie. |
+| i) | Neobmedziť výrazne nižšou rýchlosťou vodiča vzadu, ktorý už predchádza. |
+| j) | Nepredchádzať na priechode ani bezprostredne pred ním, bez ohľadu na aktuálnu prítomnosť chodca či cyklistu. |
+
+Pri zmene podmienok počas úkonu zvoliť bezpečné riešenie podľa reálnych možností, nie dokončiť úkon za každú cenu. Pri kolízii s odbočujúcim zistiť poradie signalizácie a manévrov, rozhľad a reakčné možnosti oboch vodičov. Pri bočnom odstupe preveriť mierku a spoľahlivosť merania, pri kolóne dĺžku potrebného manévru a medzery.
+
+Zdroj: [Slov-Lex, § 15, znenie 01.10.2026–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html), kontrolované paragrafové súbory repozitára. Odborná inšpirácia: Novopacký, Vetešník, Bezděkovský, Zákon o silničním provozu. Komentář, Wolters Kluwer ČR, 2022, výklad k § 17; samostatný slovenský pracovný výklad, hypotetické situácie. Bez nových českých judikatúrnych záverov; odborné schválenie otvorené.
