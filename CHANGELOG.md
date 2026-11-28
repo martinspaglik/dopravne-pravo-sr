@@ -90,3 +90,7 @@ Doplnený [tematický komentár k § 16](kapitoly/16-rychlost-metrologia-a-dokaz
 ## 2026-11-28 – Metrologické predpisy k § 16
 
 - Pridaná tematická pracovná kapitola s oficiálnymi historickými a neskoršími metrologickými zdrojmi, výslovne oddelená indikácia od právneho hodnotenia dôkazu. Odborné schválenie a oficiálna kontrola najnovších rozsudkov otvorené.
+
+## 2026-11-28 – Hlavný komentár § 16
+
+- Pridaný výklad všetkých ôsmich odsekov, overená novela 455/2021 Z. z., sankčné pásma § 22, príklady a dôkazná matica. Prepojené existujúce metrologické kapitoly a zdrojovo overené karty oboch rozsudkov k hraničnému meraniu. Opravená neaktuálna evidencia; odborné schválenie a ďalšia rešerš otvorené.
