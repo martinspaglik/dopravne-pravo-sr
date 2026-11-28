@@ -102,3 +102,6 @@ Doplnený [tematický komentár k § 16](kapitoly/16-rychlost-metrologia-a-dokaz
 ## 2026-11-28 – Praktické vysvetlenia v existujúcich kapitolách
 
 Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vrátane osobitnej kapitoly § 23 ods. 2. Celkom 13 existujúcich kapitol. Doplnený jednotný praktický štandard v manuáli, šablóne a obnovovacom prompte. Normatívne prepisy nezmenené; bez nových kariet judikatúry. Odborné schválenie otvorené.
+
+## 2026-11-28 – § 17 Vzdialenosť medzi vozidlami
+- Pridaný kontrolovaný prepis a pracovný výklad troch odsekov, praktické situácie, osobitný diaľničný odstup a dôkazné otázky. Rozsah zdrojovej kontroly zaznamenaný. Judikatúra a odborné schválenie otvorené.
