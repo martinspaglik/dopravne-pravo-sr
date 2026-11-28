@@ -43,3 +43,19 @@ Pri poruche vozidla mimo obce zostane vozidlo v jazdnom pruhu. Vodič zapne výs
 - PDF Zbierky zákonov, str. 18. [Protokol kontroly](../zakony/008-2009/2026-10-01/KONTROLA.md).
 
 Vlastný pracovný výklad; odborné schválenie nevykonané.
+
+## Praktický význam pre adresáta – rozšírenie 28.11.2026
+
+### Odsek 1 – otvorenie dverí a výstup
+Pred otvorením dverí sa vodič aj cestujúci presvedčia, že nevytvoria nebezpečenstvo pre okoloidúcich, najmä cyklistov a chodcov. Prakticky je vhodné skontrolovať priestor a dvere otvárať kontrolovane, nie prudko. Povinnosť sa vzťahuje aj na bočné steny vozidla a samotný nástup či výstup. Pri kolízii nemožno automaticky pripísať vinu iba osobe otvárajúcej dvere ani iba obchádzajúcemu vodičovi; skúma sa konanie každého.
+
+### Odsek 2 – zabezpečenie vozidla
+Ak sa vodič vzďaľuje tak, že nemôže okamžite zasiahnuť, zabezpečí vozidlo proti pohybu a neoprávnenému použitiu. Podľa okolností použije vhodné technické prostriedky vrátane povinného zariadenia proti neoprávnenému použitiu. Pri vozidle či súprave povinne vybavených klinmi ich použije, ak je zabezpečenie proti pohybu potrebné. Konkrétna technika závisí od vozidla, sklonu a návodu; zákon neustanovuje jednotný postup pre každý typ prevodovky.
+
+### Odsek 3 – núdzové státie
+Ak povinne vybavené vozidlo tvorí pri núdzovom státí prekážku, vodič použije trojuholník na okraji vozovky tak, aby bol včas viditeľný, najmenej 50 m za vozidlom, na diaľnici najmenej 100 m. V obci môže byť vzdialenosť podľa okolností kratšia. Výstražné smerové svetlá použije, ak je vozidlo vybavené príslušným zariadením, aspoň do umiestnenia trojuholníka. Pri zabezpečovaní vlastnej bezpečnosti sa nevystavuje zbytočnému riziku; pri nebezpečnej situácii privolá pomoc.
+
+### Praktické situácie a dôkazy
+Pri otvorení dverí zistiť okamih, trajektóriu a rozhľad; pri samovoľnom pohybe sklon, stav vozidla a zabezpečenie; pri núdzovom státí príčinu, povahu prekážky, povinnú výbavu a skutočnú viditeľnosť a vzdialenosť označenia.
+
+Zdroj: [Slov-Lex, § 24, znenie 01.10.2026–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html) a kontrolované paragrafové súbory repozitára. Odborná inšpirácia: Novopacký, Vetešník, Bezděkovský, Zákon o silničním provozu. Komentář, Wolters Kluwer ČR, 2022, súvisiaca časť k § 26; samostatný slovenský pracovný výklad. Bez nových neoverených českých súdnych záverov. Odborné schválenie otvorené.
