@@ -73,3 +73,8 @@
 ## 2026-11-27 – Technický import v2
 
 - Pridaný reprodukovateľný importér konkrétnej časovej verzie zákona č. 8/2009 Z. z. a výsledky testov. 187 rozpoznaných paragrafov, 195 technických úsekov, opätovné spojenie extrakcie bez straty. Pracovný export zostáva oddelený od zdrojovo kontrolovaných prepisov. Bez zmeny právnych záverov.
+
+## 2026-11-28 – § 15 Predchádzanie
+
+- Pridané kontrolované zákonné znenie § 15 (PDF str. 14–15, HTML Slov-Lex, indexované výsledky kontrolného portálu), pracovný odborný komentár všetkých odsekov a karta NS SR 4 Tdo 38/2016. Celkovo 27 paragrafových súborov, 12 pracovných kapitol a 6 kariet rôzneho stavu overenia.
+- Overené relevantné znenie novely 508/2021 Z. z. a vybrané historické ustanovenia z roku 2014. Vykonaná čiastková rešerš zdrojovej knižnice a českého komentára; neoverené nové právne závery nezaradené. Aktualizované registre a stav projektu. Odborné schválenie otvorené.
