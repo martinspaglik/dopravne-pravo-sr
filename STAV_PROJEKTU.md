@@ -122,3 +122,10 @@ Po každej dávke zapísať dátum, zmenené súbory, vykonanú kontrolu, neover
 
 ## Dávka 28.11.2026 – praktický výklad § 16 ods. 1
 - Rozšírené podkapitoly 3.4–3.6 v 16-rychlost-jazdy.md: priebežná voľba rýchlosti, schopnosti vodiča, vozidlo a náklad, rozhľad, jazda za tmy, predvídateľnosť a odstup, šesť samostatných hypotetických situácií a požiadavky na dokazovanie. Slovenský § 16 ods. 1 a § 17 ods. 1 opätovne overené v oficiálnom HTML časového znenia od 01.10.2026; odborná inšpirácia z českého komentára k § 18 ods. 1 (2022). Bez nových neoverených českých judikatúrnych záverov. Počet kapitol a kariet nezmenený; odborné schválenie otvorené.
+
+## Dávka 28.11.2026 – rozšírenie existujúcich praktických komentárov
+
+- Nový štandard zapísaný do MANUAL.md, sablony/komentar-paragraf.md a PROMPT_OBNOVENIE.md: konkrétny postup adresáta pri každom odseku a podľa významu aj písmene, zákonné podmienky a výnimky, hranice zodpovednosti, hypotetické situácie a dokazovanie.
+- Doplnených 12 starších komentárov: § 4a, § 10, § 11–12, § 13, § 14, § 15, § 23, samostatná kapitola § 23 ods. 2, § 24, § 25, § 27–29 a § 53. Doplnený aj praktický výklad § 16 ods. 2–8, nadväzuje na skoršie rozšírenie ods. 1. Celkom 13 upravených existujúcich kapitol; bez pridania nových normatívnych súborov alebo kariet judikatúry.
+- Podklady: predtým zdrojovo kontrolované paragrafové súbory, oficiálny Slov-Lex (časová verzia 01.10.2026–30.11.2026), relevantné pasáže českého komentára z roku 2022. Nové praktické úvahy sú vlastným pracovným výkladom; nové neoverené české rozhodnutia neboli pridané. Odborné schválenie a úplná komparatívna kontrola ostávajú otvorené.
+- Ďalší krok: § 17. Všetky tri odseky zhodné v oficiálnom HTML Slov-Lexu a indexovanom znení kontrolného portálu. Priame získanie právne záväzného PDF v tejto dávke zlyhalo (404 pri odkaze z HTML, nedostupná priama PDF URL); § 17 preto zatiaľ nevložený ako kontrolovaný prepis. Získať PDF z oficiálneho zdroja alebo overenej zdrojovej kópie, doplniť § 17 a odborný výklad vrátane § 35 ods. 5, odstupu, brzdenia a reťazových nehôd. Prehľadať judikatúru na verejných portáloch a v knižnici Google Disku.
