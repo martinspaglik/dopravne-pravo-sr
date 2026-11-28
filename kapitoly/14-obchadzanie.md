@@ -143,3 +143,16 @@ V skutkovej vete a odôvodnení konkretizovať, čo vodič obchádzal, ako vybo�
 - [Oficiálna česká zbierka NSS – 3578/2017](https://sbirka.nssoud.cz/cz/spravni-trestani-prestupky-v-silnicni-doprave.p3568.html), body 15–18.
 
 Stav: normatívny text zdrojovo overený; vlastný komentár odborne neschválený. Overená jedna česká komparatívna judikatúra. Priamy slovenský judikát k rozlíšeniu manévrov nebol identifikovaný; neznamená to jeho neexistenciu. Otvorené: úplná rešerš slovenskej judikatúry, dôvodové správy, samostatné preverenie vyhlášky o dopravnom značení, sankcií a historických znení.
+
+## Praktický význam pre vodiča – rozšírenie 28.11.2026
+
+### Odsek 1: pred vybočením, počas manévru a pri návrate
+Vodič najprv posúdi povahu objektu pred ním a rozlíši obchádzanie od predchádzania. Overí protismer, vozidlá vzadu a priestor na dokončenie. Pri vybočení signalizuje; ak by protiidúceho vodiča ohrozil alebo obmedzil, musí vyčkať. Nesmie ohroziť vodiča vzadu ani iného účastníka. Pri návrate posúdi aj pravidlá signalizácie a zmeny pruhu. Bezpečnostným odporúčaním je včasná kontrola zrkadiel a voľnej šírky. Nulová rýchlosť vozidla zastaveného z dopravného dôvodu sama nezakladá oprávnenie obchádzať; pozri existujúcu kartu NSS ČR 1 As 196/2016-24 a § 4a ods. 4.
+
+### Odsek 2: stojace vozidlo verejnej dopravy
+Vodič musí počítať s tým, že spoza vozidla môžu vstúpiť cestujúci do vozovky. Prispôsobí rýchlosť a odstup rozhľadu, pri nedostatočnom priestore vyčká. Povinnosť platí aj v protismere. Pri označenom autobuse prepravujúcom deti sleduje osobitne priestory, z ktorých môžu deti vybehnúť. Zastavenie podľa § 13 ods. 1 má odlišné podmienky.
+
+### Dôkazné situácie
+Pri obchádzaní odstaveného auta preveriť rozhľad, šírku, trajektórie a reakciu protiidúceho. Pri konflikte s vozidlom vzadu zistiť čas vybočenia a signalizácie. Pri vstupe osoby spoza autobusu posúdiť viditeľnosť, predvídateľnosť, rýchlosť a odvrátiteľnosť; samotný stret vinu nedokazuje.
+
+Zdroj: [Slov-Lex, § 14, znenie 01.10.2026–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html), kontrolované paragrafové súbory repozitára. Odborná inšpirácia: Novopacký, Vetešník, Bezděkovský, Zákon o silničním provozu. Komentář, Wolters Kluwer ČR, 2022, výklad k § 16; samostatný slovenský pracovný výklad, hypotetické situácie. Bez nových českých judikatúrnych záverov; odborné schválenie otvorené.
