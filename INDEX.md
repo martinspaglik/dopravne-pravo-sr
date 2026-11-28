@@ -127,3 +127,6 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 ## Praktické rozšírenia komentárov (28.11.2026)
 
 V existujúcich kapitolách k § 4a, § 10–16, § 23–25, § 27–29 a § 53 vrátane samostatného výkladu § 23 ods. 2 je doplnená časť praktického významu pre vodiča alebo iného adresáta, s dôkaznými otázkami. [Jednotný štandard](MANUAL.md#16-povinný-praktický-výklad-pre-adresáta-normy-28112026); [šablóna](sablony/komentar-paragraf.md). Pracovný výklad, nie odborné schválenie.
+
+## § 17 – Vzdialenosť medzi vozidlami
+- [Kontrolovaný prepis § 17](zakony/008-2009/2026-10-01/paragrafy/par-17.md) a [odborný komentár](kapitoly/17-vzdialenost-medzi-vozidlami.md): bezpečný odstup, náhle brzdenie, diaľničné minimum, električky a reťazové nehody.
