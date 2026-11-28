@@ -29,3 +29,8 @@ Kategórie nezakladajú právnu kvalifikáciu. Ustanovenia a ich časovú účin
 ## Obchádzanie a predchádzanie
 
 [Český NSS 1 As 196/2016-24](judikatura/cz-nss-1as-196-2016-24.md) – komparatívna judikatúra; [komentár § 14](../kapitoly/14-obchadzanie.md), § 15 ods. 5 písm. j), § 4a ods. 4. Nejde o záväzný slovenský precedens.
+
+## Rýchlosť jazdy – judikatúra (28.11.2026)
+
+- [III. ÚS 264/08-15](judikatura/us-iii-us-264-08.md): historický režim cestného rýchlomera a ITP.
+- [10Sžd/3/2013](judikatura/ns-10szd-3-2013.md): fotodokumentácia, identifikácia a zavinenie.
