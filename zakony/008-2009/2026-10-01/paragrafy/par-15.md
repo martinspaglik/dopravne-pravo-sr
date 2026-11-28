@@ -51,3 +51,5 @@ j) na priechode pre chodcov, priechode pre cyklistov a bezprostredne pred nimi.
 ---
 
 Kontrolná poznámka (mimo zákona): všetkých päť odsekov, vrátane písmen a) až j), porovnaných s oficiálnym PDF (vizuálne str. 14–15) a HTML Slov-Lexu; obsahová zhoda. Priamy prístup na kontrolný portál vrátil HTTP 403, ale indexované výsledky pre tú istú URL poskytli znenie všetkých odsekov a písmen v dvoch vyhľadávaniach; obsahová zhoda. SHA-256 aktuálne sprístupneného PDF v tejto dávke samostatne neprepočítaný; identita časovej verzie overená na titulnej strane. Odborné schválenie nevykonané.
+
+[Pracovný odborný komentár](../../../../kapitoly/15-predchadzanie.md).
