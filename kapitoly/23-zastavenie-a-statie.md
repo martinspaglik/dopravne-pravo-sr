@@ -176,3 +176,19 @@ Bude priebežne dopĺňaná vo forme samostatných kariet s krátkym citátom, v
 | Státie na príjazdovej komunikácii; obmedzenie prejazdu | [NS SR, 4Sžo/55/2016](../judikatura/judikatura/ns-4szo-55-2016.md) | Historické označenie § 25 ods. 1 písm. u) (od 01.09.2026 písm. t)); potreba preukázať konkrétne obmedzenie vjazdu alebo výjazdu. |
 
 Úplný register podľa všetkých ustanovení je v súbore [Register judikatúry](../judikatura/judikatura/INDEX.md).
+
+## Praktický význam pre adresáta – rozšírenie 28.11.2026
+
+### Odsek 1 – voľba miesta a spôsobu
+Pred zastavením vodič zistí smer premávky, dostupnú šírku a osobitné zákazy. Základom je vpravo v smere jazdy pri okraji v jednom rade rovnobežne; na jednosmernej ceste aj vľavo. V obci je možné kolmé či šikmé zastavenie a státie alebo zastavenie v druhom rade iba bez ohrozenia bezpečnosti a plynulosti. Státie v druhom rade nie je touto výnimkou dovolené. Pri státí treba zachovať najmenej 3 m pre každý smer a pri zastavení najmenej 3 m pre oba smery. Rozhoduje reálny voľný priestor; vodič má zohľadniť aj ostatné vozidlá a prekážky. Českú hmotnostnú podmienku pri šikmom alebo kolmom státí z historického komentovaného znenia slovenský § 23 ods. 1 neobsahuje.
+
+### Odseky 2–4 – parkovisko, odstup, signalizácia
+Vodič prednostne využíva parkovisko, nezaberá zbytočne viac miest, neznemožňuje výjazd ani vjazd a pri vyznačených miestach stojí len na nich. Pri čiastočnom alebo spornom vyznačení pozri samostatnú kapitolu k ods. 2; vhodné je zvoliť jednoznačne vyznačené miesto, ak je dostupné. Vedľa vozidla s parkovacím preukazom podľa § 44 ods. 4 ponechá najmenej 1,2 m. Pri zachádzaní k okraju cesty alebo chodníka signalizuje.
+
+### Odsek 5 – opätovný výjazd
+Pred výjazdom vodič skontroluje premávku vrátane cyklistov, signalizuje a nesmie ohroziť ostatných. V obci ostatní vodiči umožnia vozidlu pravidelnej verejnej dopravy výjazd zo zastávky alebo zastávkového pruhu spomalením či zastavením; jeho vodič však nesmie ohroziť ostatných, najmä vozidlá rovnakého smeru.
+
+### Praktické situácie a dôkazy
+Pri státí na obojsmernej ceste zistiť šírku použiteľného priestoru a smerový režim; pri druhom rade účel a dĺžku uvedenia vozidla do pokoja; pri výjazde z parkovacieho miesta rozhľad, signalizáciu a trajektóriu. Nezamieňať zastavenie, státie a zastavenie vozidla podľa § 2.
+
+Zdroj: [Slov-Lex, § 23, znenie 01.10.2026–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html) a kontrolované paragrafové súbory repozitára. Odborná inšpirácia: Novopacký, Vetešník, Bezděkovský, Zákon o silničním provozu. Komentář, Wolters Kluwer ČR, 2022, súvisiaca časť k § 25; samostatný slovenský pracovný výklad. Bez nových neoverených českých súdnych záverov. Odborné schválenie otvorené.
