@@ -37,3 +37,8 @@ V prípade posudzovanom NSS SR bolo preukázané, že laserový rýchlomer zobra
 **Hypotetický príklad.** Pri limite 50 km/h uvažuj dve vozidlá s indikovanými hodnotami 101 a 120 km/h a rovnakou námietkou týkajúcou sa medze ±3 %. Pri prvej hodnote predstavujú 3 % hodnotu 3,03 km/h a odstup od kvalifikačnej hranice predstavuje 1 km/h. Pri druhej predstavujú 3 % hodnotu 3,60 km/h a odstup je 20 km/h. V prvom prípade môže námietka podložená certifikátom rozhodnúť o kvalifikácii. V druhom samotné poukázanie na tú istú medzu nevysvetľuje, ako by rýchlosť mohla klesnúť na 100 km/h. Výpočet ilustruje význam námietky. Pre určenie skutočnej rýchlosti ani v jednom prípade nestačí. Prípadná pochybnosť o priradení vozidla či platnosti overenia vyžaduje vlastné posúdenie.
 
 **Pri písaní rozhodnutia** uveď postupne nameranú hodnotu, povolenú rýchlosť, rozhodnú zákonnú hranicu, konkrétnu námietku, obsah príslušného dôkazu a skutkový záver. V odôvodnení vysvetli, prečo dôkazy unesú práve zvolenú kvalifikáciu. Správny súd v tejto veci považoval dôvody správnych orgánov za zrozumiteľné, rozhodnutie však zrušil pre nesprávne právne posúdenie. [TN-26Sa/6/2022, body 18–25](../judikatura/judikatura/spsbb-tn-26sa-6-2022.md)
+
+## Súvisiace kapitoly
+
+- [§ 16 – hlavný komentár](16-rychlost-jazdy.md)
+- [Metrologické požiadavky a dôkazné otázky](16-metrologia-merania-rychlosti.md)
