@@ -31,12 +31,19 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 
 - [§ 13](zakony/008-2009/2026-10-01/paragrafy/par-13.md) a [§ 14](zakony/008-2009/2026-10-01/paragrafy/par-14.md) – kontrolované prepisy.
 
+- [§ 15 – kontrolovaný prepis](zakony/008-2009/2026-10-01/paragrafy/par-15.md).
+
 ## Obsah podľa ustanovení zákona
 
 ### Zastávky a obchádzanie
 
 - [§ 13 – jazda pri zastávkach](kapitoly/13-jazda-pri-zastavkach.md): podrobný výklad oboch odsekov, podmienky zastavenia, ochrana cestujúcich, dokazovanie.
 - [§ 14 – obchádzanie](kapitoly/14-obchadzanie.md): podrobný výklad, rozlíšenie predchádzania, sankčné väzby, praktické príklady a komparatívna judikatúra.
+
+### Predchádzanie
+
+- [§ 15 – predchádzanie](kapitoly/15-predchadzanie.md): výklad všetkých odsekov a zákazov, bezpečný odstup, vzťah k odbočovaniu, právna kvalifikácia, dokazovanie a príklady; pracovný odborný výklad.
+- [NS SR, 4 Tdo 38/2016](judikatura/judikatura/ns-4tdo-38-2016.md): kolízia pri predchádzaní a odbočovaní; trestné dovolacie rozhodnutie.
 
 ### Jazda v jazdných pruhoch
 
