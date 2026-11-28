@@ -78,6 +78,12 @@ Pri limite 50 km/h a indikácii 101 km/h je aritmetický rozdiel 51 km/h. Ak je 
 
 Tento hypotetický príklad ukazuje dôkaznú citlivosť hranice; neustanovuje, že sa má automaticky odpočítať 3 km/h, 3 % alebo 1,3 km/h. Rovnako z neho nemožno bez ďalšieho vyvodiť, že každá indikácia 101 km/h postačuje na vyslovenie viny za prísnejšiu skutkovú podstatu. Treba vyhodnotiť konkrétne podklady, námietky a rozhodné procesné a hmotnoprávne pravidlá. Ide o metodické vysvetlenie, nie o citáciu súdu.
 
+## 7.1 Rozlíšenie metrologického údaja a právneho hodnotenia dôkazu
+
+Pri priestupkovom konaní treba popri § 11 ods. 4 zákona o metrológii uplatniť aj [§ 73 ods. 1 zákona o priestupkoch, znenie od 01.09.2026](https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1990/372/20260901.html) a [§ 32 ods. 1 a § 34 správneho poriadku](https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1967/71). Prezumpcia neviny a povinnosť zistiť skutkový stav sa nevylučujú s evidovaním hodnoty indikovanej meradlom.
+
+Vlastný právny výklad: pôvodná indikácia sa zachová ako obsah dôkazu. Ak konkrétne technické podklady odôvodňujú pochybnosť, či bola prekročená hranica závažnejšej právnej kvalifikácie, je potrebné túto pochybnosť vyhodnotiť, podľa potreby doplniť dokazovanie a v prípade jej neodstránenia nepripísať obvinenému nepreukázaný kvalifikačný znak. Zohľadnenie odchýlky v prospech obvineného pri právnom hodnotení nie je totožné s metrologickým prepisovaním pôvodnej indikácie. Ani opačný extrém – odmietnutie každej námietky iba s odkazom na § 11 ods. 4 – nie je dostatočnou metodikou dokazovania. Výber miernejšej kvalifikácie predpokladá preukázanie jej vlastných znakov; konkrétny číselný odpočet musí mať podklad a nesmie byť vydávaný za zistenú skutočnú rýchlosť bez dôkazu.
+
 ## 8. Súvisiaca judikatúra – hranice použiteľnosti
 
 - [III. ÚS 264/08-15](../judikatura/judikatura/us-iii-us-264-08.md): historická otázka režimu ITP, nie rozhodnutie o neistote merania.
