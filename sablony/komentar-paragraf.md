@@ -48,3 +48,7 @@ Pri každom odseku a podľa významu aj každej samostatnej vete rozobrať jazyk
 ## Komparatívny výklad českého práva
 
 Ak existuje obsahový ekvivalent, uviesť konkrétne české ustanovenie zákona č. 361/2000 Sb., rozhodné časové znenie, zdroje, zhodné a odlišné právne znaky, relevantnú českú judikatúru a odôvodnenie prenositeľnosti do slovenského práva. Právne rozdiely nezamlčať, nevytvárať povinnosti ani sankcie analógiou na ujmu obvineného. Ak oficiálny český zdroj nie je dostupný, rozsah kontroly presne označiť. Pozri [metodiku komparácie](../komparacia/CZ-361-2000.md).
+
+## Praktický význam pre adresáta – povinná súčasť výkladu každého odseku
+
+Pri každom odseku (a samostatnom písmene či vete podľa významu) uveď: komu norma ukladá povinnosť; kedy vzniká; ako má osoba konkrétne postupovať pred, počas a po manévri alebo inej právne významnej situácii; kedy nesmie pokračovať; aké sú podmienky výnimky; čo je povinnosť a čo len odporúčaná technika. Pri nepravidlách jazdy vysvetli praktický výkon práva alebo povinnosti primerane adresátovi. Pridaj rozdielne hypotetické situácie a ku každej rozhodujúce dôkazné otázky pre správny orgán. Záver o porušení nesmie vyplývať iba z následku. Využi český odborný komentár ako podnet a uveď bibliografiu a lokátor; české pravidlá neprenášaj bez overenia. Pracovný vzor: [§ 16 ods. 1](../kapitoly/16-rychlost-jazdy.md), časti 3.4–3.6.
