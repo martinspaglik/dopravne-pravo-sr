@@ -24,3 +24,7 @@ Pri každom relevantnom paragrafe systematicky využívaj český zákon č. 361
 ## Rozšírený cieľ projektu
 
 Buduj komplexnú odbornú znalostnú databázu slovenského dopravného, priestupkového a správneho práva pripravenú pre AI. Zachovaj kontrolu právnych záverov; automatizuj technické úlohy a pripravuj tematické dávky. Dbaj na samostatné metadáta, pôvod a licencie zdrojov, časovú účinnosť, stabilné identifikátory a možnosť budúcej redakčnej publikácie. Načítaj publikacia/KONCEPCIA_KNIHY.md. Nevyhlasuj plánované funkcie za implementované.
+
+## Povinný praktický výklad – platí pre všetky kapitoly
+
+Pri každom paragrafe, odseku a významovo samostatnom písmene vysvetli, čo ustanovenie konkrétne znamená pre adresáta. Pri vodičovi opíš, ako má jazdiť a konať pred manévrom, počas neho a po ňom, kedy má spomaliť, vyčkať alebo zastaviť, podmienky výnimiek a hranice zodpovednosti. Pri iných adresátoch vysvetli ich konkrétny postup. Pripoj hypotetické príklady a dôkazné otázky. Oddeľ záväznú povinnosť od bezpečnostného odporúčania, judikatúru od vlastného výkladu. Využi český komentár ako odbornú inšpiráciu a všetko over na rozhodnom slovenskom znení. Ako vzor používaj § 16 ods. 1 (kapitoly/16-rychlost-jazdy.md, časti 3.4–3.6). Rovnakým spôsobom dopĺňaj staršie komentáre; bez overenia nič nezaraďuj do znalostnej databázy.
