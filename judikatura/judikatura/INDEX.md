@@ -56,3 +56,8 @@ Každé rozhodnutie je uvedené pri všetkých ustanoveniach zákona č. 8/2009 
 ## Predchádzanie a odbočovanie
 
 - [NS SR, 4 Tdo 38/2016](ns-4tdo-38-2016.md), 23.08.2016: § 19 ods. 1, § 4 ods. 1 písm. c), § 3 ods. 2 písm. a); § 15 ods. 5 písm. d), g) v argumentácii a kontexte. Trestná vec; odmietnutie dovolania, konkrétne skutkové okolnosti a príčinná súvislosť. Zdrojovo kontrolovaná karta, odborné schválenie a následný prieskum otvorené.
+
+## Rýchlosť jazdy – judikatúra (28.11.2026)
+
+- [III. ÚS 264/08-15](us-iii-us-264-08.md): historický režim cestného rýchlomera a ITP.
+- [10Sžd/3/2013](ns-10szd-3-2013.md): fotodokumentácia, identifikácia a zavinenie.
