@@ -105,3 +105,6 @@ Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vráta
 
 ## 2026-11-28 – § 17 Vzdialenosť medzi vozidlami
 - Pridaný kontrolovaný prepis a pracovný výklad troch odsekov, praktické situácie, osobitný diaľničný odstup a dôkazné otázky. Rozsah zdrojovej kontroly zaznamenaný. Judikatúra a odborné schválenie otvorené.
+
+## 2026-11-28 – Rozšírený odborný komentár § 4a
+- Podrobný praktický výklad všetkých piatich odsekov, parlamentný dôvod vypustenia slova „zjavne“, vzájomné povinnosti, zakrytý chodec, električka, deväť modelových situácií a metodika dokazovania. Odborné schválenie otvorené.
