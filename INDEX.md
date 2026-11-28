@@ -123,3 +123,7 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - [Meranie rýchlosti: metrologické požiadavky a dôkazné otázky](kapitoly/16-metrologia-merania-rychlosti.md) – historické časové znenia, chyba a neistota, rozdiel medzi indikáciou a dôkazným hodnotením. Pracovný výklad.
 
 - [§ 16 – hlavný odborný komentár](kapitoly/16-rychlost-jazdy.md): všetkých osem odsekov, historická zmena limitu na diaľnici v obci, právna kvalifikácia a sankcie, dôkazná matica a odkazy na tematické kapitoly.
+
+## Praktické rozšírenia komentárov (28.11.2026)
+
+V existujúcich kapitolách k § 4a, § 10–16, § 23–25, § 27–29 a § 53 vrátane samostatného výkladu § 23 ods. 2 je doplnená časť praktického významu pre vodiča alebo iného adresáta, s dôkaznými otázkami. [Jednotný štandard](MANUAL.md#16-povinný-praktický-výklad-pre-adresáta-normy-28112026); [šablóna](sablony/komentar-paragraf.md). Pracovný výklad, nie odborné schválenie.
