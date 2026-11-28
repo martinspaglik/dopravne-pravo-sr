@@ -76,3 +76,22 @@ Pri rešerši identifikovaný rozsudok NS SR 10Sžd/34/2012 k pripájaciemu pruh
 
 ## Súvisiace ustanovenia
 [§ 2](../zakony/008-2009/2026-10-01/paragrafy/par-2.md), [§ 3](../zakony/008-2009/2026-10-01/paragrafy/par-3.md), [§ 4](../zakony/008-2009/2026-10-01/paragrafy/par-4.md), [§ 6a](../zakony/008-2009/2026-10-01/paragrafy/par-6a.md), [§ 9](../zakony/008-2009/2026-10-01/paragrafy/par-9.md), § 14, § 15, [§ 16](../zakony/008-2009/2026-10-01/paragrafy/par-16.md), § 30, § 40, § 137 a zákon č. 372/1990 Zb. Prepojenia na ďalšie paragrafy doplniť po ich spracovaní.
+
+## Praktický význam pre vodiča – rozšírenie 28.11.2026
+
+### Odseky 1–5: voľba pruhu
+Mimo obce vodič používa pravý pruh a do iného prechádza len na zákonom uvedený účel; po jeho skončení sa bezpečne vráti. Vodiči vymenovaní v ods. 2 na ceste s najmenej troma vyznačenými pruhmi predchádzajú výlučne druhým pruhom sprava; v obci sa na nich vzťahujú ods. 1 a 2. Bežný vodič v obci môže zvoliť pruh podľa trasy, ale pri splnení ods. 5 uvoľní ľavý pruh, ak ho nepoužíva na niektorý z uvedených manévrov. Pri súbežnej jazde môže pokračovať vo svojom prúde aj keď sa pohybuje rýchlejšie než susedný; mimo obce samotné pomalšie vozidlo v susednom pruhu nepreukazuje súbežnú jazdu.
+
+### Odseky 6–8: preradenie a pripájanie
+Pred vybočením vodič skontroluje cieľový pruh vrátane mŕtveho uhla, signalizuje a zvolí medzeru, ktorá nevyžaduje náhlu reakciu vodiča s prednosťou. Kontrola zrkadiel a bočného priestoru je odporúčaným spôsobom splnenia povinnosti, nie ďalším zákonným znakom. Pri súčasnom preradení do stredného pruhu dáva vodič zľava prednosť vodičovi sprava. Pri zbiehaní bez zrejmého priebežného pruhu mimo súbežnej jazdy platí prednosť sprava; pri súbežnej jazde sa umožní zaradenie prvého signalizujúceho vozidla zľava, ktoré pritom nesmie ohroziť vodiča sprava. Pri pripájaní treba využiť pripájací pruh, prispôsobiť rýchlosť a dať prednosť priebežnému pruhu. Koniec pripájacieho pruhu ani smerovka prednosť nezakladajú.
+
+### Odseky 9–12: súbežná jazda, prekážka a ulička
+V obci rozdielna rýchlosť pruhov sama nie je predchádzaním; preradenie však stále podlieha ods. 6. Pri prekážke alebo zániku pruhu počas súbežnej jazdy umožní vodič vo voľnom alebo priebežnom pruhu zaradenie prvému signalizujúcemu vozidlu; zaraďujúci nesmie ohroziť. Pri zákonných podmienkach ods. 11 treba vytvoriť uličku medzi dvomi pruhmi alebo medzi ľavým a susedným pruhom pri väčšom počte pruhov. Odporúča sa pripravovať priestor už pri spomaľovaní; neoprávnené vozidlo uličku nesmie používať. Pri nevyznačených pruhoch je rozhodujúci reálne dostupný priestor podľa ods. 12.
+
+### Dôkazné situácie
+- Kolízia pri pripájaní: zistiť hranice pruhov, okamih vybočenia, medzeru, rýchlosti a reakciu vodiča s prednosťou.
+- Súčasné preradenie: zistiť pôvodné pruhy a poradie manévrov, nie iba miesto poškodenia.
+- Neumožnenie zipsovania: preukázať súbežnú jazdu, charakter pruhov, poradie a signalizáciu.
+- Použitie uličky: preukázať podmienky ods. 11, trajektóriu a oprávnenie vozidla.
+
+Zdroj: [Slov-Lex, § 10, znenie 01.10.2026–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html), kontrolované paragrafové súbory repozitára. Odborná inšpirácia: Novopacký, Vetešník, Bezděkovský, Zákon o silničním provozu. Komentář, Wolters Kluwer ČR, 2022, výklad k § 12; samostatný slovenský pracovný výklad, hypotetické situácie. Bez nových českých judikatúrnych záverov; odborné schválenie otvorené.
