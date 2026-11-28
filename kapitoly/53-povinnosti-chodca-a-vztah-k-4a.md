@@ -46,3 +46,19 @@ Chodec pri priechode zastane, rozhliadne sa a z jeho postoja a pohybu je zrejmé
 
 ## Stav judikatúry a ďalšie úlohy
 Ide o vlastný pracovný výklad normatívneho textu, nie záver súdu. Priama judikatúra k novému § 4a nebola overená. Staršie rozhodnutia k § 53 alebo predchádzajúcemu § 4 ods. 1 písm. f) nemožno automaticky preniesť na nové znenie. Treba overiť konkrétne ustanovenia zákona o priestupkoch, § 137, § 55b ods. 2 a dôvodové správy. Odborné schválenie nevykonané.
+
+## Praktický význam pre adresáta – rozšírenie 28.11.2026
+
+### Odsek 1 – výber miesta a priebeh prechodu
+Chodec má prednostne použiť priechod, miesto na prechádzanie, nadchod alebo podchod a na priechode či mieste na prechádzanie ísť vpravo. Pri vozidle s právom prednostnej jazdy nevstupuje na vozovku a ak sa na nej už nachádza, bez meškania uvoľní priestor. Električke umožní plynulý prejazd. Neprenášať českú číselnú hranicu 50 m pre výber miesta; slovenský odsek je formulovaný odlišne.
+
+### Odsek 2 – pred vstupom a počas prechodu
+Chodec pred vstupom vyhodnotí rýchlosť a vzdialenosť vozidiel zo všetkých relevantných smerov. Nesmie vstúpiť náhle ani používať zariadenie spôsobom, ktorý oslabuje sledovanie premávky. Zákaz nie je všeobecným zákazom držania telefónu. Iní účastníci než chodci nesmú používať priechod, s výnimkou podľa § 55b ods. 2; tú treba posúdiť samostatne.
+
+### Odseky 3 a 4 – mimo priechodu a na vozovke
+Mimo priechodu prechádza kolmo a iba ak neprinúti prichádzajúcich vodičov meniť smer alebo rýchlosť. Pred vstupom sa presvedčí o bezpečnosti, po vstupe sa bezdôvodne nezdržiava ani nezastavuje a neprekonáva zábrany. Povinnosti vodiča podľa § 4a nie sú nahradené povinnosťami chodca.
+
+### Praktické situácie a dôkazy
+Pri náhlom vstupe zistiť rozhľad, vzdialenosti, rýchlosti a čas vstupu; pri telefóne konkrétny spôsob používania a jeho vplyv; pri prechode mimo priechodu trasu chodca a vynútenú reakciu vozidiel. Vinu každej osoby posudzovať samostatne.
+
+Zdroj: [Slov-Lex, § 53, znenie 01.10.2026–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html) a kontrolované paragrafové súbory repozitára. Odborná inšpirácia: Novopacký, Vetešník, Bezděkovský, Zákon o silničním provozu. Komentář, Wolters Kluwer ČR, 2022, súvisiaca časť k § 54; samostatný slovenský pracovný výklad. Bez nových neoverených českých súdnych záverov. Odborné schválenie otvorené.
