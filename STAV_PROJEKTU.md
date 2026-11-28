@@ -110,3 +110,7 @@ Po každej dávke zapísať dátum, zmenené súbory, vykonanú kontrolu, neover
 - Príloha č. 34 k vyhláške č. 161/2019 Z. z. bola porovnaná v rozhodnej verzii od 1. 8. 2019 do 31. 3. 2023 a vo verzii od 1. 4. 2023. Rozsah kontroly je v protokole. Aktualizované INDEX.md, CHANGELOG.md, judikatura/KANDIDATI.md a oba registre judikatúry.
 - Skutočný strom po tejto dávke: 27 paragrafových súborov k zákonu č. 8/2009 Z. z., 13 pracovných komentárov (vrátane tematických) a 10 kariet judikatúry rôzneho stavu. V tejto dávke nebol odborne schválený žiadny záznam. Opravený starší stavový údaj o chýbajúcom importéri podľa skutočného stromu.
 - Ďalší krok: vyhľadať BA-7Sa/81/2022 podľa ECLI v registri MS SR, porovnať skutkové okolnosti a hranice použitia 5Stk/2/2024, preveriť prípadný kasačný alebo ústavný prieskum. Otvorená je aj úplná kapitola § 16 vrátane českej komparácie.
+
+## Dávka 28.11.2026 – metrologické predpisy k § 16
+- Pridaná pracovná kapitola 16-metrologia-merania-rychlosti.md. Porovnanie § 11 ods. 4 zákona 157/2018 Z. z. v zneniach 2020 a 2025 a vybraných bodov prílohy č. 34 vyhlášky 161/2019 Z. z. v zneniach 2019 a 2023. Rozsah kontroly a limity v kapitole.
+- Výslovne rozlíšená metrologická indikácia a zohľadnenie odchýlky pri dokazovaní kvalifikačného znaku. Opora v § 73 zákona o priestupkoch a § 32, § 34 správneho poriadku. Samostatná karta 5Stk/2/2024 zatiaľ nepridaná, priamy oficiálny text nezískaný; verejné sekundárne znenia dostupné. Ďalej preveriť oficiálne rozhodnutia a dokončiť komentár § 16.
