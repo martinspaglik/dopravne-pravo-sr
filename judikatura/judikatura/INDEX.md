@@ -52,3 +52,7 @@ Každé rozhodnutie je uvedené pri všetkých ustanoveniach zákona č. 8/2009 
 ## Komparatívna judikatúra – Česká republika
 
 - [NSS ČR, 1 As 196/2016-24](cz-nss-1as-196-2016-24.md), 24.05.2017, publikované č. 3578/2017 Sb. NSS, body 15–18: rozlíšenie predchádzania od obchádzania pri vozidle zastavenom pred priechodom. Nezáväzný komparatívny zdroj pre § 14 a § 15, súvislosť s § 4a a § 2. ECLI a odborné schválenie otvorené.
+
+## Predchádzanie a odbočovanie
+
+- [NS SR, 4 Tdo 38/2016](ns-4tdo-38-2016.md), 23.08.2016: § 19 ods. 1, § 4 ods. 1 písm. c), § 3 ods. 2 písm. a); § 15 ods. 5 písm. d), g) v argumentácii a kontexte. Trestná vec; odmietnutie dovolania, konkrétne skutkové okolnosti a príčinná súvislosť. Zdrojovo kontrolovaná karta, odborné schválenie a následný prieskum otvorené.
