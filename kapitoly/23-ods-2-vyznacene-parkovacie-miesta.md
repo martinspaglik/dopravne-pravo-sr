@@ -50,3 +50,13 @@ Treba zadokumentovať celkové usporiadanie, hranice plôch, značenie, polohu v
 ## 6. Stav kontroly
 
 Znenie poslednej vety § 23 ods. 2 overené na Slov-Lexe 27.11.2026. Ide o pôvodný pracovný výklad, nie odborne schválený komentár. Priamy judikát, dôvodová správa k tejto vete, detailný výklad vyhlášky a právna kvalifikácia konkrétneho skutku zostávajú predmetom samostatnej rešerše. Neobsahuje údaje zo súkromných spisov.
+
+## Praktický význam pre adresáta – rozšírenie 28.11.2026
+
+### Praktický postup vodiča
+Vodič sa pri vjazde na parkovisko oboznámi s jeho usporiadaním a značením. Ak sú parkovacie miesta zreteľne vyznačené, stojí na nich, využije miesto účelne a ponechá ostatným možnosť vyjsť. Pri nejasnom, neúplnom alebo poškodenom vyznačení je bezpečným odporúčaním zvoliť jednoznačné miesto, ak je dostupné. Nejde o novú zákonnú podmienku ani o automatický záver, že každý nevyznačený priestor je zakázaný. Pri čiastočne vyznačenom parkovisku zachovať alternatívne výklady z tejto kapitoly a skúmať konkrétnu organizáciu parkovania.
+
+### Dokazovanie v hraničnom prípade
+Nestačí detailná fotografia vozidla mimo čiary bez širšieho kontextu. Zistiť stav celého relevantného priestoru v čase skutku, rozsah vyznačenia, značenie, polohu vozidla a účel danej časti parkoviska; podľa potreby zabezpečiť podklady príslušného cestného správneho orgánu. Ak nie sú preukázané znaky poslednej vety ods. 2, nemožno ich nahradiť všeobecným tvrdením o nesprávnom parkovaní. Prípadné iné porušenie vyžaduje samostatný skutkový a právny základ.
+
+Zdroj: [Slov-Lex, § 23 ods. 2, znenie 01.10.2026–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html) a kontrolované paragrafové súbory repozitára. Odborná inšpirácia: Novopacký, Vetešník, Bezděkovský, Zákon o silničním provozu. Komentář, Wolters Kluwer ČR, 2022, súvisiaca časť k § 25; samostatný slovenský pracovný výklad. Bez nových neoverených českých súdnych záverov. Odborné schválenie otvorené.
