@@ -56,3 +56,6 @@ Pri ďalšej kontrole sú rozdiely aj v § 5, § 6, § 6a, § 8, § 9 a § 53. K
 | [§ 15](paragrafy/par-15.md) | 14–15 | 28.11.2026: PDF vizuálne a Slov-Lex HTML, všetkých päť odsekov; kontrolný portál cez indexované výsledky pre rovnakú URL: obsahová zhoda, priamy prístup HTTP 403. SHA-256 nanovo neprepočítaný. |
 
 Overenie sa vzťahuje výlučne na uvedené ustanovenia. Úplná kontrola 187 paragrafových súborov, príloh, poznámok, právnych prepojení, odborné schválenie a funkčný RAG index zostávajú otvorené. Zatiaľ sa nezverejňujú neverejné súdne rozhodnutia ani interné dokumenty.
+
+## Kontrola § 17 – 28.11.2026
+Všetky tri odseky: zhoda oficiálneho HTML, textovej extrakcie PDF kópie Zbierky zákonov z knižnice vlastníka (str. 15–16, titulná strana potvrdzuje časovú verziu) a historického oficiálneho PDF od 01.12.2024, str. 13. Priamy aktuálny PDF odkaz, vizuálny náhľad a nový SHA-256 nedostupné; súkromný odkaz nezverejnený. [Prepis](paragrafy/par-17.md). Odborné schválenie otvorené.
