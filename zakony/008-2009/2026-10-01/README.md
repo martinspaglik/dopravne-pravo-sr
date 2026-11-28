@@ -32,3 +32,5 @@ V repozitári sú kontrolované pracovné prepisy [§ 16](paragrafy/par-16.md), 
 - [§ 13](paragrafy/par-13.md) a [§ 14](paragrafy/par-14.md): zhodné s PDF str. 13–14 a oboma webovými zdrojmi.
 
 - [§ 15 – predchádzanie](paragrafy/par-15.md): 28.11.2026 vizuálna kontrola PDF str. 14–15 a HTML Slov-Lexu, kontrolný portál cez indexované výsledky.
+
+- [§ 17](paragrafy/par-17.md) – textová kontrola PDF zdrojovej kópie str. 15–16 a oficiálneho HTML; rozsah v protokole.
