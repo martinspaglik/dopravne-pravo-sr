@@ -43,6 +43,53 @@ Povinnosť primeranej rýchlosti sa dopĺňa s § 4, § 4a, § 14 ods. 2, § 15 
 
 Neprimeraná rýchlosť a prekročenie najvyššej dovolenej rýchlosti sú rozdielne právne otázky. Vodič môže prekročiť limit bez nehody; môže tiež zaviniť nehodu pri neprimeranej rýchlosti nižšej než limit. Ak sú preukázané obe porušenia, treba vysvetliť ich vzťah k následku a posúdiť súbeh podľa rozhodného práva.
 
+### 3.4 Čo znamená primeraná rýchlosť pre vodiča v praxi
+
+Povinnosť podľa § 16 ods. 1 nie je splnená jednorazovým zvolením rýchlosti na začiatku jazdy. Vodič musí priebežne posudzovať, akou rýchlosťou môže bezpečne pokračovať v konkrétnej situácii. Pokiaľ sa zhorší rozhľad, zmení stav vozovky alebo vzniknú okolnosti naznačujúce nebezpečenstvo, musí rýchlosť upraviť včas, podľa potreby až do zastavenia. Najvyššia dovolená rýchlosť predstavuje právnu hornú hranicu, nie rýchlosť, ktorou je vodič oprávnený jazdiť bez ohľadu na okolnosti.
+
+#### Vlastné schopnosti a vlastnosti vozidla
+
+Vodič musí zohľadniť svoju schopnosť vnímať situáciu, reagovať a ovládať vozidlo. Rovnaká rýchlosť môže byť pri odlišných podmienkach jazdy alebo vlastnostiach vozidla primeraná v jednom prípade a neprimeraná v druhom. Zohľadniť musí napríklad správanie zaťaženého vozidla, príves, stav pneumatík a brzdné možnosti. Znížením rýchlosti však nemožno nahradiť splnenie samostatných zákonných podmienok spôsobilosti vodiča a vozidla.
+
+#### Rozhľad ako priebežne sa meniaca hranica
+
+Vodič má voliť rýchlosť tak, aby dokázal zastaviť v priestore, ktorý môže pred sebou skutočne sledovať. Nestačí, že na viditeľnom úseku práve nevidí žiadnu prekážku. Pri vjazde do neprehľadnej zákruty alebo pred vrcholom stúpania musí upraviť rýchlosť ešte pred miestom, kde sa rozhľad skráti. Nemá vychádzať z predpokladu, že za hranicou rozhľadu je cesta voľná.
+
+Druhá veta § 16 ods. 1 vyžaduje schopnosť zastaviť. Predpoklad, že sa vodič prípadnej prekážke vyhne v protismere, na krajnici alebo prudkou zmenou smeru, sám osebe nepreukazuje splnenie tejto povinnosti. Tým nie je dotknutá otázka, aký úhybný manéver bol v konkrétnej už vzniknutej nebezpečnej situácii rozumne možný.
+
+#### Jazda za tmy a zníženej viditeľnosti
+
+Za tmy treba zohľadniť skutočný účinný rozhľad pri použitom osvetlení, nie teoretický dosvit svetlometov udávaný výrobcom. Pri prepnutí z diaľkových na stretávacie svetlá, v hmle alebo pri oslnení sa môže bezpečne využiteľná vzdialenosť skrátiť. Vodič musí prispôsobiť rýchlosť tak, aby v týchto podmienkach dokázal zastaviť. Ak bezpečné pokračovanie nie je možné, musí jazdu prerušiť bezpečným spôsobom. Nemožno však bez ďalšieho stotožniť vzdialenosť osvetlenia vozovky so vzdialenosťou, z ktorej je konkrétna slabo viditeľná osoba alebo predmet rozpoznateľný.
+
+#### Predvídanie dopravnej situácie
+
+Vodič nemá sledovať iba voľný priestor bezprostredne pred vozidlom. Ak vidí okolnosti nasvedčujúce možnému vstupu osoby alebo vozidla do jeho jazdnej dráhy, musí na ne včas reagovať. Typickým príkladom sú deti pri ceste, cestujúci pri zastávke, pohyb chodcov medzi zaparkovanými vozidlami, spomaľujúca kolóna alebo vozidlo s výstražnými svetlami. Rozhodujúce je, čo bolo vzhľadom na konkrétne okolnosti rozumne predvídateľné, nie iba to, či už prekážka fyzicky stála v jazdnej dráhe. Pri osobitných povinnostiach voči chodcom posudzovať aj § 4a; pri obchádzaní stojaceho vozidla verejnej dopravy § 14 ods. 2.
+
+Povinnosť predvídať však nie je neobmedzená. Pri neočakávanom vstupe osoby do vozovky alebo náhlom vzniku prekážky treba zistiť, či existovali vopred rozpoznateľné varovné okolnosti a či vodič pri splnení zákonných povinností mohol nehode zabrániť. Samotná nemožnosť zastaviť pred náhle vzniknutou prekážkou ešte nedokazuje porušenie § 16 ods. 1.
+
+#### Jazda za iným vozidlom
+
+Ak predchádzajúce vozidlo zakrýva výhľad, vodič musí tomu prispôsobiť nielen rýchlosť, ale aj odstup. Podľa § 17 ods. 1 musí zachovať priestor umožňujúci včasné spomalenie alebo zastavenie pri spomalení či zastavení vozidla pred ním. Pri náraze zozadu treba rekonštruovať rýchlosť, odstup a priebeh brzdenia oboch vozidiel; samotný náraz ešte nenahrádza posúdenie všetkých právne významných okolností.
+
+### 3.5 Praktické situácie k § 16 ods. 1
+
+Nasledujúce príklady sú vlastné hypotetické aplikácie slovenského zákona, nie opisy rozhodnutých súdnych vecí.
+
+| Situácia | Čo sa očakáva od vodiča | Čo musí správny orgán preveriť |
+|---|---|---|
+| Nehoda v neprehľadnej zákrute pri jazde pod limitom | Spomaliť pred zákrutou tak, aby bolo možné zastaviť v rámci rozhľadu. | Rozhľad pred vstupom a v zákrute, rýchlosť, povrch, povahu a okamih vzniku prekážky. |
+| Oslnenie protiidúcim vozidlom v noci | Včas upraviť rýchlosť podľa zhoršeného rozhľadu; ak nemožno bezpečne pokračovať, bezpečne zastaviť. | Skutočné svetelné podmienky, trvanie oslnenia, možnosti reakcie a zastavenia. |
+| Deti pri vozovke alebo cestujúci pri zastávke | Znížiť rýchlosť, ak okolnosti signalizujú možný vstup do jazdnej dráhy, a byť pripravený zastaviť. | Viditeľnosť osôb, ich pohyb, vzdialenosť, okamih rozpoznania rizika; aj osobitné povinnosti vodiča. |
+| Vjazd do úseku s možnou námrazou | Včas prispôsobiť jazdu predvídateľnej strate priľnavosti, nečakať až na šmyk. | Teplotu a stav povrchu, varovné okolnosti, predvídateľnosť námrazy, technické možnosti vozidla. |
+| Náhly vstup chodca spoza nepriehľadnej prekážky | Reagovať podľa reálnych možností; pred vstupom do rizikového miesta zohľadniť rozpoznateľné nebezpečenstvo. | Či bolo možné riziko predvídať, kedy bol chodec rozpoznateľný, či bola kolízia odvrátiteľná pri primeranej jazde. |
+| Náraz do spomaľujúcej kolóny | Sledovať vývoj premávky a upraviť rýchlosť a vzdialenosť skôr, než je potrebné núdzové brzdenie. | Rozhľad na kolónu, signalizáciu, odstup, rýchlosti a reakčné možnosti; vzťah § 16 ods. 1 a § 17 ods. 1. |
+
+### 3.6 Dôsledok pre rozhodovanie správneho orgánu
+
+Pri podozrení z porušenia § 16 ods. 1 nestačí uviesť, že vodič neprispôsobil rýchlosť okolnostiam, pretože havaroval alebo nezastavil pred prekážkou. Treba identifikovať konkrétnu okolnosť, ktorej sa mal prispôsobiť, vysvetliť jej predvídateľnosť, opísať preukázanú jazdu a dôvod, pre ktorý nezodpovedala tejto okolnosti. Ak sa posudzuje zavinenie nehody, treba samostatne zistiť príčinnú súvislosť a možnosť odvrátenia následku. Presný číselný údaj o rýchlosti alebo technický výpočet treba zabezpečiť tam, kde je pre spoľahlivé posúdenie sporného znaku potrebný; nie každé porušenie všeobecnej povinnosti je podmienené meraním policajným rýchlomerom. Nevyvodzovať vinu zo samotného následku.
+
+**Zdroj a metodika výkladu:** [§ 16 ods. 1, § 17 ods. 1, § 14 ods. 2 a § 4a zákona č. 8/2009 Z. z. v znení od 01.10.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html). Odborná inšpirácia: NOVOPACKÝ, D., VETEŠNÍK, P., BEZDĚKOVSKÝ, K. Zákon o silničním provozu. Komentář. Praha: Wolters Kluwer ČR, 2022, výklad k § 18 ods. 1 (právny stav 01.08.2022). Česká publikácia bola použitá na identifikáciu otázok priebežnej zmeny rozhľadu, jazdy za tmy, možnosti zastavenia a predvídateľnosti. Výklad a príklady sú samostatne formulované na podklade slovenského zákona. Nové konkrétne závery českých súdov sa do tejto časti nezaraďujú, pretože ich úplné oficiálne znenia neboli v tejto dávke overené. Odborné schválenie otvorené.
+
 ## 4. K odsekom 2 a 3 – kategória vozidla
 
 Odsek 2 stanovuje 90 km/h ako všeobecnú hranicu pre autobus a motorové vozidlo s najväčšou prípustnou celkovou hmotnosťou najviac 3 500 kg. Na diaľnici ide pri autobuse o 100 km/h a pri uvedenom ľahšom motorovom vozidle o 130 km/h. Odsek 3 obmedzuje iné motorové vozidlá a vymedzené súpravy s prípojným vozidlom nad 750 kg na 90 km/h.
