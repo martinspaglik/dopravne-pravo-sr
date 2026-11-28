@@ -63,3 +63,16 @@ Rozdielna rýchlosť vozidiel idúcich rovnakým smerom v bežnom a vyhradenom p
 
 ## Judikatúra a stav kontroly
 Rešerš na oficiálnych doménach NSS SR a MS SR a všeobecné vyhľadávanie podľa názvu ustanovenia, električkového pásu a vyhradeného pruhu neposkytli overené úplné rozhodnutie priamo k týmto otázkam. Sekundárny výsledok BaseLex pri § 11 naznačuje rozsudok KS Bratislava z 06.11.2013, bez zistenej spisovej značky a úplného znenia; nejde o použiteľnú citáciu. Rešerš v zdrojovej knižnici vlastníka ešte nevykonaná. Neexistencia judikátu nie je preukázaná. Odborné schválenie nevykonané.
+
+## Praktický význam pre vodiča – rozšírenie 28.11.2026
+
+### § 11 ods. 1–3
+Ostrovček vodič míňa vpravo; vľavo iba ak vpravo bráni prekážka alebo je to bezpečnejšie vzhľadom na rozmery vozidla či nákladu. Pozdĺž električky jazdí vpravo, ak značka nedovoľuje ľavú stranu. Pred vjazdom na koľajový pás rozlíši pás v úrovni vozovky od oddeleného. Na prvý vchádza len zo zákonného dôvodu; oddelený prechádza priečne na prispôsobenom mieste. Ak by električku ohrozil alebo obmedzil, vyčká. Rozdielna rýchlosť električky a vozidla v rovnakom smere nie je predchádzaním, ale neruší povinnosti pri zmene smeru.
+
+### § 12 ods. 1–6
+Pred použitím vyhradeného pruhu zistí vodič, komu je určený, a či jeho vstup dovoľujú príslušné pravidlá. Voľný autobusový pruh nie je oprávnením obísť kolónu. Oprávnený vodič pruh používa prednostne. Pri výjazde autobusu alebo trolejbusu vodič v priľahlom pruhu dá prednosť; vodič verejnej dopravy signalizuje a nesmie ohroziť ostatných. Rozdielna rýchlosť pruhov nie je vzájomným predchádzaním. Osobitné signály platia pre vodičov v danom pruhu. Taxislužba a výcvikové vozidlá D a DE smú použiť autobusový alebo trolejbusový pruh iba pri splnení podmienok ods. 6, vrátane označenia a neobmedzenia plynulosti vozidiel, ktorým je pruh určený.
+
+### Dôkazné situácie
+Pri kolízii s električkou zistiť druh pásu, dôvod vjazdu a reakciu električky; pri výjazde autobusu čas signalizácie, polohu a reakčné možnosti oboch vodičov. Pri autoškole preveriť aj účel konkrétnej jazdy a pri námietke obmedzenia plynulosti konkrétny prejav obmedzenia.
+
+Zdroj: [Slov-Lex, § 11 a 12, znenie 01.10.2026–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html), kontrolované paragrafové súbory repozitára. Odborná inšpirácia: Novopacký, Vetešník, Bezděkovský, Zákon o silničním provozu. Komentář, Wolters Kluwer ČR, 2022, výklad k § 13 a 14; samostatný slovenský pracovný výklad, hypotetické situácie. Bez nových českých judikatúrnych záverov; odborné schválenie otvorené.
