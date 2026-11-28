@@ -53,4 +53,6 @@ Pri ďalšej kontrole sú rozdiely aj v § 5, § 6, § 6a, § 8, § 9 a § 53. K
 | [§ 13](paragrafy/par-13.md) | 13–14 | PDF extrakcia, vizuálna kontrola a oba HTML zdroje: obsahová zhoda |
 | [§ 14](paragrafy/par-14.md) | 14 | PDF extrakcia, vizuálna kontrola a oba HTML zdroje: obsahová zhoda |
 
+| [§ 15](paragrafy/par-15.md) | 14–15 | 28.11.2026: PDF vizuálne a Slov-Lex HTML, všetkých päť odsekov; kontrolný portál cez indexované výsledky pre rovnakú URL: obsahová zhoda, priamy prístup HTTP 403. SHA-256 nanovo neprepočítaný. |
+
 Overenie sa vzťahuje výlučne na uvedené ustanovenia. Úplná kontrola 187 paragrafových súborov, príloh, poznámok, právnych prepojení, odborné schválenie a funkčný RAG index zostávajú otvorené. Zatiaľ sa nezverejňujú neverejné súdne rozhodnutia ani interné dokumenty.
