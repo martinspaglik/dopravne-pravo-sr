@@ -86,6 +86,9 @@ Vlastný právny výklad: pôvodná indikácia sa zachová ako obsah dôkazu. Ak
 
 ## 8. Súvisiaca judikatúra – hranice použiteľnosti
 
+- [NSS SR 5Stk/2/2024](../judikatura/judikatura/nsssr-5stk-2-2024.md) a [TN-26Sa/6/2022](../judikatura/judikatura/spsbb-tn-26sa-6-2022.md): v repozitári už evidované zdrojovo overené karty z oficiálnych PDF MS SR. Ich konkrétne skutkové a dôkazné otázky spracúva [samostatná kapitola k hraničnému meraniu](16-rychlost-metrologia-a-dokazovanie.md). Táto kapitola ostáva zameraná na metrologické predpisy.
+- [Hlavný komentár § 16](16-rychlost-jazdy.md).
+
 - [III. ÚS 264/08-15](../judikatura/judikatura/us-iii-us-264-08.md): historická otázka režimu ITP, nie rozhodnutie o neistote merania.
 - [10Sžd/3/2013](../judikatura/judikatura/ns-10szd-3-2013.md): historické hodnotenie identifikácie a dôkazov; nie rozhodnutie o metrologickej neistote.
 
