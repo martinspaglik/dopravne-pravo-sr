@@ -185,3 +185,22 @@ V odôvodnení vysvetliť, ktoré dôkazy preukazujú jednotlivé znaky skutku. 
 Obsahovým ekvivalentom je § 18 zákona č. 361/2000 Sb. Česká komentárová literatúra (Novopacký, Vetešník, Bezděkovský, 2022, komentár k § 18) bola využitá na identifikáciu otázok primeranosti rýchlosti a rozhľadu. Aktuálne oficiálne české znenie sa v dostupnom rozhraní e-Sbírky nepodarilo načítať. Preto sa nové konkrétne české normatívne ani judikatúrne závery nepublikujú. Úplná komparácia ostáva otvorená.
 
 Hlavný zdroj: [Slov-Lex 8/2009, 01.10.2026–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html), § 16, § 60 ods. 2, § 6a písm. b), § 139b ods. 2, § 139c ods. 1 písm. g); [zákon o priestupkoch 01.09.2026](https://static.slov-lex.sk/static/SK/ZZ/1990/372/20260901.print.html), § 22; [novela 455/2021](https://static.slov-lex.sk/static/SK/ZZ/2021/455/vyhlasene_znenie.print.html), čl. V a VII. Normatívny text § 16 bol overený v predchádzajúcej dávke aj s PDF; v tejto dávke boli uvedené odkazy a sankčné pásma kontrolované v oficiálnom HTML. Úplná legislatívna história, ďalšia judikatúra vrátane BA-7Sa/81/2022, úplná rešerš zdrojovej knižnice, dopravné značky a odborné schválenie otvorené. Vlastné interpretačné a metodické úvahy nie sú záväznými právnymi závermi súdu.
+
+## Praktický význam odsekov 2 až 8 – rozšírenie 28.11.2026
+
+### Odseky 2 a 3
+Vodič pred jazdou zistí kategóriu a najväčšiu prípustnú celkovú hmotnosť vozidla aj prípojného vozidla. Pri pripojení prívesu nad 750 kg k vozidlu do 3 500 kg alebo autobusu musí rešpektovať limit 90 km/h aj na diaľnici. Pri ostatných vozidlách rozlišuje zákonné hranice podľa ods. 2 a 3. Posudzuje aj miesto jazdy, značenie a technické obmedzenia; nemôže vychádzať iba z rýchlosti okolitej premávky.
+
+### Odseky 4 a 5
+Pri približovaní k začiatku úseku s nižším limitom upraví rýchlosť vopred tak, aby už v okamihu vstupu do úseku zákonný limit neprekračoval. V obci rešpektuje základných 50 km/h, ak sa neuplatňuje iná platná úprava. Pri premennej či dočasnej značke sleduje aktuálne zobrazenie a rozsah jej účinkov. Rýchlosť nezvyšuje pred skončením obmedzenia. Značka povoľujúca vyššiu rýchlosť ho nezbavuje povinnosti primeranej jazdy.
+
+### Odseky 6 a 7
+Pri vyššom limite na značke musí vodič vedieť, či patrí do výnimky pre motorové vozidlo do 3 500 kg bez prípojného vozidla. Aj ľahký príves vylučuje túto výnimku; nesmie zameniť hranicu 750 kg v ods. 3 s podmienkou ods. 6. Pred jazdou so súpravou preverí konštrukčné rýchlosti všetkých jej členov a neprekročí najnižšiu z nich.
+
+### Odsek 8
+Vodič vozidla uvedeného v ods. 8 si pred využitím výnimky musí byť vedomý konkrétnej osobitnej úlohy a jej zaradenia do určeného okruhu. Výnimku nemožno odvodzovať iba od príslušnosti vozidla k zboru. Naďalej musí jazdiť primerane a rešpektovať konštrukčný limit; samostatne preveruje režim § 40, ak prichádza do úvahy.
+
+### Praktické dôkazné situácie
+Pri meraní v blízkosti značky zistiť polohu meraného vozidla v rozhodujúcom okamihu a rozsah účinnosti značky. Pri súprave zistiť údaje o oboch vozidlách a konštrukčných rýchlostiach. Pri osobitnej úlohe preveriť právne relevantné podmienky výnimky, nie zverejňovať interné služobné podklady. Pri pochybnosti o kvalifikačnej hranici postupovať podľa tematickej kapitoly o metrológii a overených rozhodnutí 5Stk/2/2024 a TN-26Sa/6/2022.
+
+Zdroj: [Slov-Lex, § 16 ods. 2–8, 01.10.2026–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html) a kontrolovaný prepis § 16. Český komentár k § 18 (2022) je odbornou inšpiráciou; české číselné limity a výnimky sa neprenášajú. Vlastný pracovný výklad; odborné schválenie otvorené.
