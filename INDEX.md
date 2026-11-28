@@ -130,3 +130,5 @@ V existujúcich kapitolách k § 4a, § 10–16, § 23–25, § 27–29 a § 53 
 
 ## § 17 – Vzdialenosť medzi vozidlami
 - [Kontrolovaný prepis § 17](zakony/008-2009/2026-10-01/paragrafy/par-17.md) a [odborný komentár](kapitoly/17-vzdialenost-medzi-vozidlami.md): bezpečný odstup, náhle brzdenie, diaľničné minimum, električky a reťazové nehody.
+
+- [Rozšírený komentár § 4a](kapitoly/4a-prechod-pre-chodcov.md#rozšírený-odborný-výklad-jednotlivých-odsekov--28112026) – legislatívny význam vypustenia slova „zjavne“, praktický výklad, deväť situácií a dôkazné otázky.
