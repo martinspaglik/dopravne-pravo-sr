@@ -40,3 +40,18 @@ Chodec príde k priechodu, otočí sa k vozovke a začne vykračovať. Vodič pr
 
 ## Zdroje a hranice kontroly
 Slov-Lex, zákon č. 8/2009 Z. z., znenie od 01.10.2026; zákon č. 131/2026 Z. z., čl. I body 19 a 20, čl. X; PDF Zbierky zákonov, str. 7. [Protokol kontroly](../zakony/008-2009/2026-10-01/KONTROLA.md). Dostupný kontrolný portál § 4a neobsahuje. Priama judikatúra, dôvodová správa, presná sankčná kvalifikácia a odborné schválenie zostávajú otvorené. Vlastný pracovný výklad.
+
+## Praktický význam pre adresáta – rozšírenie 28.11.2026
+
+### Odseky 1 a 2 – pred priechodom
+Vodič sleduje nielen priechod, ale aj jeho okraje a pohyb osôb, ktoré sa k nemu približujú. Ak správanie chodca nasvedčuje príprave na vstup, nečaká až na jeho vykročenie; prispôsobí rýchlosť tak, aby v prípade potreby pred priechodom zastavil a umožnil bezpečný prechod. Samotná prítomnosť osoby pri priechode ešte nemusí preukazovať úmysel prejsť. Zakrytý rozhľad je dôvodom zvýšenej opatrnosti, nie oprávnením pokračovať bez možnosti reakcie.
+
+### Odseky 3–5 – osobitné situácie
+Pri chodcovi podľa ods. 1 používajúcom bielu palicu vodič vždy zastaví pred priechodom. Ak iný vodič v rovnakom smere spomalil alebo zastavil na účel umožnenia prechodu chodca, ostatní vodiči tiež spomalia alebo zastavia; nestačí sledovať iba vlastný pruh. Výnimka pre električku sa týka odsekov 1–4, nie všetkých jej ostatných povinností. Pri chodcovi zároveň posúdiť § 53, pri manévri § 15 ods. 5 písm. j). Neprenášať českú formuláciu povinností do slovenského nového § 4a.
+
+### Praktické situácie a dôkazy
+- Pri osobe čakajúcej pri priechode zistiť smer pohybu, postavenie, viditeľnosť a okamih, keď vodič mohol rozpoznať úmysel vstúpiť.
+- Pri prejazde vedľa stojaceho vozidla zistiť, prečo vozidlo zastavilo, smer jazdy a reakciu druhého vodiča.
+- Pri náhlom vstupe chodca zistiť možnosti reakcie oboch účastníkov; stret sám nepreukazuje vinu.
+
+Zdroj: [Slov-Lex, § 4a, znenie 01.10.2026–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html) a kontrolované paragrafové súbory repozitára. Odborná inšpirácia: Novopacký, Vetešník, Bezděkovský, Zákon o silničním provozu. Komentář, Wolters Kluwer ČR, 2022, súvisiaca časť k § 5 ods. 2 písm. f) a 54; samostatný slovenský pracovný výklad. Bez nových neoverených českých súdnych záverov. Odborné schválenie otvorené.
