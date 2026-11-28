@@ -121,3 +121,5 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 ## § 16 – Rýchlosť jazdy, metrológia
 
 - [Meranie rýchlosti: metrologické požiadavky a dôkazné otázky](kapitoly/16-metrologia-merania-rychlosti.md) – historické časové znenia, chyba a neistota, rozdiel medzi indikáciou a dôkazným hodnotením. Pracovný výklad.
+
+- [§ 16 – hlavný odborný komentár](kapitoly/16-rychlost-jazdy.md): všetkých osem odsekov, historická zmena limitu na diaľnici v obci, právna kvalifikácia a sankcie, dôkazná matica a odkazy na tematické kapitoly.
