@@ -83,3 +83,7 @@ NOVOPACKÝ, D., VETEŠNÍK, P., BEZDĚKOVSKÝ, K. Zákon o silničním provozu. 
 - Česká literatúra podľa časti 7.
 
 Otvorené: úplná technická klasifikácia kategórií L, osobitné skupiny a výnimky, trestnoprávny výklad § 289 a zákazu činnosti, priama judikatúra, dôvodové správy a odborné schválenie. Identifikátory P2-N-definicia, P2-N-vynimky, P2-N-opravnenie, P2-N-kvalifikacia.
+
+## Doplnenie zdrojovej kontroly 05.12.2026 – osobitné závažné porušenie pri kolobežkách a samovyvažovacích vozidlách
+
+V októbrovom znení § 137 ods. 2 písm. o) siedmy bod výslovne zahŕňa vedenie vozidla zachovávajúceho pôvodný charakter kolobežky (bez ohľadu na sedadlo) alebo samovyvažovacieho vozidla založeného na vnútornej nestabilnej rovnováhe, ktorého elektromotor umožňuje vyvinúť rýchlosť vyššiu ako 25 km/h. Toto je samostatný kvalifikačný znak závažného porušenia, ktorý sa nesmie prehliadnuť pri skúmaní § 22 ods. 1 písm. k) zákona o priestupkoch; treba preveriť konkrétnu porušenú povinnosť, všetky znaky a prípadnú osobitnú skutkovú podstatu. Samostatne sa skúma kategória vozidla a otázka vodičského oprávnenia; § 137 ods. 2 písm. o) bod 7 sám nezaraďuje vozidlo do skupiny AM. Zdroj: [oficiálne HTML 8/2009 Z. z., verzia 01.10.–30.11.2026](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html), § 137 ods. 2 písm. o) bod 7, a [§ 22 zákona o priestupkoch od 01.09.2026](https://static.slov-lex.sk/static/SK/ZZ/1990/372/20260901.print.html). Doplnenie nenahrádza úplný rozbor sankčných väzieb.

@@ -62,6 +62,10 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - [§ 2 ods. 2 písm. n) – motorové vozidlo](kapitoly/02-ods-2-n-motorove-vozidlo.md): konštrukčné znaky, výnimky, skupiny oprávnení a právna kvalifikácia.
 - [§ 2 ods. 2 písm. o) – nemotorové vozidlo](kapitoly/02-ods-2-o-nemotorove-vozidlo.md): ľudská a zvieracia sila, prípojné vozidlo, automatizované doručovanie a § 55b.
 
+- [§ 2 ods. 2 písm. p) – neobmedzenie](kapitoly/02-ods-2-p-neobmedzenie.md): prekážanie, obchádzanie, rozdiel od prednosti, dôkazy a skutková veta.
+- [§ 2 ods. 2 písm. q) – neohrozenie](kapitoly/02-ods-2-q-neohrozenie.md): konkrétne nebezpečenstvo, cúvanie, predchádzanie, § 137 a dokazovanie.
+- [§ 2 ods. 2 písm. r) – orgán Policajného zboru](kapitoly/02-ods-2-r-organ-policajneho-zboru.md): útvar, policajt, vecná, miestna a funkčná príslušnosť.
+
 
 ### Zastávky a obchádzanie
 

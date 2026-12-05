@@ -138,3 +138,8 @@ Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vráta
 
 - Tri samostatné pracovné kapitoly o kategóriách vozidiel, 21 modelových situácií, osobitné pravidlá § 55a a § 55b, alkohol, štítky, vodičské oprávnenie a dokazovanie. Zhodné definície v oboch právne záväzných PDF (str. 2–3). Preverené relevantné pasáže 106/2018 a 134/2018; zachytené terminologické rozdiely.
 - Česká literatúra použitá ako podnet, bez nových kariet. Aktualizovaný index, stav a protokol; bez nového normatívneho prepisu. Odborné schválenie a úplná technická, judikatúrna a sankčná rešerš otvorené.
+
+## 2026-12-05 – § 2 ods. 2 písm. p) až r)
+
+- Tri samostatné pracovné kapitoly, 23 hypotetických prípadov, dve vzorové skutkové vety a dôkazná metodika. Zhodné definície v októbrovom a decembrovom PDF str. 3. Overené historické označenia, vybrané súvisiace normy a zákonná príslušnosť; český komentár použitý ako podnet, dva judikáty len kandidátmi.
+- Spätne doplnené kapitoly m) a n) o § 137 ods. 2 písm. o) bod 7. Aktualizovaný index, stav, kontrolný protokol a kandidáti. Bez nových normatívnych súborov a odborne schválených záznamov.

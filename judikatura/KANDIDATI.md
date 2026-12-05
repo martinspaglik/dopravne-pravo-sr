@@ -53,3 +53,8 @@ Nezverejňujú sa originálne súbory ani súkromné cesty; rozhodnutia zostáva
 ## Križovatka – kandidáti 05.12.2026
 
 - NSS ČR, 3 As 24/2005-73, 02.08.2006, [oficiálne PDF](https://www.nssoud.cz/files/SOUDNI_VYKON/2005/0024_3As__0500073A_prevedeno.pdf). Identifikácia a výrok z PDF, str. 5 vizuálne skontrolovaná; relevantné str. 5–6. Overiť úplný historický český normatívny kontext a ďalší prieskum, potom posúdiť prenositeľnosť na slovenský § 2 ods. 2 písm. k) a pravidlá dočasného značenia. Zatiaľ bez overenej karty a bez prevzatia právneho záveru do znalostného korpusu.
+
+## Neobmedzenie a neohrozenie – kandidáti 05.12.2026
+
+- NSS ČR 5 As 38/2003-38, 29.07.2004, č. 578/2005 Sb. NSS, [oficiálna zbierka](https://sbirka.nssoud.cz/cz/provoz-na-pozemnich-komunikacich-a-jizda-do-krizovatky-couvanim.p568.html), tematicky cúvanie. Úplné PDF sa nepodarilo priamo načítať. Overiť úplný text, historický zákon a použiteľnosť na slovenský § 22.
+- NS ČR 3 Tdo 1046/2009, 10.09.2009, ECLI:CZ:NS:2009:3.TDO.1046.2009.1, [oficiálna zbierka](https://sbirka.nsoud.cz/sbirka/6360/), tematicky bočný odstup a nebezpečenstvo pri predchádzaní. Relevantné pasáže HTML dostupné; úplnú kontrolu rozhodnutia, historické znenie a neskorší prieskum dokončiť pred vytvorením karty. Oba kandidáti zostávajú mimo overeného judikatúrneho korpusu.
