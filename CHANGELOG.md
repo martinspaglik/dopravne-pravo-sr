@@ -148,3 +148,8 @@ Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vráta
 
 - Tri samostatné pracovné kapitoly, 23 hypotetických situácií, dva vzory skutkových viet a ilustrácie rýchlosti a neistoty. Porovnané definície v oboch PDF str. 3; overené relevantné súvisiace ustanovenia v HTML. Český komentár použitý ako podnet; existujúca karta prepojená a kandidáti evidovaní bez nových overených kariet.
 - Aktualizovaný index, stav, kontrolný protokol a kandidáti. Bez nových normatívnych súborov a odborne schválených záznamov. Otvorené pobytové, odťahové, metrologické a judikatúrne otázky.
+
+## 2026-12-05 – § 2 ods. 2 písm. v) až x)
+
+- Dve nové kapitoly a revízia vodiča, 25 nových modelových situácií, vzor skutkovej vety, rozlíšenie § 5 ods. 8 a časovej pôsobnosti definície vodiča.
+- Vizuálne overené definície v oboch PDF a vybrané strany novely 248/2026. Aktualizované index, stav, protokol a kandidáti judikatúry. Normatívne prepisy nezmenené; úplná rešerš a odborné schválenie otvorené.

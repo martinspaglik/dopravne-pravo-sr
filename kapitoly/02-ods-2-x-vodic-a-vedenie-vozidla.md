@@ -15,7 +15,7 @@ odborne_schvalenie: nevykonane
 
 [Októbrové znenie § 2](../zakony/008-2009/2026-10-01/paragrafy/par-2.md). Do 30.11.2026 definícia zahŕňa osobu vedúcu vozidlo a osobu vykonávajúcu dohľad nad vozidlom využívajúcim automatizovaný systém riadenia.
 
-Od 01.12.2026 čl. I bod 1 zákona č. 248/2026 Z. z. rozlišuje priame a diaľkové vedenie a postavenie osoby vo vozidle, ktorá aktivovala automatizovaný systém využívaný na jazdu. Novela súčasne mení § 3 ods. 4, dopĺňa § 3 ods. 5, mení § 4 ods. 1 písm. c) a § 5 ods. 6. Zmeny potvrdené oficiálnym znením novely na Slov-Lexe a indexovanou stranou 1 PDF. Priamy úplný konsolidovaný PDF zákona od 01.12.2026 nebol dostupný; nová úplná normatívna verzia sa nezakladá.
+Od 01.12.2026 čl. I bod 1 zákona č. 248/2026 Z. z. rozlišuje priame a diaľkové vedenie a postavenie osoby vo vozidle, ktorá aktivovala automatizovaný systém využívaný na jazdu. Novela súčasne mení § 3 ods. 4, dopĺňa § 3 ods. 5, mení § 4 ods. 1 písm. c) a § 5 ods. 6. Revízia 05.12.2026: načítané obidve právne záväzné konsolidované PDF; vizuálne porovnaná str. 3 a čl. I body 1–5 novely 248/2026 (PDF str. 1–2). Zmena potvrdená aj v oboch oficiálnych HTML. Úplná konsolidácia decembrovej verzie a kontrola všetkých ustanovení sa v tejto dávke nevykonáva; nová úplná normatívna verzia sa nezakladá.
 
 ## 2. Obsah pojmu vedenie vozidla
 
@@ -67,4 +67,62 @@ Konkrétny oficiálny slovenský rozsudok o spoločnom vedení dvoma osobami zat
 - [Správny poriadok](https://static.slov-lex.sk/static/SK/ZZ/1967/71/20180901.print.html), § 32 a § 34.
 - Česká literatúra podľa časti 6.
 
-Otvorené: úplné decembrové PDF, originál stanoviska, priama judikatúra, podrobný sankčný režim automatizovaného vedenia a odborné schválenie. Tematicky súvisí § 3, § 4, § 5, § 7, § 74. Identifikátory: P2-X-manual, P2-X-spolocne-vedenie, P2-X-dokazovanie, P2-X-automatizacia.
+Otvorené: úplná kontrola decembrovej konsolidácie, originál stanoviska, priama judikatúra, úplný sankčný režim automatizovaného vedenia a odborné schválenie. Tematicky súvisí § 3, § 4, § 5, § 7, § 74. Identifikátory: P2-X-manual, P2-X-spolocne-vedenie, P2-X-dokazovanie, P2-X-automatizacia.
+
+## 9. Doplnenie 05.12.2026 – presné časové rozlíšenie a osobitné postavenia
+
+### 9.1 Časová matica
+
+| Postavenie | 01.10.–30.11.2026 | 01.12.–31.12.2026 |
+|---|---|---|
+| Priame vedenie | Vodič | Vodič |
+| Diaľkové vedenie | Skúmať všeobecný znak vedenia a osobitný dohľad | Výslovne vedenie na diaľku |
+| Osoba vo vozidle aktivujúca automatizovaný systém využívaný na jazdu | Skúmať vedenie alebo dohľad | Osobitná vetva definície vodiča |
+| Samotný dohľad | Vodič pri dohľade podľa zákonnej definície | Osobitný operátor s povinnosťami § 3 ods. 4–5; pri prevzatí vedenia skúmať postavenie vodiča |
+
+Októbrový § 5 ods. 6 ukladal dohliadajúcej osobe prevziať vedenie na výzvu systému alebo podľa okolností aj bez nej a sledovať premávku. Decembrový ods. 6 viaže povinnosť prevzatia na osobu, ktorá systém aktivovala, aj bez výzvy, ak to vyžadujú okolnosti, prípadne na diaľku. Písm. x) pri aktivujúcej osobe vyžaduje aj prítomnosť vo vozidle; samotný § 5 ods. 6 treba čítať podľa jeho vlastných znakov, nie mechanicky zúžiť na definíciu vodiča. Od 01.12.2026 § 4 ods. 1 písm. c) pripúšťa iné činnosti pri využívaní automatizovaného systému iba v rozsahu, ktorý nebráni včasnému a bezpečnému prevzatiu. Nejde o všeobecnú výnimku z § 4 ods. 2 písm. m) ani z ostatných zákazov. Technické asistenčné funkcie nemožno bez overenia stotožniť s automatizovaným systémom riadenia podľa § 2 ods. 2 písm. ae) zákona 106/2018, na ktorý odkazuje poznámka 4a.
+
+### 9.2 Operátor dohľadu od decembra
+
+Podľa § 3 ods. 4 môže mať pohybujúce sa vozidlo alebo súprava vodiča alebo operátora dohľadu. Ods. 5 ukladá operátorovi primerané povinnosti podľa § 4. Ak operátor prevezme vedenie, nesmie súčasne viesť viac vozidiel ani dohliadať na ďalšie vozidlo.
+
+Nový § 49a ods. 7 zákona 106/2018, vložený novelou 248/2026, vyžaduje fyzickú osobu staršiu ako 18 rokov, príslušné vodičské oprávnenie aspoň tri roky a pracovnoprávny vzťah k držiteľovi licencie prevádzkovateľa. Dovoľuje dohľad nad viacerými plne automatizovanými vozidlami podľa podmienok povolenia a licencie. Ods. 8 vyžaduje včasnú bezpečnostnú reakciu, zásah pri zákonných podmienkach ochrany života, zdravia, majetku, premávky či operačnej oblasti, dohľad z územia SR a riadiaceho centra a školenie. Podmienky konkrétnej prevádzky a licencia sa musia overiť. § 148 ods. 10 písm. b) zákona 106/2018 v znení novely výslovne upravuje pokutu ministerstva dopravy 1 000 až 5 000 eur pri porušení povinností operátora z § 49a ods. 8. Tento osobitný delikt neznamená automatické naplnenie priestupku vodiča podľa § 22 zákona o priestupkoch. Samostatne skúmať kompetenciu, kvalifikáciu a zákaz dvojitého postihu za ten istý skutok. Pri § 3 ods. 5 je potrebná ďalšia sankčná rešerš.
+
+### 9.3 Aktívna prepravovaná osoba, inštruktor a pomocník
+
+§ 5 ods. 8 v oboch časových verziách primerane rozširuje zákazy podľa § 4 ods. 2 písm. c), d) na prepravovanú osobu, pri ktorej možno dôvodne predpokladať aktívny podiel na jazde. To nie je totožné s faktickým spoločným vedením podľa písm. x). Ak spolujazdec šliape, brzdí alebo ovplyvňuje rovnováhu, treba zistiť, či vykonáva vedenie alebo ide o osobitné postavenie prepravovanej osoby. Samotné naplnenie § 5 ods. 8 nepreukazuje znak vodiča vyžadovaný § 22 ods. 1 písm. e), f). Podrobnejšie pozri [účastník cestnej premávky](02-ods-2-w-ucastnik-cestnej-premavky.md). Pri inštruktorovi § 7 výslovne ustanovuje povinnosti vodiča pri určených činnostiach s výnimkou ods. 2; pri pomocníkovi pri cúvaní alebo núdzovom jednorazovom zásahu skúmať konkrétnu činnosť a jej právny režim.
+
+### 9.4 Doplňujúca dôkazná matica
+
+| Sporný znak | Dôkaz a jeho hranice |
+|---|---|
+| Kto viedol vozidlo? | Súvislý záznam, výpovede, konfigurácia sedadiel a ovládačov; vlastníctvo a poloha samy nepostačujú. |
+| Priame alebo diaľkové vedenie? | Záznam riadiaceho centra, pridelenie ovládania, identifikácia a čas prevzatia; prístup do systému sám nestačí. |
+| Kto aktivoval systém a nachádzal sa vo vozidle? | Záznam aktivácie, stav systému a dôkazy o prítomnosti; preveriť oba znaky. |
+| Nastala povinnosť prevzatia? | Výzva, technické možnosti, relevantné okolnosti aj bez výzvy a reálny čas na bezpečnú reakciu. |
+| Dohľad nad viacerými vozidlami alebo skutočné vedenie? | Režim práce, licencia, povolenie a záznamy prepnutia; odlíšiť dovolený dohľad od zakázaného súbehu pri vedení. |
+
+Pri záznamoch vyžiadať len údaje dostupné na zákonnom základe, zabezpečiť pôvod, integritu a časovú súvislosť. Ustanovenia novely o záznamoch a ochrane osobných údajov vyžadujú samostatnú kontrolu; verejný repozitár neobsahuje osobné údaje.
+
+### 9.5 Doplňujúce modelové prípady
+
+| Hypotetická situácia | Pracovný výklad |
+|---|---|
+| Osoba vo vozidle aktivuje automatizovaný systém a prestane mechanicky ovládať volant. | Od decembra preveriť osobitnú vetvu písm. x) a stav systému; nie automatický zánik postavenia vodiča. |
+| Operátor len dohliada nad dvoma plne automatizovanými vozidlami. | Od decembra možnosť podľa § 49a ods. 7 za podmienok povolenia/licencie. |
+| Operátor prevezme vedenie jedného vozidla a súčasne dohliada na druhé. | § 3 ods. 5 výslovne zakazuje súbeh; preukázať skutočné vedenie a čas. |
+| Aktivujúca osoba nereaguje na nebezpečenstvo, systém nevydal výzvu. | § 5 ods. 6 môže vyžadovať prevzatie aj bez výzvy; zistiť konkrétne okolnosti a možnosti. |
+| Spolujazdec ovplyvňuje rovnováhu motocykla a má zistený alkohol. | Rozlíšiť § 5 ods. 8 od vedenia podľa písm. x); samostatná kvalifikácia a dôkazy. |
+| Osoba sedí vo vozidle, ktoré stojí na červenú, a predtým ho viedla. | Prerušenie jazdy podľa písm. ac) neznamená automatický koniec postavenia vodiča; posúdiť celý dopravný dej. |
+
+### 9.6 Zdroje doplnenia
+
+- [8/2009 Z. z. – októbrové HTML](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261001.print.html), [právne záväzné PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261001.pdf).
+- [8/2009 Z. z. – decembrové HTML](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261201.print.html), [právne záväzné PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261201.pdf).
+- [372/1990 Zb. od 01.09.2026](https://static.slov-lex.sk/static/SK/ZZ/1990/372/20260901.print.html), § 22.
+- [Český kontrolný zdroj 361/2000 Sb. od 01.01.2026](https://www.zakonyprolidi.cz/cs/2000-361/zneni-20260101).
+- [Novela 248/2026 – právne záväzné PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2026/248/ZZ_2026_248_20261201.pdf), čl. I body 1–5, str. 1–2; § 49a ods. 7–8 zákona 106/2018, str. 6; § 148 ods. 10, str. 9; tieto strany vizuálne overené.
+- 8/2009: § 3 ods. 4–5, § 4 ods. 1 písm. c), § 5 ods. 6 a 8, § 7; porovnanie rozhodných HTML. Samostatné konsolidované HTML 106/2018 od 01.12.2026 nebolo dostupné, preto sa vychádza z právne záväzného textu novely; ostatné súvislosti sa neoznačujú za úplne overené.
+- Český komentár: NOVOPACKÝ, D., VETEŠNÍK, P., BEZDĚKOVSKÝ, K. Zákon o silničním provozu. Komentář. Praha: Wolters Kluwer ČR, 2022, právny stav k 01.08.2022. K § 2 písm. d) a e), textový lokátor. Jeho odkazy NS ČR 8 Tdo 460/2013 a ÚS ČR II. ÚS 1152/17 sú iba kandidáti; bez originálu a samostatného preskúmania českého trestného kontextu sa z nich nevyvodzuje slovenská definícia.
+
+Identifikátory doplnenia: P2-X-operator, P2-X-prevzatie, P2-X-aktivna-prepravovana-osoba. Odborné schválenie nevykonané.

@@ -40,7 +40,7 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - [§ 1 – predmet úpravy](kapitoly/01-predmet-upravy.md): vecná pôsobnosť, účelové cesty, právomoci, zákonnosť, česká komparácia a dokazovanie (pracovný výklad; verzia 01.10.–30.11.2026).
 
 - [§ 2 ods. 1 – cestná premávka a pozemné komunikácie](kapitoly/02-ods-1-cestna-premavka-a-pozemne-komunikacie.md): účelové cesty, súkromné areály, prednosť a dokazovanie.
-- [§ 2 ods. 2 písm. x) – vodič a vedenie vozidla](kapitoly/02-ods-2-x-vodic-a-vedenie-vozidla.md): samostatné vedenie, spoločné ovládanie, zmena od 01.12.2026.
+- [§ 2 ods. 2 písm. x) – vodič a vedenie vozidla](kapitoly/02-ods-2-x-vodic-a-vedenie-vozidla.md): samostatné a spoločné vedenie, časová matica od 01.12.2026, operátor dohľadu, aktívna prepravovaná osoba.
 
 - [§ 2 ods. 2 písm. a) – autobus](kapitoly/02-ods-2-a-autobus.md)
 - [§ 2 ods. 2 písm. b) – bicykel](kapitoly/02-ods-2-b-bicykel.md): elektrobicykle, technická klasifikácia, štítky a dokazovanie.
@@ -69,6 +69,9 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - [§ 2 ods. 2 písm. s) – pobyt](kapitoly/02-ods-2-s-pobyt.md): právny pobyt, zvyčajné bydlisko, 185 dní a zahraničný preukaz.
 - [§ 2 ods. 2 písm. t) – prekážka cestnej premávky](kapitoly/02-ods-2-t-prekazka-cestnej-premavky.md): potenciálne ohrozenie, § 43, odťah, skutková veta a dokazovanie.
 - [§ 2 ods. 2 písm. u) – rýchlosť chôdze](kapitoly/02-ods-2-u-rychlost-chodze.md): hranica 6 km/h, adresáti, meranie, neistota a právna kvalifikácia.
+
+- [§ 2 ods. 2 písm. v) – státie](kapitoly/02-ods-2-v-statie.md): účel a nevyhnutný čas, zastavenie vozidla, 3 m, dôkazná metodika.
+- [§ 2 ods. 2 písm. w) – účastník cestnej premávky](kapitoly/02-ods-2-w-ucastnik-cestnej-premavky.md): priama účasť, prepravovaná osoba, § 5 ods. 8, účasť na nehode.
 
 
 ### Zastávky a obchádzanie

@@ -62,3 +62,8 @@ Nezverejňujú sa originálne súbory ani súkromné cesty; rozhodnutia zostáva
 ## Pobyt a zvyčajné bydlisko – kandidáti 05.12.2026
 
 - NSS ČR 9 As 291/2015-21 a NSS ČR 6 As 210/2018-39: identifikované v komentári Novopacký, Vetešník, Bezděkovský (2022), k § 2 písm. hh) a § 82 ods. 1 písm. d). Originály, dátumy, ECLI, výroky, historické právo a ďalší prieskum v tejto dávke neoverené. Pred kartou dohľadať úplné oficiálne texty, posúdiť prenositeľnosť na § 77 zákona 8/2009 a právo EÚ; nepreberať české dôkazné pravidlá ako slovenské.
+
+## Státie a vedenie – kandidáti 05.12.2026
+
+- NSS ČR 2 As 159/2016-36, 15.06.2017, [oficiálny rozsudok](https://www.nssoud.cz/stazeni-dokumentu?filepath=SOUDNI_VYKON%2F2016%2F0159_2As__1600036_20170621083621_prevedeno.pdf). Str. 12–13 vizuálne, body 45–51, účel uvedenia do pokoja a dôkazná medzera v kontinuite pozorovania. Zrušený rozsudok krajského súdu a vec vrátená. Úplná kontrola historických českých noriem a ďalší prieskum otvorené; bez karty a bez paušálneho časového limitu.
+- NS ČR 8 Tdo 460/2013 a ÚS ČR II. ÚS 1152/17, identifikované v českom komentári k § 2 písm. d) a e); originály a historický trestnoprávny kontext v tejto dávke neoverené. Len kandidáti; neprenášať českú trestnoprávnu argumentáciu bez samostatnej slovenskej analýzy.
