@@ -108,3 +108,7 @@ Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vráta
 
 ## 2026-11-28 – Rozšírený odborný komentár § 4a
 - Podrobný praktický výklad všetkých piatich odsekov, parlamentný dôvod vypustenia slova „zjavne“, vzájomné povinnosti, zakrytý chodec, električka, deväť modelových situácií a metodika dokazovania. Odborné schválenie otvorené.
+
+## 2026-12-05 – Systematický komentár od § 1
+
+- Pridaný [odborný pracovný komentár § 1](kapitoly/01-predmet-upravy.md) k overenej októbrovej časovej verzii, s vlastným rozborom, českou odbornou inšpiráciou, praktickými príkladmi a dokazovaním. Doplnený hlavný index a stav. Nové poradie podľa vlastníka: § 1, § 2 a ďalej postupne. Decembrové PDF, úplná história, judikatúra, česká oficiálna kontrola a odborné schválenie ostávajú otvorené.

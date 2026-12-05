@@ -35,6 +35,10 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 
 ## Obsah podľa ustanovení zákona
 
+### Základné ustanovenia
+
+- [§ 1 – predmet úpravy](kapitoly/01-predmet-upravy.md): vecná pôsobnosť, účelové cesty, právomoci, zákonnosť, česká komparácia a dokazovanie (pracovný výklad; verzia 01.10.–30.11.2026).
+
 ### Zastávky a obchádzanie
 
 - [§ 13 – jazda pri zastávkach](kapitoly/13-jazda-pri-zastavkach.md): podrobný výklad oboch odsekov, podmienky zastavenia, ochrana cestujúcich, dokazovanie.
