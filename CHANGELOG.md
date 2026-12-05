@@ -133,3 +133,8 @@ Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vráta
 
 - Pridané tri samostatné pracovné kapitoly (krajnica, križovatka, križovatka s riadenou premávkou). Definície porovnané v októbrovom a decembrovom právne záväznom PDF str. 2, legislatívna zmena od 01.09.2026. Česká odborná literatúra použitá ako podnet; úplná česká normatívna a judikatúrna kontrola otvorená.
 - Aktualizované INDEX.md, STAV_PROJEKTU.md, kontrolný protokol a register kandidátov. Bez nových normatívnych prepisov, kariet judikatúry a odborného schválenia.
+
+## 2026-12-05 – § 2 ods. 2 písm. m) až o)
+
+- Tri samostatné pracovné kapitoly o kategóriách vozidiel, 21 modelových situácií, osobitné pravidlá § 55a a § 55b, alkohol, štítky, vodičské oprávnenie a dokazovanie. Zhodné definície v oboch právne záväzných PDF (str. 2–3). Preverené relevantné pasáže 106/2018 a 134/2018; zachytené terminologické rozdiely.
+- Česká literatúra použitá ako podnet, bez nových kariet. Aktualizovaný index, stav a protokol; bez nového normatívneho prepisu. Odborné schválenie a úplná technická, judikatúrna a sankčná rešerš otvorené.

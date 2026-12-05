@@ -63,3 +63,7 @@ Všetky tri odseky: zhoda oficiálneho HTML, textovej extrakcie PDF kópie Zbier
 ## Doplňujúca kontrola 05.12.2026 – § 2 ods. 2 písm. j) až l)
 
 - [Októbrové právne záväzné PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261001.pdf), str. 2, a [decembrové právne záväzné PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261201.pdf), str. 2: obe strany vizuálne skontrolované; text j), k), l) a poznámka 3 zhodné. Porovnané s oboma oficiálnymi HTML. Kontrolovaný októbrový prepis sa nemení. Nový SHA-256 neprepočítaný; nešlo o úplnú kontrolu decembrovej verzie ani úplný diff kontrolného portálu.
+
+## Doplňujúca kontrola 05.12.2026 – § 2 ods. 2 písm. m) až o)
+
+- [Októbrové PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261001.pdf) a [decembrové PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261201.pdf), str. 2–3 vizuálne; porovnanie s oboma oficiálnymi HTML. Zhodné definície vrátane všetkých bodov m) a poznámky 3a). Októbrový normatívny prepis sa nemení. Nový SHA-256 neprepočítaný; nešlo o úplnú kontrolu decembrovej konsolidácie.

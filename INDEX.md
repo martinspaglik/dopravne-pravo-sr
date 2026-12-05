@@ -58,6 +58,10 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - [§ 2 ods. 2 písm. k) – križovatka](kapitoly/02-ods-2-k-krizovatka.md): nové negatívne vymedzenie, § 20 a § 21, prednosť a dokazovanie.
 - [§ 2 ods. 2 písm. l) – križovatka s riadenou premávkou](kapitoly/02-ods-2-l-krizovatka-s-riadenou-premavkou.md): aktívne riadenie, prerušovaná žltá, oprávnené osoby a cúvanie.
 
+- [§ 2 ods. 2 písm. m) – malé elektrické vozidlo](kapitoly/02-ods-2-m-male-elektricke-vozidlo.md): tri podkategórie, 25 km/h, alkohol, štítok a § 55a.
+- [§ 2 ods. 2 písm. n) – motorové vozidlo](kapitoly/02-ods-2-n-motorove-vozidlo.md): konštrukčné znaky, výnimky, skupiny oprávnení a právna kvalifikácia.
+- [§ 2 ods. 2 písm. o) – nemotorové vozidlo](kapitoly/02-ods-2-o-nemotorove-vozidlo.md): ľudská a zvieracia sila, prípojné vozidlo, automatizované doručovanie a § 55b.
+
 
 ### Zastávky a obchádzanie
 
