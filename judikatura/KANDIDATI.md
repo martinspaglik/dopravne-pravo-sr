@@ -49,3 +49,7 @@ Nezverejňujú sa originálne súbory ani súkromné cesty; rozhodnutia zostáva
 
 - Správny súd v Bratislave, BA-1S/201/2022, 15.05.2026, ECLI:SK:SpSBA:2026:1022201304.4, [sekundárny identifikátor](https://www.kauzis.sk/judikatura/r/ECLI%3ASK%3ASpSBA%3A2026%3A1022201304.4). Potenciálny význam pre starší § 139d ods. 7; oficiálny originál nezískaný. Nepoužívať ako overený záver ani prenášať na nový režim odporu.
 - Priama slovenská judikatúra k funkčnému určeniu električkového pásu a spornej geometrii hranice križovatky neoverená; ďalšia rešerš otvorená.
+
+## Križovatka – kandidáti 05.12.2026
+
+- NSS ČR, 3 As 24/2005-73, 02.08.2006, [oficiálne PDF](https://www.nssoud.cz/files/SOUDNI_VYKON/2005/0024_3As__0500073A_prevedeno.pdf). Identifikácia a výrok z PDF, str. 5 vizuálne skontrolovaná; relevantné str. 5–6. Overiť úplný historický český normatívny kontext a ďalší prieskum, potom posúdiť prenositeľnosť na slovenský § 2 ods. 2 písm. k) a pravidlá dočasného značenia. Zatiaľ bez overenej karty a bez prevzatia právneho záveru do znalostného korpusu.

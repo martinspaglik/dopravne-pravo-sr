@@ -59,3 +59,7 @@ Overenie sa vzťahuje výlučne na uvedené ustanovenia. Úplná kontrola 187 pa
 
 ## Kontrola § 17 – 28.11.2026
 Všetky tri odseky: zhoda oficiálneho HTML, textovej extrakcie PDF kópie Zbierky zákonov z knižnice vlastníka (str. 15–16, titulná strana potvrdzuje časovú verziu) a historického oficiálneho PDF od 01.12.2024, str. 13. Priamy aktuálny PDF odkaz, vizuálny náhľad a nový SHA-256 nedostupné; súkromný odkaz nezverejnený. [Prepis](paragrafy/par-17.md). Odborné schválenie otvorené.
+
+## Doplňujúca kontrola 05.12.2026 – § 2 ods. 2 písm. j) až l)
+
+- [Októbrové právne záväzné PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261001.pdf), str. 2, a [decembrové právne záväzné PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261201.pdf), str. 2: obe strany vizuálne skontrolované; text j), k), l) a poznámka 3 zhodné. Porovnané s oboma oficiálnymi HTML. Kontrolovaný októbrový prepis sa nemení. Nový SHA-256 neprepočítaný; nešlo o úplnú kontrolu decembrovej verzie ani úplný diff kontrolného portálu.

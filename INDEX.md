@@ -54,6 +54,11 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - [§ 2 ods. 2 písm. h) – chodník](kapitoly/02-ods-2-h-chodnik.md): funkčné určenie, výnimky, 1,5 m, prekážka.
 - [§ 2 ods. 2 písm. i) – jazdná súprava](kapitoly/02-ods-2-i-jazdna-suprava.md): vlečenie, hmotnosti, B a BE.
 
+- [§ 2 ods. 2 písm. j) – krajnica](kapitoly/02-ods-2-j-krajnica.md): hranice, jazda, chodci, núdzové státie a dokazovanie.
+- [§ 2 ods. 2 písm. k) – križovatka](kapitoly/02-ods-2-k-krizovatka.md): nové negatívne vymedzenie, § 20 a § 21, prednosť a dokazovanie.
+- [§ 2 ods. 2 písm. l) – križovatka s riadenou premávkou](kapitoly/02-ods-2-l-krizovatka-s-riadenou-premavkou.md): aktívne riadenie, prerušovaná žltá, oprávnené osoby a cúvanie.
+
+
 ### Zastávky a obchádzanie
 
 - [§ 13 – jazda pri zastávkach](kapitoly/13-jazda-pri-zastavkach.md): podrobný výklad oboch odsekov, podmienky zastavenia, ochrana cestujúcich, dokazovanie.

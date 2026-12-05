@@ -128,3 +128,8 @@ Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vráta
 ## 2026-12-05 – § 2 ods. 2 písm. g) až i)
 
 - Tri samostatné pracovné komentáre; česká karta NSS 2 As 248/2015-38 s otvorenou vizuálnou kontrolou. Aktualizované registre a index. Rozlíšenie rýchlosti chôdze, zákazu státia a prekážky, jazdnej súpravy a vlečenia. Technická a decembrová normatívna kontrola a odborné schválenie otvorené.
+
+## 2026-12-05 – § 2 ods. 2 písm. j) až l)
+
+- Pridané tri samostatné pracovné kapitoly (krajnica, križovatka, križovatka s riadenou premávkou). Definície porovnané v októbrovom a decembrovom právne záväznom PDF str. 2, legislatívna zmena od 01.09.2026. Česká odborná literatúra použitá ako podnet; úplná česká normatívna a judikatúrna kontrola otvorená.
+- Aktualizované INDEX.md, STAV_PROJEKTU.md, kontrolný protokol a register kandidátov. Bez nových normatívnych prepisov, kariet judikatúry a odborného schválenia.
