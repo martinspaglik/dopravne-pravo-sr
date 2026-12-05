@@ -46,6 +46,10 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - [§ 2 ods. 2 písm. b) – bicykel](kapitoly/02-ods-2-b-bicykel.md): elektrobicykle, technická klasifikácia, štítky a dokazovanie.
 - [§ 2 ods. 2 písm. c) – dať prednosť v jazde](kapitoly/02-ods-2-c-dat-prednost-v-jazde.md): náhlosť reakcie, rýchlosť, zavinenie a sankcie.
 
+- [§ 2 ods. 2 písm. d) – držiteľ vozidla](kapitoly/02-ods-2-d-drzitel-vozidla.md): evidenčný princíp, objektívna zodpovednosť a zmena odporu od septembra 2026.
+- [§ 2 ods. 2 písm. e) – električkový koľajový pás](kapitoly/02-ods-2-e-elektrickovy-kolajovy-pas.md): funkcia pásu, zmiešaná premávka a dokazovanie.
+- [§ 2 ods. 2 písm. f) – hranica križovatky](kapitoly/02-ods-2-f-hranica-krizovatky.md): geometria, STOP čiara, päťmetrový zákaz a platnosť značiek.
+
 ### Zastávky a obchádzanie
 
 - [§ 13 – jazda pri zastávkach](kapitoly/13-jazda-pri-zastavkach.md): podrobný výklad oboch odsekov, podmienky zastavenia, ochrana cestujúcich, dokazovanie.

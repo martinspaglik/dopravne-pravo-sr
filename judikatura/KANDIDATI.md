@@ -44,3 +44,8 @@ Nezverejňujú sa originálne súbory ani súkromné cesty; rozhodnutia zostáva
 - 10Sžd/34/2012: nájdený sekundárny text; úplný oficiálny originál nezískaný, zostáva kandidátom. Nepoužívať ako overený záver.
 - Český NS 11 Tdo 639/2008 a OS Nový Jičín 2 T 71/97: identifikátory z českého komentára k § 2 písm. q), originály neoverené. Neindexovať medzi overenými závermi.
 - NS ČR 5 Tdo 1173/2004: presunuté do [samostatnej karty](judikatura/cz-ns-5tdo-1173-2004.md) po kontrole oficiálneho zbierkového textu.
+
+## § 2 ods. 2 písm. d) až f) – rešerš 05.12.2026
+
+- Správny súd v Bratislave, BA-1S/201/2022, 15.05.2026, ECLI:SK:SpSBA:2026:1022201304.4, [sekundárny identifikátor](https://www.kauzis.sk/judikatura/r/ECLI%3ASK%3ASpSBA%3A2026%3A1022201304.4). Potenciálny význam pre starší § 139d ods. 7; oficiálny originál nezískaný. Nepoužívať ako overený záver ani prenášať na nový režim odporu.
+- Priama slovenská judikatúra k funkčnému určeniu električkového pásu a spornej geometrii hranice križovatky neoverená; ďalšia rešerš otvorená.

@@ -158,3 +158,10 @@ Po každej dávke zapísať dátum, zmenené súbory, vykonanú kontrolu, neover
 - Založená [karta NS ČR 5 Tdo 1173/2004](judikatura/judikatura/cz-ns-5tdo-1173-2004.md) z oficiálneho zbierkového textu. Hranice historickej a komparatívnej použiteľnosti. Priama slovenská judikatúra zostáva otvorená. Aktualizované registre a index.
 - Technické nejasnosti: vzťah spaľovacej vetvy definície k technickým predpisom, osobitné režimy pomoci elektrobicykla, úplný decembrový normatívny text. Odborné schválenie a úplná legislatívna história otvorené.
 - Po dávke 28 normatívnych súborov, 22 pracovných kapitol, 12 kariet rôzneho stupňa overenia. Ďalšie poradie: § 2 ods. 2 písm. d) držiteľ vozidla, e) električkový koľajový pás, f) hranica križovatky.
+
+## Dávka 05.12.2026 – § 2 ods. 2 písm. d) až f)
+
+- Tri samostatné kapitoly: [držiteľ](kapitoly/02-ods-2-d-drzitel-vozidla.md), [električkový koľajový pás](kapitoly/02-ods-2-e-elektrickovy-kolajovy-pas.md), [hranica križovatky](kapitoly/02-ods-2-f-hranica-krizovatky.md). Znovu overené definície v októbrovom oficiálnom HTML. Český komentár 2022, PDF str. 56–57, 79–80, 82; vlastná argumentácia bez prepisu publikácie.
+- Porovnanie § 139d v auguste a októbri 2026, zásadná zmena odporu založeného iba na označení vodiča; prechodné otázky a úplné decembrové znenie otvorené. Overené § 139b–139e a časové prechodné pravidlá § 30 a § 30a vyhlášky 30/2020 pre značky do 31.03.2029. Priama vizuálna kontrola príloh vyhlášky v tejto dávke nevykonaná.
+- Pridaná [karta ÚS ČR Pl. ÚS 15/16](judikatura/judikatura/cz-us-pl-us-15-16.md) z oficiálneho HTML NALUS. Slovenské rozhodnutie BA-1S/201/2022 len kandidátom. Nepreberať ústavnoprávny záver českého nálezu na nový slovenský model bez samostatného preskúmania.
+- Po dávke 28 normatívnych súborov, 25 pracovných kapitol, 13 kariet rôzneho stupňa overenia. Ďalej § 2 ods. 2 písm. g) chodec, h) chodník, i) jazdná súprava. Normatívne prepisy nezmenené. Odborné schválenie otvorené.

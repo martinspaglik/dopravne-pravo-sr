@@ -71,3 +71,7 @@ Každé rozhodnutie je uvedené pri všetkých ustanoveniach zákona č. 8/2009 
 ## Prednosť a rýchlosť – česká komparácia
 
 - [NS ČR 5 Tdo 1173/2004](cz-ns-5tdo-1173-2004.md), R 45/2005, oficiálny zbierkový text, historický trestný prípad; tematická súvislosť s § 2 ods. 2 písm. c), § 16 a § 20.
+
+## Držiteľ vozidla – česká ústavnoprávna komparácia
+
+- [ÚS ČR Pl. ÚS 15/16](cz-us-pl-us-15-16.md), 16.05.2018: objektívna zodpovednosť, proporcionalita a subsidiarita historickej českej úpravy; nie záväzný výklad slovenského režimu.

@@ -9,7 +9,7 @@ Jedno rozhodnutie, jedna karta; viacero tematických a paragrafových odkazov. K
 | Dopravné nehody a príčinná súvislosť | § 64–66, pravidlá jazdy | [3Stk/14/2022](judikatura/nsssr-3stk-14-2022.md) – tematická súvislosť, náhrada škody |
 | Náhrada škody | § 70 zákona č. 372/1990 | [3Stk/14/2022](judikatura/nsssr-3stk-14-2022.md) – body 23–28 |
 | Zastavenie, státie, parkovanie a dopravné značenie | § 23–25 | [starší pracovný register](judikatura/INDEX.md) |
-| Držiteľ a prevádzkovateľ vozidla | § 6, § 6a, objektívna zodpovednosť | rešerš |
+| Držiteľ a prevádzkovateľ vozidla | § 2 ods. 2 písm. d), § 6, § 6a, § 139a–139e | [ÚS ČR Pl. ÚS 15/16](judikatura/cz-us-pl-us-15-16.md) – historická komparácia; slovenská rešerš |
 | Rýchlosť jazdy a metrológia | § 16, zákon č. 157/2018 | [5Stk/2/2024](judikatura/nsssr-5stk-2-2024.md), [TN-26Sa/6/2022](judikatura/spsbb-tn-26sa-6-2022.md), [ďalší kandidáti](KANDIDATI.md) |
 | Jazda v pruhoch a prednosť | § 10, § 20 | [kandidáti § 10](KANDIDATI.md); [3Stk/14/2022](judikatura/nsssr-3stk-14-2022.md) – § 20 len historický skutkový kontext |
 | Telefonovanie | § 4, § 6a | rešerš |
