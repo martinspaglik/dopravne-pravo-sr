@@ -38,3 +38,7 @@ Kategórie nezakladajú právnu kvalifikáciu. Ustanovenia a ich časovú účin
 ## Charakter komunikácie a účelové cesty
 
 [III. ÚS 455/2023-35](judikatura/us-iii-us-455-2023.md) – verejná účelová cesta; tematická súvislosť s § 2 ods. 1. [Komentár](../kapitoly/02-ods-1-cestna-premavka-a-pozemne-komunikacie.md).
+
+## Prednosť a rýchlosť
+
+[NS ČR 5 Tdo 1173/2004](judikatura/cz-ns-5tdo-1173-2004.md) – nezáväzný komparatívny podklad, [komentár](../kapitoly/02-ods-2-c-dat-prednost-v-jazde.md).

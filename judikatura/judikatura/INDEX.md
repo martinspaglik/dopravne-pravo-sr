@@ -67,3 +67,7 @@ Každé rozhodnutie je uvedené pri všetkých ustanoveniach zákona č. 8/2009 
 ## Pozemné komunikácie – zdrojovo overená tematická karta
 
 - [III. ÚS 455/2023-35](us-iii-us-455-2023.md), 25.01.2024, body 21–24: § 22 cestného zákona, tematická súvislosť s § 2 ods. 1 zákona o cestnej premávke, nie priamy priestupkový výklad.
+
+## Prednosť a rýchlosť – česká komparácia
+
+- [NS ČR 5 Tdo 1173/2004](cz-ns-5tdo-1173-2004.md), R 45/2005, oficiálny zbierkový text, historický trestný prípad; tematická súvislosť s § 2 ods. 2 písm. c), § 16 a § 20.

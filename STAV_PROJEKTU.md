@@ -151,3 +151,10 @@ Po každej dávke zapísať dátum, zmenené súbory, vykonanú kontrolu, neover
 - Zistená podstatná zmena definície vodiča od 01.12.2026 (248/2026 Z. z., čl. I bod 1) a súvisiacich § 3 až 5. Úplná decembrová konsolidácia neoverená. Októbrové normatívne prepisy zachované.
 - Doplňujúce tematické podnety: § 3 a § 4 – ohľaduplnosť, rozptyľovanie, postavenie cyklistu; § 9 a § 11 – jazda v protismere a električkový pás; § 16 – individuálne schopnosti a primeraná rýchlosť; § 17 a § 35 – odstup, zaradenie vozidla a reakcia. Spracovať vlastným výkladom z verejných právnych zdrojov. Neoverené interné či komerčné texty a konkrétne skutky nepublikovať. Technické tvrdenia o brzdných dráhach preveriť pred použitím; dvoj- a trojsekundové odporúčanie odlíšiť od zákonných podmienok.
 - Ďalšie systematické poradie: § 2 ods. 2 písm. a) a ďalšie definície postupne; pri písm. x) nadviazať na už vytvorenú kapitolu. Odborné schválenie otvorené.
+
+## Dávka 05.12.2026 – § 2 ods. 2 písm. a) až c)
+
+- Tri samostatné kapitoly: [autobus](kapitoly/02-ods-2-a-autobus.md), [bicykel](kapitoly/02-ods-2-b-bicykel.md), [dať prednosť v jazde](kapitoly/02-ods-2-c-dat-prednost-v-jazde.md). Kontrola októbrového HTML a súvisiacich zdrojov. Novela 131/2026, čl. I bod 1 a čl. X: bicykel od 01.09.2026, prednosť prečíslovaná z b) na c). Česká literatúra 2022, PDF str. 68–69 a 72–73; vlastný výklad, bez prepisu komerčnej publikácie.
+- Založená [karta NS ČR 5 Tdo 1173/2004](judikatura/judikatura/cz-ns-5tdo-1173-2004.md) z oficiálneho zbierkového textu. Hranice historickej a komparatívnej použiteľnosti. Priama slovenská judikatúra zostáva otvorená. Aktualizované registre a index.
+- Technické nejasnosti: vzťah spaľovacej vetvy definície k technickým predpisom, osobitné režimy pomoci elektrobicykla, úplný decembrový normatívny text. Odborné schválenie a úplná legislatívna história otvorené.
+- Po dávke 28 normatívnych súborov, 22 pracovných kapitol, 12 kariet rôzneho stupňa overenia. Ďalšie poradie: § 2 ods. 2 písm. d) držiteľ vozidla, e) električkový koľajový pás, f) hranica križovatky.

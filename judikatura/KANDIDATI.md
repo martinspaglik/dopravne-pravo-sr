@@ -38,3 +38,9 @@ Nezverejňujú sa originálne súbory ani súkromné cesty; rozhodnutia zostáva
 - 10Sžd/1/2014: existujúca karta; prekontrolovať presnosť doslovných citácií oproti oficiálnemu originálu. Zdrojová kópia indikuje vynechané časti. Do novej kapitoly neprevzaté ako overený záver.
 - KS Prešov 6Co/85/2011, ECLI:SK:KSPO:2011:8110202355.1, 17.10.2011: identifikované v zdrojovej knižnici, úplný oficiálny originál neoverený. Odkazuje naň aj III. ÚS 455/2023-35, bod 24.
 - Vedenie vozidla viacerými osobami: dohľadať originál relevantného stanoviska a súdne rozhodnutie; neoverený podklad sa nezverejňuje.
+
+## § 2 ods. 2 písm. c) – rešerš 05.12.2026
+
+- 10Sžd/34/2012: nájdený sekundárny text; úplný oficiálny originál nezískaný, zostáva kandidátom. Nepoužívať ako overený záver.
+- Český NS 11 Tdo 639/2008 a OS Nový Jičín 2 T 71/97: identifikátory z českého komentára k § 2 písm. q), originály neoverené. Neindexovať medzi overenými závermi.
+- NS ČR 5 Tdo 1173/2004: presunuté do [samostatnej karty](judikatura/cz-ns-5tdo-1173-2004.md) po kontrole oficiálneho zbierkového textu.

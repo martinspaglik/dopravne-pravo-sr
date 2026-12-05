@@ -42,6 +42,10 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - [§ 2 ods. 1 – cestná premávka a pozemné komunikácie](kapitoly/02-ods-1-cestna-premavka-a-pozemne-komunikacie.md): účelové cesty, súkromné areály, prednosť a dokazovanie.
 - [§ 2 ods. 2 písm. x) – vodič a vedenie vozidla](kapitoly/02-ods-2-x-vodic-a-vedenie-vozidla.md): samostatné vedenie, spoločné ovládanie, zmena od 01.12.2026.
 
+- [§ 2 ods. 2 písm. a) – autobus](kapitoly/02-ods-2-a-autobus.md)
+- [§ 2 ods. 2 písm. b) – bicykel](kapitoly/02-ods-2-b-bicykel.md): elektrobicykle, technická klasifikácia, štítky a dokazovanie.
+- [§ 2 ods. 2 písm. c) – dať prednosť v jazde](kapitoly/02-ods-2-c-dat-prednost-v-jazde.md): náhlosť reakcie, rýchlosť, zavinenie a sankcie.
+
 ### Zastávky a obchádzanie
 
 - [§ 13 – jazda pri zastávkach](kapitoly/13-jazda-pri-zastavkach.md): podrobný výklad oboch odsekov, podmienky zastavenia, ochrana cestujúcich, dokazovanie.
