@@ -66,6 +66,10 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - [§ 2 ods. 2 písm. q) – neohrozenie](kapitoly/02-ods-2-q-neohrozenie.md): konkrétne nebezpečenstvo, cúvanie, predchádzanie, § 137 a dokazovanie.
 - [§ 2 ods. 2 písm. r) – orgán Policajného zboru](kapitoly/02-ods-2-r-organ-policajneho-zboru.md): útvar, policajt, vecná, miestna a funkčná príslušnosť.
 
+- [§ 2 ods. 2 písm. s) – pobyt](kapitoly/02-ods-2-s-pobyt.md): právny pobyt, zvyčajné bydlisko, 185 dní a zahraničný preukaz.
+- [§ 2 ods. 2 písm. t) – prekážka cestnej premávky](kapitoly/02-ods-2-t-prekazka-cestnej-premavky.md): potenciálne ohrozenie, § 43, odťah, skutková veta a dokazovanie.
+- [§ 2 ods. 2 písm. u) – rýchlosť chôdze](kapitoly/02-ods-2-u-rychlost-chodze.md): hranica 6 km/h, adresáti, meranie, neistota a právna kvalifikácia.
+
 
 ### Zastávky a obchádzanie
 

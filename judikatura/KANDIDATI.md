@@ -58,3 +58,7 @@ Nezverejňujú sa originálne súbory ani súkromné cesty; rozhodnutia zostáva
 
 - NSS ČR 5 As 38/2003-38, 29.07.2004, č. 578/2005 Sb. NSS, [oficiálna zbierka](https://sbirka.nssoud.cz/cz/provoz-na-pozemnich-komunikacich-a-jizda-do-krizovatky-couvanim.p568.html), tematicky cúvanie. Úplné PDF sa nepodarilo priamo načítať. Overiť úplný text, historický zákon a použiteľnosť na slovenský § 22.
 - NS ČR 3 Tdo 1046/2009, 10.09.2009, ECLI:CZ:NS:2009:3.TDO.1046.2009.1, [oficiálna zbierka](https://sbirka.nsoud.cz/sbirka/6360/), tematicky bočný odstup a nebezpečenstvo pri predchádzaní. Relevantné pasáže HTML dostupné; úplnú kontrolu rozhodnutia, historické znenie a neskorší prieskum dokončiť pred vytvorením karty. Oba kandidáti zostávajú mimo overeného judikatúrneho korpusu.
+
+## Pobyt a zvyčajné bydlisko – kandidáti 05.12.2026
+
+- NSS ČR 9 As 291/2015-21 a NSS ČR 6 As 210/2018-39: identifikované v komentári Novopacký, Vetešník, Bezděkovský (2022), k § 2 písm. hh) a § 82 ods. 1 písm. d). Originály, dátumy, ECLI, výroky, historické právo a ďalší prieskum v tejto dávke neoverené. Pred kartou dohľadať úplné oficiálne texty, posúdiť prenositeľnosť na § 77 zákona 8/2009 a právo EÚ; nepreberať české dôkazné pravidlá ako slovenské.

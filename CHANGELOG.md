@@ -143,3 +143,8 @@ Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vráta
 
 - Tri samostatné pracovné kapitoly, 23 hypotetických prípadov, dve vzorové skutkové vety a dôkazná metodika. Zhodné definície v októbrovom a decembrovom PDF str. 3. Overené historické označenia, vybrané súvisiace normy a zákonná príslušnosť; český komentár použitý ako podnet, dva judikáty len kandidátmi.
 - Spätne doplnené kapitoly m) a n) o § 137 ods. 2 písm. o) bod 7. Aktualizovaný index, stav, kontrolný protokol a kandidáti. Bez nových normatívnych súborov a odborne schválených záznamov.
+
+## 2026-12-05 – § 2 ods. 2 písm. s) až u)
+
+- Tri samostatné pracovné kapitoly, 23 hypotetických situácií, dva vzory skutkových viet a ilustrácie rýchlosti a neistoty. Porovnané definície v oboch PDF str. 3; overené relevantné súvisiace ustanovenia v HTML. Český komentár použitý ako podnet; existujúca karta prepojená a kandidáti evidovaní bez nových overených kariet.
+- Aktualizovaný index, stav, kontrolný protokol a kandidáti. Bez nových normatívnych súborov a odborne schválených záznamov. Otvorené pobytové, odťahové, metrologické a judikatúrne otázky.
