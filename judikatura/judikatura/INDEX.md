@@ -63,3 +63,7 @@ Každé rozhodnutie je uvedené pri všetkých ustanoveniach zákona č. 8/2009 
 - [10Sžd/3/2013](ns-10szd-3-2013.md): fotodokumentácia, identifikácia a zavinenie.
 - [5Stk/2/2024](nsssr-5stk-2-2024.md) – preukázanie prekročenia rýchlosti v obci o viac ako 50 km/h pri jedinom priamom dôkaze a konkrétnej pochybnosti vyplývajúcej z certifikátu.
 - [TN-26Sa/6/2022](spsbb-tn-26sa-6-2022.md) – nesprávne právne posúdenie a záväzný výsledok kasačného prieskumu v tej istej veci.
+
+## Pozemné komunikácie – zdrojovo overená tematická karta
+
+- [III. ÚS 455/2023-35](us-iii-us-455-2023.md), 25.01.2024, body 21–24: § 22 cestného zákona, tematická súvislosť s § 2 ods. 1 zákona o cestnej premávke, nie priamy priestupkový výklad.

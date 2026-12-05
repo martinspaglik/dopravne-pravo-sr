@@ -34,3 +34,7 @@ Kategórie nezakladajú právnu kvalifikáciu. Ustanovenia a ich časovú účin
 
 - [III. ÚS 264/08-15](judikatura/us-iii-us-264-08.md): historický režim cestného rýchlomera a ITP.
 - [10Sžd/3/2013](judikatura/ns-10szd-3-2013.md): fotodokumentácia, identifikácia a zavinenie.
+
+## Charakter komunikácie a účelové cesty
+
+[III. ÚS 455/2023-35](judikatura/us-iii-us-455-2023.md) – verejná účelová cesta; tematická súvislosť s § 2 ods. 1. [Komentár](../kapitoly/02-ods-1-cestna-premavka-a-pozemne-komunikacie.md).

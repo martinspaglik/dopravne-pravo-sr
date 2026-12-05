@@ -39,6 +39,9 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 
 - [§ 1 – predmet úpravy](kapitoly/01-predmet-upravy.md): vecná pôsobnosť, účelové cesty, právomoci, zákonnosť, česká komparácia a dokazovanie (pracovný výklad; verzia 01.10.–30.11.2026).
 
+- [§ 2 ods. 1 – cestná premávka a pozemné komunikácie](kapitoly/02-ods-1-cestna-premavka-a-pozemne-komunikacie.md): účelové cesty, súkromné areály, prednosť a dokazovanie.
+- [§ 2 ods. 2 písm. x) – vodič a vedenie vozidla](kapitoly/02-ods-2-x-vodic-a-vedenie-vozidla.md): samostatné vedenie, spoločné ovládanie, zmena od 01.12.2026.
+
 ### Zastávky a obchádzanie
 
 - [§ 13 – jazda pri zastávkach](kapitoly/13-jazda-pri-zastavkach.md): podrobný výklad oboch odsekov, podmienky zastavenia, ochrana cestujúcich, dokazovanie.

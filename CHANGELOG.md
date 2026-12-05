@@ -112,3 +112,7 @@ Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vráta
 ## 2026-12-05 – Systematický komentár od § 1
 
 - Pridaný [odborný pracovný komentár § 1](kapitoly/01-predmet-upravy.md) k overenej októbrovej časovej verzii, s vlastným rozborom, českou odbornou inšpiráciou, praktickými príkladmi a dokazovaním. Doplnený hlavný index a stav. Nové poradie podľa vlastníka: § 1, § 2 a ďalej postupne. Decembrové PDF, úplná história, judikatúra, česká oficiálna kontrola a odborné schválenie ostávajú otvorené.
+
+## 2026-12-05 – § 2 ods. 1 a definícia vodiča
+
+- Pridané dve pracovné kapitoly a minimalizovaná zdrojovo overená karta III. ÚS 455/2023-35. Prepojené indexy, § 1 a evidencia kandidátov. Zachytená novela 248/2026 s účinnosťou od 01.12.2026. Úplná decembrová konsolidácia a odborné schválenie otvorené. Neoverené neverejné podklady nezverejnené; tematické otázky evidované na ďalšie spracovanie.

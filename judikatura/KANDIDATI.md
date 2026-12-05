@@ -32,3 +32,9 @@ Sekundárny identifikačný zdroj: https://www.kauzis.sk/judikatura/r/ECLI%3ASK%
 - ÚS SR IV. ÚS 106/2019, III. ÚS 39/2026 a ÚS ČR IV. ÚS 3159/15 – identifikátory z názvov podkladov k predchádzaniu a odbočovaniu. Úplné texty a relevanciu zatiaľ neoverené. Kandidáti na § 15 a § 19, nie overené právne závery.
 
 Nezverejňujú sa originálne súbory ani súkromné cesty; rozhodnutia zostávajú v kandidátskej vrstve, kým sa nezíska oficiálny zdroj a nevykoná kontrola.
+
+## § 2 – ďalšia zdrojová kontrola (05.12.2026)
+
+- 10Sžd/1/2014: existujúca karta; prekontrolovať presnosť doslovných citácií oproti oficiálnemu originálu. Zdrojová kópia indikuje vynechané časti. Do novej kapitoly neprevzaté ako overený záver.
+- KS Prešov 6Co/85/2011, ECLI:SK:KSPO:2011:8110202355.1, 17.10.2011: identifikované v zdrojovej knižnici, úplný oficiálny originál neoverený. Odkazuje naň aj III. ÚS 455/2023-35, bod 24.
+- Vedenie vozidla viacerými osobami: dohľadať originál relevantného stanoviska a súdne rozhodnutie; neoverený podklad sa nezverejňuje.

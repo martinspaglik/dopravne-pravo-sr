@@ -140,3 +140,7 @@ Stav: pracovný odborný výklad; odborné schválenie nevykonané. Otvorené: �
 - SK-8-2009-P1-20261001-dokazovanie: modelové prípady a dôkazy (časti 6–8)
 
 Ide o identifikátory významových celkov, nie implementovaný RAG index.
+
+## Nadväzujúci výklad (05.12.2026)
+
+[§ 2 ods. 1 – cestná premávka a pozemné komunikácie](02-ods-1-cestna-premavka-a-pozemne-komunikacie.md) rozpracúva vecnú pôsobnosť a nález III. ÚS 455/2023-35. [Definícia vodiča](02-ods-2-x-vodic-a-vedenie-vozidla.md) zahŕňa zmenu od 01.12.2026.
