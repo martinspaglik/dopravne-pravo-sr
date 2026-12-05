@@ -124,3 +124,7 @@ Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vráta
 ## 2026-12-05 – § 2 ods. 2 písm. d) až f)
 
 - Pridané tri pracovné odborné komentáre a karta českého ústavného nálezu Pl. ÚS 15/16. Zachytené zmeny procesného režimu držiteľa od septembra 2026 a rozdiel slovenského a českého určenia hranice križovatky. Aktualizované registre, index a kandidáti. Úplná decembrová konsolidácia, ďalšia slovenská judikatúra a odborné schválenie otvorené.
+
+## 2026-12-05 – § 2 ods. 2 písm. g) až i)
+
+- Tri samostatné pracovné komentáre; česká karta NSS 2 As 248/2015-38 s otvorenou vizuálnou kontrolou. Aktualizované registre a index. Rozlíšenie rýchlosti chôdze, zákazu státia a prekážky, jazdnej súpravy a vlečenia. Technická a decembrová normatívna kontrola a odborné schválenie otvorené.

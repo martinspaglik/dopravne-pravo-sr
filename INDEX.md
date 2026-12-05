@@ -50,6 +50,10 @@ Pracovný odborný komentár k zákonu č. 8/2009 Z. z. o cestnej premávke a o 
 - [§ 2 ods. 2 písm. e) – električkový koľajový pás](kapitoly/02-ods-2-e-elektrickovy-kolajovy-pas.md): funkcia pásu, zmiešaná premávka a dokazovanie.
 - [§ 2 ods. 2 písm. f) – hranica križovatky](kapitoly/02-ods-2-f-hranica-krizovatky.md): geometria, STOP čiara, päťmetrový zákaz a platnosť značiek.
 
+- [§ 2 ods. 2 písm. g) – chodec](kapitoly/02-ods-2-g-chodec.md): kategórie chodcov, športové vybavenie, 6 km/h, tlačenie vozidiel.
+- [§ 2 ods. 2 písm. h) – chodník](kapitoly/02-ods-2-h-chodnik.md): funkčné určenie, výnimky, 1,5 m, prekážka.
+- [§ 2 ods. 2 písm. i) – jazdná súprava](kapitoly/02-ods-2-i-jazdna-suprava.md): vlečenie, hmotnosti, B a BE.
+
 ### Zastávky a obchádzanie
 
 - [§ 13 – jazda pri zastávkach](kapitoly/13-jazda-pri-zastavkach.md): podrobný výklad oboch odsekov, podmienky zastavenia, ochrana cestujúcich, dokazovanie.

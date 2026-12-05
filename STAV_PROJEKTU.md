@@ -165,3 +165,10 @@ Po každej dávke zapísať dátum, zmenené súbory, vykonanú kontrolu, neover
 - Porovnanie § 139d v auguste a októbri 2026, zásadná zmena odporu založeného iba na označení vodiča; prechodné otázky a úplné decembrové znenie otvorené. Overené § 139b–139e a časové prechodné pravidlá § 30 a § 30a vyhlášky 30/2020 pre značky do 31.03.2029. Priama vizuálna kontrola príloh vyhlášky v tejto dávke nevykonaná.
 - Pridaná [karta ÚS ČR Pl. ÚS 15/16](judikatura/judikatura/cz-us-pl-us-15-16.md) z oficiálneho HTML NALUS. Slovenské rozhodnutie BA-1S/201/2022 len kandidátom. Nepreberať ústavnoprávny záver českého nálezu na nový slovenský model bez samostatného preskúmania.
 - Po dávke 28 normatívnych súborov, 25 pracovných kapitol, 13 kariet rôzneho stupňa overenia. Ďalej § 2 ods. 2 písm. g) chodec, h) chodník, i) jazdná súprava. Normatívne prepisy nezmenené. Odborné schválenie otvorené.
+
+## Dávka 05.12.2026 – § 2 ods. 2 písm. g) až i)
+
+- Pridané [chodec](kapitoly/02-ods-2-g-chodec.md), [chodník](kapitoly/02-ods-2-h-chodnik.md), [jazdná súprava](kapitoly/02-ods-2-i-jazdna-suprava.md). Právny základ októbrová verzia a dostupné oficiálne HTML, česká literatúra 2022, PDF str. 68–69 a textový lokátor str. 87. Samostatné pracovné interpretačné závery, modelové prípady a dôkazné otázky.
+- Doplnená [karta NSS ČR 2 As 248/2015-38](judikatura/judikatura/cz-nss-2as-248-2015.md) z oficiálneho textu. Vizuálna kontrola strán 4–5 zlyhala, preto nie je plne zdrojovo overená. Samostatná kontrola právomocí pri odťahu otvorená.
+- Úplné rozhodné znenie 106/2018 a technických predpisov sa nepodarilo načítať; technické limity a úplná metodika súprav zostávajú otvorené. Decembrová konsolidácia opäť nedostupná priamym otvorením. Normatívne prepisy nezmenené.
+- Predpokladaný stav po dávke: 28 normatívnych súborov, 28 pracovných kapitol, 14 kariet rôzneho stupňa overenia. Ďalej § 2 ods. 2 písm. j) krajnica, k) križovatka, l) križovatka s riadenou premávkou. Odborné schválenie otvorené.

@@ -75,3 +75,7 @@ Každé rozhodnutie je uvedené pri všetkých ustanoveniach zákona č. 8/2009 
 ## Držiteľ vozidla – česká ústavnoprávna komparácia
 
 - [ÚS ČR Pl. ÚS 15/16](cz-us-pl-us-15-16.md), 16.05.2018: objektívna zodpovednosť, proporcionalita a subsidiarita historickej českej úpravy; nie záväzný výklad slovenského režimu.
+
+## Chodník a prekážka – česká komparácia
+
+- [NSS ČR 2 As 248/2015-38](cz-nss-2as-248-2015.md), 13.01.2016: priechodnosť pre rozličné skupiny chodcov; oficiálny text prečítaný, vizuálna kontrola PDF otvorená, nie plne overená karta.

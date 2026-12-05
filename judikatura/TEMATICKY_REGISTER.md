@@ -42,3 +42,7 @@ Kategórie nezakladajú právnu kvalifikáciu. Ustanovenia a ich časovú účin
 ## Prednosť a rýchlosť
 
 [NS ČR 5 Tdo 1173/2004](judikatura/cz-ns-5tdo-1173-2004.md) – nezáväzný komparatívny podklad, [komentár](../kapitoly/02-ods-2-c-dat-prednost-v-jazde.md).
+
+## Chodník, chodci a prekážka
+
+[NSS ČR 2 As 248/2015-38](judikatura/cz-nss-2as-248-2015.md) – komparatívny pracovný podklad, vizuálna kontrola otvorená; [komentár](../kapitoly/02-ods-2-h-chodnik.md).
