@@ -153,3 +153,8 @@ Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vráta
 
 - Dve nové kapitoly a revízia vodiča, 25 nových modelových situácií, vzor skutkovej vety, rozlíšenie § 5 ods. 8 a časovej pôsobnosti definície vodiča.
 - Vizuálne overené definície v oboch PDF a vybrané strany novely 248/2026. Aktualizované index, stav, protokol a kandidáti judikatúry. Normatívne prepisy nezmenené; úplná rešerš a odborné schválenie otvorené.
+
+## 2026-12-09 – § 40 ods. 9 a § 137 ods. 2 písm. m)
+
+- Pridaný [samostatný pracovný komentár](kapitoly/40-ods-9-vozidla-s-pravom-prednostnej-jazdy.md) k povinnosti umožniť prejazd, zákazu zaradenia, záchranárskej uličke, krajnej núdzi, dôkazom a sankciám, s 12 modelovými situáciami a vzorom skutkovej vety. Opravené označenie m) namiesto q) zo zadania.
+- Vizuálne porovnané str. 29 a 124 právne záväzných PDF z októbra a decembra 2026, kontrolované vybrané súvisiace normy v HTML a § 22 zákona o priestupkoch. Český § 41 ods. 7 a komentár z roku 2022 ako komparatívny podnet; úplná kontrola e-Sbírky, legislatívna história a judikatúra ostávajú otvorené. Žiadny nový úplný normatívny prepis ani judikatúrna karta; odborné schválenie nevykonané.
