@@ -166,3 +166,7 @@ Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vráta
 ## 2026-12-09 – dôvodové správy a rešerš zdrojovej knižnice § 40
 
 - Doplnený legislatívny výklad podľa dvoch oficiálnych dôvodových správ NR SR; nálezy judikatúry zo zdrojovej knižnice evidované ako kandidáty bez oficiálneho originálu. Bez nových overených kariet.
+
+## 2026-12-09 – tretia revízia § 40 a český komentár
+
+- Spresnený slovenský výklad, rozšírená česká komparácia a bibliografia vrátane konkrétneho autorstva, doplnené hranice prenositeľnosti. Opravená interpretácia okamihu vytvárania uličky a doplnené povinnosti chodcov, dôkazné otázky a rozsah objektívnej zodpovednosti. Verejný sekundárny text 4Asan/10/2020 preskúmaný; plné zdrojové a odborné schválenie otvorené.
