@@ -67,3 +67,18 @@ Nezverejňujú sa originálne súbory ani súkromné cesty; rozhodnutia zostáva
 
 - NSS ČR 2 As 159/2016-36, 15.06.2017, [oficiálny rozsudok](https://www.nssoud.cz/stazeni-dokumentu?filepath=SOUDNI_VYKON%2F2016%2F0159_2As__1600036_20170621083621_prevedeno.pdf). Str. 12–13 vizuálne, body 45–51, účel uvedenia do pokoja a dôkazná medzera v kontinuite pozorovania. Zrušený rozsudok krajského súdu a vec vrátená. Úplná kontrola historických českých noriem a ďalší prieskum otvorené; bez karty a bez paušálneho časového limitu.
 - NS ČR 8 Tdo 460/2013 a ÚS ČR II. ÚS 1152/17, identifikované v českom komentári k § 2 písm. d) a e); originály a historický trestnoprávny kontext v tejto dávke neoverené. Len kandidáti; neprenášať českú trestnoprávnu argumentáciu bez samostatnej slovenskej analýzy.
+
+## § 40 ods. 9 a § 137 ods. 2 písm. m) – rešerš 09.12.2026
+
+**Slovenské rozhodnutia – kandidáti mimo overeného korpusu; neoverený oficiálny originál a neskorší prieskum:**
+
+- Správny súd v Košiciach, KE-3Sa/11/2017, 18.10.2023, ECLI:SK:SpSKE:2023:7017200230.3. Historický § 40 ods. 8. Relevantné body 25–29. Dohľadať originál v InfoSúde/MS SR a prípadnú kasačnú sťažnosť. Sekundárne vyhľadávacie zdroje: https://otvorenesudy.sk/decrees/5117479/document?l=en a https://www.kauzis.sk/judikatura/r/ECLI:SK:SpSKE:2023:7017200230.3. Pred použitím preskúmať aj vzťah formulácie o absolútnej povinnosti k zákonným podmienkam zavinenia.
+- Krajský súd v Bratislave, 9Co/95/2023, 21.03.2024, ECLI:SK:KSBA:2024:1222202503.1. Civilná náhrada škody, historický § 40 ods. 8 a § 137 ods. 2 písm. k); relevantné body 8.10–12 a 9–11. Sekundárny zdroj: https://otvorenesudy.sk/decrees/5368994?l=en. Overiť originál, následný prieskum a odlíšiť civilnoprávnu zodpovednosť od priestupku vodiča.
+
+**České rozhodnutia – úplný oficiálny súdny text preskúmaný, samostatná historická kontrola predpisu neuzavretá:**
+
+- KS Ústí nad Labem, 54 A 21/2024-38, 03.12.2025, ECLI:CZ:KSUL:2025:54.A.21.2024.38, body 18–21. https://vyhledavac.nssoud.cz/DokumentOriginal/Html/748426. Podľa oficiálnej evidencie bez kasačnej sťažnosti.
+- NSS ČR, 8 As 49/2026-26, 04.09.2026, ECLI:CZ:NSS:2026:8.As.49.2026.26, body 24–35. https://vyhledavac.nssoud.cz/DokumentOriginal/Html/785238. Preventívna povaha zákazu použitia uličky. 
+- KS Brno, 41 A 9/2023-30, 14.03.2024 a nadväzujúce NSS ČR 3 As 77/2024-28, 30.04.2025 (odmietnutie pre neprijateľnosť) – identifikované aj z odkazov v 54 A 21/2024-38; samostatná úplná kontrola oficiálnych textov otvorená. 
+
+Prvé dva české judikáty sú využité v komparatívnej časti [komentára](../kapitoly/40-ods-9-vozidla-s-pravom-prednostnej-jazdy.md) s výslovným obmedzením historickej kontroly. Bez nových samostatných overených kariet. Slovenské kandidáty sa nepoužívajú ako overená autorita. 
