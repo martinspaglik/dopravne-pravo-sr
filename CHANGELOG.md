@@ -158,3 +158,7 @@ Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vráta
 
 - Pridaný [samostatný pracovný komentár](kapitoly/40-ods-9-vozidla-s-pravom-prednostnej-jazdy.md) k povinnosti umožniť prejazd, zákazu zaradenia, záchranárskej uličke, krajnej núdzi, dôkazom a sankciám, s 12 modelovými situáciami a vzorom skutkovej vety. Opravené označenie m) namiesto q) zo zadania.
 - Vizuálne porovnané str. 29 a 124 právne záväzných PDF z októbra a decembra 2026, kontrolované vybrané súvisiace normy v HTML a § 22 zákona o priestupkoch. Český § 41 ods. 7 a komentár z roku 2022 ako komparatívny podnet; úplná kontrola e-Sbírky, legislatívna história a judikatúra ostávajú otvorené. Žiadny nový úplný normatívny prepis ani judikatúrna karta; odborné schválenie nevykonané.
+
+## 2026-12-09 – druhá odborná revízia § 40 ods. 9
+
+- [Komentár](kapitoly/40-ods-9-vozidla-s-pravom-prednostnej-jazdy.md) rozšírený o dva oficiálne české rozsudky, opravená modelová situácia č. 4 a doplnené rozlíšenie dopravnej nehody a škodovej udalosti, podmienky krajnej núdze a dokazovanie zavinenia. Slovenské a ďalšie české kandidáty evidované oddelene. Odborné schválenie a úplná historická kontrola otvorené.
