@@ -81,4 +81,12 @@ Nezverejňujú sa originálne súbory ani súkromné cesty; rozhodnutia zostáva
 - NSS ČR, 8 As 49/2026-26, 04.09.2026, ECLI:CZ:NSS:2026:8.As.49.2026.26, body 24–35. https://vyhledavac.nssoud.cz/DokumentOriginal/Html/785238. Preventívna povaha zákazu použitia uličky. 
 - KS Brno, 41 A 9/2023-30, 14.03.2024 a nadväzujúce NSS ČR 3 As 77/2024-28, 30.04.2025 (odmietnutie pre neprijateľnosť) – identifikované aj z odkazov v 54 A 21/2024-38; samostatná úplná kontrola oficiálnych textov otvorená. 
 
-Prvé dva české judikáty sú využité v komparatívnej časti [komentára](../kapitoly/40-ods-9-vozidla-s-pravom-prednostnej-jazdy.md) s výslovným obmedzením historickej kontroly. Bez nových samostatných overených kariet. Slovenské kandidáty sa nepoužívajú ako overená autorita. 
+Prvé dva české judikáty sú využité v komparatívnej časti [komentára](../kapitoly/40-ods-9-vozidla-s-pravom-prednostnej-jazdy.md) s výslovným obmedzením historickej kontroly. Bez nových samostatných overených kariet. Slovenské kandidáty sa nepoužívajú ako overená autorita.
+
+### Doplnenie zo zdrojovej knižnice 09.12.2026
+
+- NSS SR 4Asan/10/2020, 29.09.2022, ECLI:SK:NSSSR:2022:3018200394.1, skutok 25.10.2017, nadväzuje na KS Trenčín 18Sa/2/2019-69 z 09.10.2019 v znení opravného uznesenia z 20.05.2020. Sú dostupné PDF (18 strán) a Markdown v knižnici; textovo skontrolované rozhodujúce body 35–45, najmä 38–41, a bod 48. Verejný sekundárny text: https://www.kauzis.sk/judikatura/r/ECLI%3ASK%3ANSSSR%3A2022%3A3018200394.1. Oficiálny verejný originál a prípadný ďalší prieskum nezískané. Overiť historické § 40 ods. 1 a 8, § 20 ods. 1. Nejde o priamy priestupok neumožnenia prejazdu, ale o rozhodujúci predpoklad osobitného režimu a hodnotenie dôkazov pri nedaní prednosti a dopravnej nehode.
+- NS SR 1Tdo/34/2023, ECLI:SK:NSSR:2023:1421010164.1, v knižnici dokument s nezrovnalosťou dátumu v záhlaví a texte; dohľadať originál a overiť dátum. Trestná vec usmrtenia, preveriť odlíšenie výnimky z rýchlosti podľa § 16 ods. 8 od osobitného režimu § 40. Nezamieňať dovolaciu argumentáciu a právny záver súdu. Sekundárne: https://merit.slv.cz/ECLI%3ASK%3ANSSR%3A2023%3A1421010164.1.
+- KS Trnava 28Co/43/2025, 27.01.2026, ECLI:SK:KSTT:2026:2124201211.1, civilný spor o náhradu škody, prednosť a znamenie o zmene smeru jazdy. Len nepriamy tematický vzťah, nezaraďovať ako priamy výklad § 40.
+
+Bez súkromných URL a nových overených kariet.
