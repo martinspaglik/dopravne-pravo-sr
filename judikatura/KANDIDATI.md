@@ -90,3 +90,7 @@ Prvé dva české judikáty sú využité v komparatívnej časti [komentára](.
 - KS Trnava 28Co/43/2025, 27.01.2026, ECLI:SK:KSTT:2026:2124201211.1, civilný spor o náhradu škody, prednosť a znamenie o zmene smeru jazdy. Len nepriamy tematický vzťah, nezaraďovať ako priamy výklad § 40.
 
 Bez súkromných URL a nových overených kariet.
+
+### Doplňujúca kontrola 4Asan/10/2020 – 09.12.2026
+
+Verejný sekundárny PDF text: https://otvorenesudy.sk/decrees/5164911/document?l=en . Identifikácia, výrok a rozhodujúce body 35–43 textovo zodpovedajú predtým preskúmanej kópii v zdrojovej knižnici. Vizuálny náhľad nebol dostupný. Oficiálny súdny originál a nezávislá úplná kontrola historického znenia ostávajú otvorené. Stav kandidáta nezmenený.
