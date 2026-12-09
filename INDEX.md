@@ -171,3 +171,7 @@ V existujúcich kapitolách k § 4a, § 10–16, § 23–25, § 27–29 a § 53 
 - [Kontrolovaný prepis § 17](zakony/008-2009/2026-10-01/paragrafy/par-17.md) a [odborný komentár](kapitoly/17-vzdialenost-medzi-vozidlami.md): bezpečný odstup, náhle brzdenie, diaľničné minimum, električky a reťazové nehody.
 
 - [Rozšírený komentár § 4a](kapitoly/4a-prechod-pre-chodcov.md#rozšírený-odborný-výklad-jednotlivých-odsekov--28112026) – legislatívny význam vypustenia slova „zjavne“, praktický výklad, deväť situácií a dôkazné otázky.
+
+## § 40 ods. 9 – Vozidlá s právom prednostnej jazdy
+
+- [Umožnenie bezpečného a plynulého prejazdu, § 137 ods. 2 písm. m)](kapitoly/40-ods-9-vozidla-s-pravom-prednostnej-jazdy.md): výstražné znamenie, podmienky a hranice povinnosti, sprevádzaná skupina, záchranárska ulička, kraj­ná núdza, priestupky, zodpovednosť držiteľa, dokazovanie a 12 hypotetických situácií. Čiastkový pracovný komentár; právny stav 01.12.–31.12.2026, text komentovaných noriem zhodný aj 01.10.–30.11.2026.
