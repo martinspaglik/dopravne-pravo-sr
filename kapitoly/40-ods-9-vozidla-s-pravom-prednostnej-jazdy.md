@@ -32,7 +32,15 @@ Zdroj: [Zbierka zákonov, december 2026, str. 29 a 124](https://static.slov-lex.
 
 ## 2. Časová pôsobnosť a legislatívny kontext
 
-V októbrovej aj decembrovej verzii je § 40 ods. 9 a § 137 ods. 2 písm. m) identický (vizuálna kontrola str. 29 a 124 oboch PDF). Historické označenie písmena sa menilo: novela č. 393/2019 Z. z., čl. I bod 167, doplnila zneužitie záchranárskej uličky do vtedajšieho § 137 ods. 2 písm. k). Nemožno preniesť dnešné označenie na starší skutok bez kontroly. Úplná história prečíslovaní, dôvodové správy a všetky prechodné ustanovenia zostávajú otvorené. Pri priestupku použiť § 7 ods. 1 zákona o priestupkoch a preskúmať aj neskorší priaznivejší zákon.
+V októbrovej aj decembrovej verzii je § 40 ods. 9 a § 137 ods. 2 písm. m) identický (vizuálna kontrola str. 29 a 124 oboch PDF). Historické označenie písmena sa menilo: novela č. 393/2019 Z. z., čl. I bod 167, doplnila zneužitie záchranárskej uličky do vtedajšieho § 137 ods. 2 písm. k). Nemožno preniesť dnešné označenie na starší skutok bez kontroly. Úplná história prečíslovaní a všetky prechodné ustanovenia zostávajú otvorené; vybrané dôvodové správy sú rozpracované v časti 2.1. Pri priestupku použiť § 7 ods. 1 zákona o priestupkoch a preskúmať aj neskorší priaznivejší zákon.
+
+
+### 2.1 Legislatívny účel – dôvodové správy
+
+Pôvodná dôvodová správa k návrhu zákona č. 8/2009 Z. z., osobitná časť k § 40 až 42, vysvetľuje vzájomný vzťah osobitných oprávnení vodiča vozidla s právom prednostnej jazdy a povinností ostatných vodičov. Účelom zákazu zaraďovania je predísť tomu, aby bežný vodič nepriamo využíval výnimky určené pre vozidlo s právom prednostnej jazdy. Z legislatívneho účelu však nemožno samostatne vyvodiť zákaz akejkoľvek bežnej jazdy za takým vozidlom mimo zákonných znakov druhej vety § 40 ods. 9. [Oficiálny dokument NR SR, DocID 276185](https://www.nrsr.sk/web/Dynamic/DocumentPreview.aspx?DocID=276185), časť k § 40 až 42.
+
+Dôvodová správa k novele č. 393/2019 Z. z., osobitná časť k bodu 20 (§ 10 ods. 11), výslovne odlišuje samotné nevykonanie úkonu na vytvorenie uličky od neumožnenia prejazdu vozidlu s právom prednostnej jazdy a od zneužitia uličky. Prvé konanie zákonodarca charakterizoval ako menej závažné, druhé a tretie ako závažné porušenie. Tým je podporený reštriktívny výklad v časti 6: samotná absencia uličky nie je bez ďalších znakov totožná s jej zneužitím. Pri bode 14 (§ 6a písm. j) a k)) dôvodová správa odôvodňuje rozšírenie objektívnej zodpovednosti držiteľa o tieto povinnosti technickými možnosťami diaľkového odhaľovania porušení. [Oficiálny dokument NR SR, DocID 469505](https://www.nrsr.sk/web/Dynamic/DocumentPreview.aspx?DocID=469505), osobitná časť k bodom 14 a 20. Ide o historický výklad zámeru zákonodarcu, nie samostatný sankčný právny základ; pri konkrétnom skutku rozhoduje účinné znenie zákona.
+
 
 ## 3. Výklad prvej vety § 40 ods. 9
 
@@ -190,3 +198,7 @@ Slovenské rozhodnutia boli identifikované v sekundárnych databázach; oficiá
 ## 13. Revízia 09.12.2026 – kontrola právnej kvalifikácie
 
 Spätne preskúmané oficiálne HTML § 2 ods. 2 písm. z), af), § 10 ods. 11, § 40 ods. 8–11, § 64, § 137 ods. 2 a § 139a ods. 12–13, a § 2 ods. 2 písm. b), § 22 ods. 1 písm. g), k), l) a ods. 2–4 zákona o priestupkoch. Doplnená podmienka rozlíšenia dopravnej nehody a škodovej udalosti, presnejšie podmienky krajnej núdze, súbežnej jazdy a predchádzajúcich možností reakcie; opravený významový preklep v modelovej situácii č. 4. Časové znenia a pôvodný rozsah vizuálnej kontroly evidované oddelene. Česká judikatúra je komparatívnym podkladom, nie slovenskou autoritou. Úplná historická kontrola, originály slovenských kandidátov a odborné schválenie zostávajú otvorené.
+
+## 14. Doplnenie zdrojovej knižnice – 09.12.2026
+
+V oprávnene prístupnej súkromnej zdrojovej knižnici boli identifikované pôvodná dôvodová správa a dôvodová správa k novele 393/2019 Z. z.; relevantný obsah sa zhoduje s vyššie uvedenými oficiálnymi dokumentmi NR SR. Doplnená časť 2.1. Zároveň bol identifikovaný rozsudok NSS SR 4Asan/10/2020, ECLI:SK:NSSSR:2022:3018200394.1, vrátane súkromnej PDF kópie a Markdown prepisu; oficiálny verejný originál a ďalší prieskum zatiaľ nezískané. Evidovaný iba v [registri kandidátov](../judikatura/KANDIDATI.md), spolu s nadväzujúcim 18Sa/2/2019 a tematickým 1Tdo/34/2023. Súkromné odkazy a dokumenty nezverejnené. Úplná judikatúrna rešerš a odborné schválenie otvorené.
