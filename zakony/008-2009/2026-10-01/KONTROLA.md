@@ -79,3 +79,7 @@ Všetky tri odseky: zhoda oficiálneho HTML, textovej extrakcie PDF kópie Zbier
 ## Doplňujúca kontrola 05.12.2026 – § 2 ods. 2 písm. v) až x)
 
 - [Októbrové PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261001.pdf) a [decembrové PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261201.pdf), str. 3 vizuálne: v), w), ab), ac) zhodné, x) od 01.12.2026 zmenené. [Novela 248/2026 PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2026/248/ZZ_2026_248_20261201.pdf), str. 1–2, 6, 9 vizuálne. Októbrový normatívny prepis sa nemení, decembrový úplný prepis sa nezakladá. SHA-256 neprepočítaný.
+
+## Čiastková kontrola 09.12.2026 – § 40 ods. 9 a § 137 ods. 2 písm. m)
+
+- [Októbrové právne záväzné PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261001.pdf) a [decembrové právne záväzné PDF](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261201.pdf): v oboch vizuálne skontrolované str. 29 a 124; komentované ustanovenia zhodné aj s oficiálnym HTML. Decembrová časová verzia 01.12.–31.12.2026 podľa titulnej strany. Ide o čiastkovú kontrolu, nie úplný prepis § 40 alebo § 137, ani kontrolu celej konsolidácie. SHA-256 neprepočítaný. [Pracovný komentár](../../../kapitoly/40-ods-9-vozidla-s-pravom-prednostnej-jazdy.md).
