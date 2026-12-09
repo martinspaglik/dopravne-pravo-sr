@@ -162,3 +162,7 @@ Rozšírené komentáre § 4a, § 10–16, § 23–25, § 27–29 a § 53 vráta
 ## 2026-12-09 – druhá odborná revízia § 40 ods. 9
 
 - [Komentár](kapitoly/40-ods-9-vozidla-s-pravom-prednostnej-jazdy.md) rozšírený o dva oficiálne české rozsudky, opravená modelová situácia č. 4 a doplnené rozlíšenie dopravnej nehody a škodovej udalosti, podmienky krajnej núdze a dokazovanie zavinenia. Slovenské a ďalšie české kandidáty evidované oddelene. Odborné schválenie a úplná historická kontrola otvorené.
+
+## 2026-12-09 – dôvodové správy a rešerš zdrojovej knižnice § 40
+
+- Doplnený legislatívny výklad podľa dvoch oficiálnych dôvodových správ NR SR; nálezy judikatúry zo zdrojovej knižnice evidované ako kandidáty bez oficiálneho originálu. Bez nových overených kariet.
