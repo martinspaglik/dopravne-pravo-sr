@@ -1,0 +1,168 @@
+---
+id: sk-008-2009-par-40-ods-9
+typ: odborny_komentar
+predpis: "8/2009 Z. z."
+ustanovenie: "§ 40 ods. 9; § 137 ods. 2 písm. m)"
+ucinnost_od: "2026-12-01"
+ucinnost_do: "2026-12-31"
+porovnane_znenie: "2026-10-01 – 2026-11-30"
+kontrola_zdroja: "2026-12-09"
+stav: navrh
+odborne_schvalenie: false
+zdroj: "https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261201.pdf"
+---
+
+# § 40 ods. 9 – Umožnenie bezpečného a plynulého prejazdu vozidlu s právom prednostnej jazdy
+
+## 1. Orientácia a normatívne východisko
+
+Pracovný odborný výklad konkrétneho odseku, nie úplný komentár k § 40. Rozhodný právny stav 01.12.–31.12.2026; obidve komentované ustanovenia sú zhodné aj vo verzii 01.10.–30.11.2026. Úplné samostatné normatívne súbory § 40 a § 137 zatiaľ nie sú v repozitári; odkazujeme priamo na právne záväzné PDF.
+
+Podľa § 40 ods. 9 zákona o cestnej premávke:
+
+> Vodič iného vozidla je povinný vozidlu s právom prednostnej jazdy a vozidlu, ktoré sprevádza, umožniť bezpečný a plynulý prejazd, a ak je to potrebné, aj zastaviť vozidlo na takom mieste, aby im neprekážalo. Do skupiny vozidiel tvorenej vozidlami s právom prednostnej jazdy a vozidlami, ktoré sprevádzajú, sa vodič iného vozidla nesmie zaraďovať.
+
+Podľa § 137 ods. 2 písm. m) je porušením pravidiel cestnej premávky závažným spôsobom:
+
+> neumožnenie bezpečného a plynulého prejazdu vozidlu s právom prednostnej jazdy alebo zneužitie záchranárskej uličky,
+
+Zdroj: [Zbierka zákonov, december 2026, str. 29 a 124](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261201.pdf). Označenie písm. q) by bolo nesprávne: toto písmeno upravuje iné konanie, najmä jazdu bez príslušného vodičského oprávnenia.
+
+Účelom § 40 ods. 9 je zabezpečiť, aby plnenie špeciálnych úloh nebolo zbytočne sťažované bežnou premávkou, pričom uvoľnenie prejazdu nesmie vyvolať ďalšie nebezpečenstvo. Chránený záujem zahŕňa bezpečnosť a plynulosť cestnej premávky a sprostredkovane aj hodnoty, na ochranu ktorých sa špeciálna úloha vykonáva. Norma obsahuje všeobecnú pozitívnu povinnosť umožniť prejazd, podmienenú povinnosť zastaviť vozidlo a samostatný zákaz zaraďovania do sprevádzanej skupiny.
+
+## 2. Časová pôsobnosť a legislatívny kontext
+
+V októbrovej aj decembrovej verzii je § 40 ods. 9 a § 137 ods. 2 písm. m) identický (vizuálna kontrola str. 29 a 124 oboch PDF). Historické označenie písmena sa menilo: novela č. 393/2019 Z. z., čl. I bod 167, doplnila zneužitie záchranárskej uličky do vtedajšieho § 137 ods. 2 písm. k). Nemožno preniesť dnešné označenie na starší skutok bez kontroly. Úplná história prečíslovaní, dôvodové správy a všetky prechodné ustanovenia zostávajú otvorené. Pri priestupku použiť § 7 ods. 1 zákona o priestupkoch a preskúmať aj neskorší priaznivejší zákon.
+
+## 3. Výklad prvej vety § 40 ods. 9
+
+### 3.1 Adresát a chránené vozidlá
+
+Adresátom je vodič iného vozidla, nie iba vodič osobného automobilu. Rozsah pojmu vodič vyplýva z § 2 ods. 2 písm. x) v rozhodnom znení; uplatní sa aj na vodičov nemotorových vozidiel. Chodec nie je adresátom tejto konkrétnej povinnosti len preto, že je účastníkom premávky; jeho konanie treba posudzovať podľa osobitných pravidiel. Chránenými sú vozidlo s právom prednostnej jazdy a vozidlo, ktoré sprevádza. Pri sprevádzaní preveriť okolnosti podľa § 40 ods. 8 a druh vozidla, skutočný charakter doprovodu a predpísané označenie. Samotná blízkosť bežného vozidla k zásahovému vozidlu nepreukazuje doprovod.
+
+### 3.2 Podmienky osobitného režimu a výstražné znamenie
+
+Podľa § 2 ods. 2 písm. z) je rozhodujúce použitie zvláštneho výstražného znamenia pri plnení špeciálnych úloh. Podľa písm. af) ide o spojenie typického zvukového znamenia a príslušného zvláštneho výstražného svetla. Treba odlišovať vozidlo oprávnené byť vybavené takým zariadením (§ 40 ods. 2 až 4) od vozidla, ktoré v rozhodnej situácii využíva osobitný režim.
+
+Samotné služobné označenie ani existencia majáka nepreukazujú všetky zákonné podmienky. Ak je sporné, či bola siréna zapnutá, treba zistiť jej skutočné použitie v relevantnej fáze jazdy; záznam bez zvuku sám osebe nepreukazuje ani použitie, ani nepoužitie sirény. Pri prerušovanom použití signalizácie je potrebné posúdiť celý časový priebeh, nie izolovaný okamih. Vodič nemusí vedieť, ku ktorej konkrétnej udalosti vozidlo smeruje; pri dokazovaní však musí byť osobitný režim objektívne podložený, najmä ak vznikne relevantná pochybnosť. Z toho nevyplýva oprávnenie bežného vodiča ignorovať zjavné nebezpečenstvo pri samotnom svetelnom znamení.
+
+Stojace vozidlo so zvláštnym výstražným svetlom upravuje osobitne § 40 ods. 11 (zvýšená opatrnosť, zníženie rýchlosti, prípadne zastavenie). Oranžové výstražné svetlo podlieha § 41 ods. 1 až 3; nejde automaticky o režim § 40 ods. 9. Porušenie týchto osobitných povinností nemožno bez ďalšieho kvalifikovať podľa § 137 ods. 2 písm. m).
+
+### 3.3 Vznik povinnosti a rozpoznateľnosť
+
+Povinnosť vyplýva z objektívnej dopravnej situácie, nie z výzvy policajta alebo subjektívneho priznania vodiča, že vozidlo zaregistroval. Je potrebné rozlišovať existenciu povinnosti a zavinenie jej nesplnenia. Vodič má sledovať premávku a v rozsahu potrebnom na bezpečné vedenie vozidla aj dianie za ním a v bočných smeroch (§ 4 ods. 1 písm. c)). Nie je potrebné čakať, kým vozidlo príde bezprostredne k nemu, ak už je z okolností zjavné, že bude potrebovať priestor na prejazd.
+
+Zákon neurčuje jednotnú vzdialenosť, časový limit reakcie ani predpísanú techniku uvoľnenia prejazdu. Včasnosť reakcie závisí od rozpoznateľnosti svetla a zvuku, polohy vozidiel, ich rýchlostí, rozhľadu, prekážok, hustoty premávky a reálne dostupného priestoru. Vodič sa nemôže automaticky zbaviť zodpovednosti tvrdením, že sirénu nepočul; rovnako nemožno automaticky predpokladať, že ju počuť musel. Posúdiť aj to, čo pri náležitej pozornosti mohol a mal vnímať.
+
+### 3.4 Bezpečný a plynulý prejazd – rozdiel od prednosti v jazde
+
+Bezpečnosť znamená, že spôsob uvoľnenia prejazdu nezakladá neprijateľnú kolíznu situáciu. Plynulosť znamená, že vodič nevytvára odstrániteľnú prekážku, ktorá bráni pokračovaniu zásahového vozidla. Ide o kumulatívne požiadavky na požadovaný prejazd; porušenie jednej môže postačiť na neumožnenie takto vymedzeného prejazdu. Nejde o garanciu, že zásahové vozidlo nikdy nebude brzdiť, ani o povinnosť zabezpečiť jeho jazdu konkrétnou rýchlosťou.
+
+Odlišovať § 2 ods. 2 písm. c) – dať prednosť v jazde, kde zákon pracuje s náhlou zmenou smeru alebo rýchlosti. § 40 ods. 9 takúto náhlosť výslovne nevyžaduje. Aj postupné, ale zbytočné zdržanie spôsobené neodôvodneným blokovaním môže naplniť § 40 ods. 9. Naopak, brzdenie vyvolané zákrutou, chodcom, protismernou premávkou alebo nedostatkom miesta samo osebe nepreukazuje porušenie. Rozhodujúci je konkrétny príspevok posudzovaného vodiča k neumožneniu prejazdu, jeho možnosti a zavinenie.
+
+### 3.5 Ako povinnosť splniť
+
+Zákon neurčuje, že vodič musí vždy uhnúť doprava, zastaviť alebo vjsť na krajnicu. Vyžaduje výsledok primeraný situácii. Vodič má včas zistiť smer príchodu, posúdiť priestor a pohyb ostatných, dať potrebné znamenie o zmene smeru, plynulo spomaliť alebo uvoľniť pruh, ak je to bezpečné a zákonné. Pri úzkej ceste môže byť vhodnejšie pokračovať primeranou rýchlosťou do najbližšieho bezpečného miesta než zastaviť v zúžení. Pri vjazde na križovatku nemá začínať manéver, ktorým by zjavne uzavrel dráhu zásahového vozidla. Po prejazde skontroluje, či nejde o skupinu alebo ďalšie zásahové vozidlo, a až potom bezpečne pokračuje.
+
+Zastavenie je povinné iba vtedy, ak je na uvoľnenie prejazdu potrebné. Zastavenie na nevhodnom mieste môže byť samo spôsobom porušenia § 40 ods. 9. Ak bezpečné zastavenie nie je možné, vyhodnotí sa iný dostupný postup. Nesmie sa vyžadovať objektívne nemožný manéver. Pokyny na techniku jazdy v tomto komentári sú príklady splnenia normy, nie ďalšie samostatné zákonné povinnosti.
+
+### 3.6 Vzájomná zodpovednosť vodičov
+
+Podľa § 40 ods. 1 má vodič zásahového vozidla rozsiahlu výnimku z povinností a zákazov, okrem § 3 ods. 2 písm. c) a § 4 ods. 2 písm. a) až g). Zostáva však povinný dbať na potrebnú opatrnosť tak, aby iných účastníkov neohrozil. Osobitný režim nie je absolútne právo na prejazd za každých okolností. Pri posudzovaní kolízie treba nezávisle preskúmať konanie oboch vodičov: rýchlosť, rozhľad, možnosti vnímania a reakcie, vznik nebezpečenstva a príčinnú súvislosť. Porušenie povinnosti jedným nevylučuje porušenie druhým a samo nepreukazuje zodpovednosť druhého.
+
+## 4. Druhá veta – zákaz zaraďovania do skupiny
+
+Zákaz chráni celistvosť a bezpečný prejazd sprevádzanej skupiny. Typickým porušením je vjazd medzi sprievodné a sprevádzané vozidlá alebo medzi jednotlivé vozidlá skupiny. Priestor za posledným vozidlom nie je automaticky zakázaný pre akúkoľvek bežnú jazdu v rovnakom smere. Treba odlíšiť bežné pokračovanie s bezpečným odstupom od faktického pripojenia sa k skupine, najmä využívania vytvoreného voľného prejazdu. Nemožno bez dôkazov predpokladať, že každé vozidlo nasledujúce kolónu sa do nej zaradilo.
+
+Samotný zákaz podľa druhej vety nie je doslovne pomenovaný v § 137 ods. 2 písm. m). Ak zaradenie zároveň znemožní bezpečný a plynulý prejazd vozidlu s právom prednostnej jazdy alebo predstavuje zneužitie uličky, môže ísť o závažné porušenie podľa písm. m). Ak je preukázaný iba zákaz zaraďovania, bez znakov iného závažného porušenia, je presvedčivejší reštriktívny výklad a posúdenie podľa § 22 ods. 1 písm. l) zákona o priestupkoch. Pri samotnom neumožnení prejazdu sprevádzanému vozidlu, ktoré samo nemá status vozidla s právom prednostnej jazdy, je obdobne potrebné preskúmať, či bol dotknutý aj prejazd vozidla s právom prednostnej jazdy. Nemožno rozšíriť sankčné ustanovenie len na základe podobnosti. Ide o vlastný výklad; priama judikatúra neoverená.
+
+## 5. Sporná otázka – prejazd na červenú a iné pravidlá
+
+Zákon v § 40 ods. 9 neposkytuje vodičovi iného vozidla všeobecnú výnimku porovnateľnú s § 40 ods. 1. Povinnosť uvoľniť prejazd preto nie je automatickým oprávnením prejsť na červený signál, prekročiť rýchlosť či vojsť medzi chodcov.
+
+V konkrétnej krajnej situácii možno skúmať § 2 ods. 2 písm. b) zákona o priestupkoch (odvracanie priamo hroziaceho nebezpečenstva chránenému záujmu, subsidiarita a zákonná podmienka porovnania následkov). Správny orgán musí zistiť konkrétne nebezpečenstvo, jeho bezprostrednosť, neexistenciu iného riešenia a následky konania. Nemožno bez ďalšieho predpokladať existenciu krajnej núdze z každej jazdy sanitky. Ak je dostupné bezpečné a dovolené riešenie, treba ho uprednostniť. Ak premávku usmerňuje oprávnená osoba, zohľadniť záväznosť jej konkrétneho pokynu podľa § 3 ods. 2 písm. c) a pravidlá riadenia cestnej premávky.
+
+Výslovná osobitná výnimka existuje v § 10 ods. 11 pri vytváraní záchranárskej uličky: na nevyhnutne potrebný čas možno vojsť aj na inak zakázané miesta, ak sa neohrozí iný účastník. Táto výnimka je viazaná na podmienky uličky; nie je všeobecným oprávnením bežných vodičov pri akomkoľvek prejazde zásahového vozidla.
+
+## 6. § 137 ods. 2 písm. m) a záchranárska ulička
+
+Písmeno m) obsahuje dve alternatívy: neumožnenie bezpečného a plynulého prejazdu vozidlu s právom prednostnej jazdy a zneužitie záchranárskej uličky. Nejde o samostatnú skutkovú podstatu priestupku ani o samostatnú povinnosť vodiča. Právny základ povinnosti je § 40 ods. 9 alebo § 10 ods. 11; § 137 kvalifikuje závažnosť.
+
+§ 10 ods. 11 vyžaduje vytvorenie uličky pri zákonom určených podmienkach kolóny stojacich vozidiel na diaľnici alebo smerovo rozdelenej ceste mimo obce s najmenej dvoma pruhmi v jednom smere. Pri viac než dvoch pruhoch vzniká medzi ľavým a susedným pruhom. Vytvára sa bez čakania na príchod zásahového vozidla. Uličku môže použiť vodič vozidla podľa § 40 ods. 1 alebo vodič zabezpečujúci odstránenie následkov dopravnej nehody či inej mimoriadnej udalosti.
+
+Treba odlíšiť nevytvorenie uličky od jej zneužitia. Neoprávnená jazda v uličke je typickým zneužitím aj bez prítomnosti sanitky. Samotné nevytvorenie uličky bez ďalších okolností nie je automaticky jej zneužitím; pri absencii iného závažného porušenia je podľa reštriktívneho výkladu namieste § 22 ods. 1 písm. l). Ak nevytvorenie zároveň reálne zabráni prejazdu zásahového vozidla, môže sa uplatniť prvá alternatíva písm. m). Posúdiť aj to, či vodič mal objektívne možnosť vytvoriť priestor. Priama judikatúra k tomuto rozlíšeniu neoverená. Pozri [§ 10 – jazda v jazdných pruhoch](10-jazda-v-jazdnych-pruhoch.md).
+
+## 7. Priestupková kvalifikácia, zavinenie a sankcie
+
+Zákon č. 372/1990 Zb., verzia od 01.09.2026. Pri neumožnení prejazdu, ak nejde o osobitnú skutkovú podstatu alebo trestný čin, právne prepojenie: § 40 ods. 9 zákona o cestnej premávke → § 137 ods. 2 písm. m) → § 22 ods. 1 písm. k) zákona o priestupkoch. Pri zneužití uličky je základ § 10 ods. 11. Pri samostatnom nezávažnom porušení prichádza do úvahy § 22 ods. 1 písm. l). Ak v príčinnej súvislosti vznikla dopravná nehoda s ublížením na zdraví iného alebo škodou na majetku iného, preveriť osobitnú skutkovú podstatu § 22 ods. 1 písm. g) a § 137 ods. 2 písm. c), prípadne trestný čin. Jedno konanie sa nesmie mechanicky viacnásobne postihovať za rovnaký obsah porušenia; samostatné skutky a odlišné povinnosti treba individuálne posúdiť.
+
+Podľa § 2 ods. 1 a § 3 zákona o priestupkoch musí byť konanie protiprávne, spoločensky škodlivé v zákonom vyjadrenom zmysle a zavinené; postačuje nedbanlivosť. Podľa § 4 ods. 1 rozlíšiť vedomú nedbanlivosť (vodič vedel o možnosti porušenia/ohrozenia chráneného záujmu, bez primeraného dôvodu sa spoliehal, že nenastane) a nevedomú nedbanlivosť (nevedel, hoci vzhľadom na okolnosti a osobné pomery vedieť mal a mohol). Pri úmysle posúdiť § 4 ods. 2. Samotná kolízia ani samotné brzdenie sanitky zavinenie nedokazuje. Škoda na zdraví alebo majetku ani preukázané zhoršenie stavu pacienta nie sú nevyhnutné pre § 22 ods. 1 písm. k); treba však preukázať konkrétne neumožnenie prejazdu alebo zneužitie uličky.
+
+Sankcie:
+- § 22 ods. 1 písm. k): podľa ods. 2 písm. f) pokuta 60–300 eur a možnosť zákazu činnosti do dvoch rokov; v blokovom alebo rozkaznom konaní podľa ods. 3 písm. d) pokuta do 150 eur.
+- § 22 ods. 1 písm. l): podľa ods. 2 písm. g) pokuta do 100 eur; blokové/rozkazné konanie podľa ods. 3 písm. e) do 50 eur. Zohľadniť aj ods. 4 a podmienky § 84 ods. 1.
+- Pri § 22 ods. 1 písm. g) podľa ods. 2 písm. c) pokuta 150–800 eur a možnosť zákazu činnosti do troch rokov.
+- Výmeru individualizovať podľa § 12, vrátane následkov, miery zavinenia a okolností. Zákaz činnosti nie je pri písm. k) automatický.
+
+### 7.1 Objektívna zodpovednosť držiteľa
+
+Samostatný režim zákona o cestnej premávke: § 6a písm. j) (umožnenie prejazdu aj sprevádzanému vozidlu), písm. k) (vytvorenie uličky alebo zákaz jazdy v nej). Podľa § 139a ods. 12 je pokuta 300 eur za porušenie písm. j); podľa ods. 13 písm. a) je pokuta 99 eur za nevytvorenie uličky a podľa písm. b) 300 eur za porušenie zákazu jazdy v nej. Nejde o sankcie za priestupok vodiča. Pred použitím preveriť osobné, dôkazné a procesné predpoklady § 139a až 139g, najmä zákonný spôsob záznamu (§ 139b ods. 2), podmienky odloženia a súbeh s konaním o priestupku. Samotné evidenčné číslo nie je dôkazom totožnosti vodiča.
+
+## 8. Metodika dokazovania
+
+V priestupkovom konaní vychádzať z § 73 zákona o priestupkoch a § 32, § 34 a § 47 ods. 3 správneho poriadku. Zistiť okolnosti v prospech aj neprospech obvineného; pri neodstrániteľných rozumných pochybnostiach o spáchaní skutku obvineným nemožno vysloviť vinu.
+
+| Skutočnosť | Vhodné dôkazné prostriedky | Čo preveriť |
+|---|---|---|
+| Totožnosť vodiča a miesto, čas | kontrola, výpovede, záznam | nezamieňať držiteľa a vodiča |
+| Status chráneného vozidla | záznam posádky, výjazdu, výpoveď, zvuk a obraz | špeciálna úloha, zákonné znamenie, čas jeho použitia |
+| Objektívna rozpoznateľnosť | úplný záznam, výpovede, obhliadka | zákruty, prekážky, rozhľad, poloha sirény, kabína, vzdialenosti; zvuk z jednej kamery nie je totožný s tým, čo bolo počuteľné v kabíne |
+| Dostupný manéver | video pred skutkom aj po ňom, šírka vozovky, poloha vozidiel | kde, kedy a ako mohol vodič bezpečne uvoľniť priestor |
+| Konkrétne neumožnenie prejazdu | sled jazdy, reakcie vozidiel, výpovede | nutnosť brzdenia, čakania, vybočenia; iná príčina reakcie |
+| Zavinenie a možná kraj­ná núdza | vyjadrenie vodiča, objektívne okolnosti | schopnosť a povinnosť rozpoznať situáciu, bezpečné alternatívy |
+| Záchranárska ulička a skupina | široký záber, smer jazdy, značenie, sled skupiny | zákonné podmienky uličky, účel použitia, členstvo v skupine |
+
+Pri pochybnosti o časovo-priestorových možnostiach môže byť potrebné odborné vyjadrenie alebo znalecké dokazovanie, najmä pri nehode. Znalec nemá rozhodovať, či je obvinený vinný; odborné zistenia právne hodnotí správny orgán. Nepoužívať univerzálnu reakčnú dobu, neoverené odhady rýchlosti či akustické domnienky ako dôkaz. Pri videu zaznamenať pôvod, časovú nadväznosť, prípadný chýbajúci zvuk a obmedzenie zorného poľa.
+
+## 9. Hypotetické situácie
+
+1. **Voľná pravá strana.** Vodič s dostatočným predstihom vníma výstražné znamenie, vedľa neho je voľný bezpečný priestor, napriek tomu pokračuje v blokovaní ľavého pruhu. Sanitka musí čakať. Pri preukázaní zavinenia ide o typický prípad § 40 ods. 9 a § 137 ods. 2 písm. m).
+2. **Úzka cesta bez priestoru.** Vodič zaregistruje zásahové vozidlo, ale protismer je obsadený a bezprostredné zastavenie by prejazd znemožnilo. Pokračuje primerane k najbližšiemu miestu na uvoľnenie. Samotné zdržanie nepostačuje na vinu.
+3. **Vjazd z vedľajšej cesty.** Vodič po rozpoznaní vozidla s výstražným znamením začne odbočovať, uzavrie jeho dráhu a vynúti brzdenie. Zistiť rozhľad, čas a možnosť zostať pred križovatkou; posúdiť osobitnú povinnosť podľa § 40 ods. 9 aj vzťah k pravidlám prednosti.
+4. **Červený signál bez možnosti úniku.** Vodič stojí pred križovatkou, vpredu je priečna premávka a po stranách vozidlá. Nemožno mu vytýkať, že okamžite vošiel do nebezpečného priestoru; preveriť reálnu alternatívu. Prípadný vjazd na červenú posudzovať individuálne podľa § 2 ods. 2 písm. b) zákona o priestupkoch.
+5. **Siréna za nepriehľadnou zákrutou.** Kým ju vodič mohol rozpoznať, nezostával čas na bezpečný manéver. Pri náležitej pozornosti a absencii predchádzajúceho pochybenia nemožno bez ďalšieho konštatovať zavinenie.
+6. **Nezvládnutá reakcia.** Vodič prudko zastaví v zúžení, hoci mohol uvoľniť priechod o niekoľko metrov ďalej. Zistiť, či jeho reakcia objektívne bránila prejazdu a či lepšie riešenie bolo v danej chvíli rozpoznateľné a uskutočniteľné.
+7. **Zaradenie medzi sprevádzané vozidlá.** Vodič vnikne do skupiny. Preukázať jej charakter a presné miesto zaradenia; ak nebolo preukázané neumožnenie prejazdu zásahovému vozidlu ani iný závažný znak, samotné porušenie druhej vety neoznačiť automaticky za písm. m).
+8. **Bežná jazda za konvojom.** Po prejazde posledného vozidla vodič pokračuje vlastnou trasou s bezpečným odstupom, bez využívania osobitného režimu. Samotná jazda za skupinou nie je dôkazom zakázaného zaradenia.
+9. **Ulička bez sanitky.** Vodič použije vytvorený koridor na obídenie kolóny. Pri splnení podmienok § 10 ods. 11 ide o zneužitie uličky; nemusí sa preukázať, že sa k nej práve blížilo zásahové vozidlo.
+10. **Nevytvorenie uličky.** Vodič s dostupným priestorom zostane v strede pruhu; zásahové vozidlo neprechádza. Posúdiť samostatné porušenie povinnosti vytvoriť uličku, nie automaticky jej zneužitie. Pri režime držiteľa zodpovedajúca sadzba 99 eur.
+11. **Stojace vozidlo s modrým svetlom.** Vodič prejde okolo bez potrebného spomalenia. Preskúmať § 40 ods. 11, nie bez ďalšieho § 40 ods. 9.
+12. **Nehoda s následkom.** Vodič zablokuje priechod a vznikne kolízia. Preveriť samostatne povinnosť zásahového vodiča podľa ods. 1, zavinenie oboch, príčinnú súvislosť a prípadnú osobitnú skutkovú podstatu podľa § 22 ods. 1 písm. g).
+
+## 10. Skutková veta a odôvodnenie
+
+Pracovný vzor, doplniť iba preukázané okolnosti:
+
+„Dňa [dátum] o [čas] v [miesto] ako vodič vozidla [identifikácia] jazdiaci v [smer/pruh] neumožnil bezpečný a plynulý prejazd vozidlu s právom prednostnej jazdy [identifikácia], ktoré pri plnení špeciálnej úlohy používalo [konkrétne výstražné znamenie], tým, že [konkrétne konanie alebo opomenutie], hoci [konkrétna bezpečná a objektívne dostupná možnosť uvoľnenia prejazdu], v dôsledku čoho [konkrétne preukázané obmedzenie alebo nebezpečenstvo pri prejazde].“
+
+Pri splnení znakov sa uvedie porušenie § 40 ods. 9 prvej vety v spojení s § 137 ods. 2 písm. m) a § 22 ods. 1 písm. k) zákona o priestupkoch. Pri odlišných znakoch prispôsobiť právnu kvalifikáciu; nepoužívať vzor ako predvyplnený záver o vine.
+
+Odôvodnenie musí vysvetliť, z čoho vyplýva osobitný režim zásahového vozidla, prečo bola situácia rozpoznateľná, aký manéver bolo možné bezpečne vykonať, čo vodič vykonal namiesto toho, ako tým zabránil bezpečnému alebo plynulému prejazdu a v čom spočíva zavinenie. Vysporiadať námietky o nedostatku priestoru, neskorom použití znamenia, reakcii iného účastníka a krajnej núdzi. Samotná reprodukcia zákonného textu ani všeobecné konštatovanie, že vodič neumožnil prejazd, nenahrádza skutkové zistenia.
+
+## 11. Česká komparácia a judikatúra
+
+Obsahový ekvivalent je § 41 ods. 7 českého zákona č. 361/2000 Sb. Úprava povinnosti umožniť prejazd a nezaraďovať sa do skupiny je významovo blízka. Dôležitý rozdiel: podľa českého § 41 ods. 1 je zvukový signál fakultatívnym doplnkom predpísaného svetla; slovenská definícia v § 2 ods. 2 písm. z) a af) je formulovaná odlišne. Český § 41 ods. 8 zahŕňa aj kolónu pomaly idúcich vozidiel a jeho vecný rozsah sa nezhoduje so slovenským § 10 ods. 11. Preto nemožno bez ďalšieho preberať české podmienky vzniku povinnosti ani sankčnú kvalifikáciu.
+
+Odborný podnet: NOVOPACKÝ, D., VETEŠNÍK, P., BEZDĚKOVSKÝ, K. Zákon o silničním provozu. Komentář. Praha: Wolters Kluwer ČR, 2022, 912 s., právny stav 01.08.2022, výklad k § 41 ods. 7, elektronická strana PDF 518. Vlastný slovenský výklad vyššie sa zaoberá najmä časovou rozpoznateľnosťou, voľbou reálneho spôsobu splnenia povinnosti a kolíziou s inými dopravnými povinnosťami. České doktrinálne riešenie situácií kolízie povinností nie je priamou právnou výnimkou v SR; použiteľnosť musí vychádzať zo slovenského zákona. Neprenáša sa ani automatický záver, že každé nasledovanie skupiny je zakázané. Publikácia sa nezverejňuje ani nereprodukuje.
+
+Kontrolné české znenie od 01.01.2026: [Zákony pro lidi, § 41](https://www.zakonyprolidi.cz/cs/2000-361/zneni-20260101#p41). [Oficiálna e-Sbírka](https://e-sbirka.gov.cz/sb/2000/361) neposkytla čitateľný text v dostupnom rozhraní; úplná oficiálna kontrola CZ je otvorená. Priama slovenská ani česká judikatúra k týmto ustanoveniam nebola v tejto dávke overená v úplnom oficiálnom znení. Obmedzené vyhľadávanie na oficiálnych doménach nie je vyčerpávajúca rešerš. Nepreukazuje absenciu judikatúry. Google Disk nebol v tejto dávke prehľadaný. Nepridávame neoverené judikatúrne karty.
+
+## 12. Zdroje, väzby a stav
+
+- [Slov-Lex, právne záväzné PDF od 01.12.2026 do 31.12.2026](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261201.pdf), str. 29 a 124 vizuálne.
+- [Slov-Lex, právne záväzné PDF od 01.10.2026 do 30.11.2026](https://static.slov-lex.sk/pdf/SK/ZZ/2009/8/ZZ_2009_8_20261001.pdf), str. 29 a 124 vizuálne.
+- [Oficiálne HTML decembrového znenia](https://static.slov-lex.sk/static/SK/ZZ/2009/8/20261201.print.html): § 2 ods. 2 písm. z), af), § 6a písm. j), k), § 10 ods. 11, § 40 ods. 1, 8–11, § 41 ods. 3, § 137 ods. 2 písm. m), q), § 139a ods. 12–13. [Kontrolný portál](https://www.zakonypreludi.sk/zz/2009-8/znenie-20261201), potvrdené písm. m), bez úplného diffu.
+- [Zákon o priestupkoch od 01.09.2026 – oficiálne HTML](https://static.slov-lex.sk/static/SK/ZZ/1990/372/20260901.print.html), najmä § 2–4 a § 22 ods. 1–3; pred použitím v individuálnej veci overiť rozhodnú časovú verziu.
+- [Novela 393/2019 Z. z., čl. I bod 167](https://static.slov-lex.sk/static/SK/ZZ/2019/393/20200401.print.html).
+- Súvisiace komentáre: [prednosť v jazde](02-ods-2-c-dat-prednost-v-jazde.md), [neobmedzenie](02-ods-2-p-neobmedzenie.md), [neohrozenie](02-ods-2-q-neohrozenie.md), [vodič](02-ods-2-x-vodic-a-vedenie-vozidla.md), [jazdné pruhy](10-jazda-v-jazdnych-pruhoch.md).
+- Stav: zdrojovo kontrolovaný rozsah zákonných ustanovení uvedený vyššie; vlastný pracovný výklad bez odborného schválenia. Nevytvorené úplné normatívne prepisy § 40 a § 137; úplná legislatívna história, dôvodové správy, judikatúra, úplná česká oficiálna kontrola, nový SHA-256 a úplná konsolidácia ostávajú otvorené. Hypotetické príklady nie sú súdne prípady.
